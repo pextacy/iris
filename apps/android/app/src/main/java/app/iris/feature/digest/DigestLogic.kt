@@ -205,7 +205,6 @@ internal object Languages {
         TargetLanguage("tr", "Turkish", "Türkçe"),
         TargetLanguage("en", "English", "English"),
         TargetLanguage("ar", "Arabic", "العربية", rtl = true, latin = false),
-        TargetLanguage("kmr", "Kurdish (Kurmanji, Latin script)", "Kurdî (Kurmancî)"),
         TargetLanguage("fa", "Persian", "فارسی", rtl = true, latin = false),
         TargetLanguage("ru", "Russian", "Русский", latin = false),
         TargetLanguage("uk", "Ukrainian", "Українська", latin = false),

@@ -30,13 +30,6 @@ const P: Record<string, Phrases> = {
     need: { W: "ماء", F: "طعام", M: "دواء", X: "مأوى", C: "شحن", E: "إنقاذ" },
     needs: (l) => `يحتاج: ${l}`, location: "تمت مشاركة الموقع", unnamed: "بدون اسم", sep: "، ", rtl: true,
   },
-  kmr: {
-    state: { S: "ewle ye", H: "alîkarî lazim e", T: "di bin kavilan de ye", I: "birîndarek li cem e", U: "rewş nayê zanîn" },
-    alone: "bi tenê", people: (n) => `${n} kes`, noInjured: "birîndar tune", injured: (n) => `${n} birîndar`,
-    building: ["avahî saxlem e", "avahî zirar dîtiye", "avahî hilweşiyaye", "li derve ye"],
-    need: { W: "av", F: "xwarin", M: "derman", X: "star", C: "şarj", E: "rizgarkirin" },
-    needs: (l) => `hewcedarî: ${l}`, location: "cih hate parvekirin", unnamed: "Bênav", sep: ", ",
-  },
   fa: {
     state: { S: "در امان است", H: "به کمک نیاز دارد", T: "زیر آوار است", I: "یک مجروح همراهش است", U: "وضعیت نامشخص" },
     alone: "تنها", people: (n) => `${n} نفر`, noInjured: "بدون مجروح", injured: (n) => `${n} مجروح`,

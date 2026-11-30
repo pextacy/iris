@@ -180,7 +180,6 @@ export const TARGET_LANGUAGES: readonly TargetLanguage[] = [
   { code: "tr", prompt: "Turkish", label: "Türkçe" },
   { code: "en", prompt: "English", label: "English" },
   { code: "ar", prompt: "Arabic", label: "العربية", rtl: true },
-  { code: "kmr", prompt: "Kurdish (Kurmanji, Latin script)", label: "Kurdî (Kurmancî)" },
   { code: "fa", prompt: "Persian", label: "فارسی", rtl: true },
   { code: "ru", prompt: "Russian", label: "Русский" },
   { code: "uk", prompt: "Ukrainian", label: "Українська" },

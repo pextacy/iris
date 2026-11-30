@@ -8,7 +8,7 @@ import { TARGET_LANGUAGES, type TargetLanguage } from "../digest/logic.ts";
 import { foldTranslatedLine } from "./sms.ts";
 
 /** Latin-script family languages whose text survives ASCII folding into a GSM-7 SMS. */
-const LATIN = new Set(["tr", "en", "kmr", "az", "de", "fr", "es"]);
+const LATIN = new Set(["tr", "en", "az", "de", "fr", "es"]);
 export const SMS_TARGET_LANGUAGES: readonly TargetLanguage[] = TARGET_LANGUAGES.filter((l) => LATIN.has(l.code));
 
 export type TranslateLineOutcome =
