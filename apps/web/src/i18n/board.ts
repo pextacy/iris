@@ -125,7 +125,7 @@ export const boardMessages = defineMessages({
 
     importTitle: "Paste or import messages",
     importLabel: "SMS or chat text",
-    importPlaceholder: "Example: I1|H|P2|B2|NWM|T2611181405|UAyse|C..",
+    importPlaceholder: "Example: I1|H|P2|B2|NWM|T2611181405|UMaya|C..",
     importHint: "You can paste many messages at once. Text around the codes is ignored.",
     importAdd: "Add to board",
     importFile: "Import file (.txt, .csv)",

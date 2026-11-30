@@ -124,7 +124,7 @@ export const digestMessages = defineMessages({
     translateIntro:
       "Translate a status line, a message from family, or the digest above into another language. Status codes starting with I1| are kept exactly.",
     translateLabel: "Text to translate",
-    translatePlaceholder: "E.g. Ayse: safe, 2 people, building damaged",
+    translatePlaceholder: "E.g. Maya: safe, 2 people, building damaged",
     targetLang: "Target language",
     translate: "Translate",
     translating: "Translating…",
