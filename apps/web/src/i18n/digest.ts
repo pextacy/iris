@@ -62,6 +62,10 @@ export const digestMessages = defineMessages({
     smsHint: "Telefonunuzun mesaj uygulaması açılır; göndermeyi siz onaylarsınız.",
     readableHeading: "Koddan okunur satır (cihazda, yapay zekâsız)",
     readableHint: "Metindeki Iris durum kodları sabit kurallarla okundu.",
+    otherLanguage: "Başka bir dil…",
+    otherLanguageName: "Dilin adı",
+    otherLanguagePlaceholder: "Örn. Swahili, Tagalog, Gürcüce",
+    offlineLangs: "Durum kodları {n} dile internetsiz çevrilir. Serbest metin için bağlantı gerekir; her dil desteklenir.",
 
     errNoAi: "Şu an kullanılabilir bir model yok. Bağlantı gelince yeniden deneyin.",
     errCloud: "Bulut modeline ulaşılamadı. Bağlantıyı veya Ayarlar'daki App Check durumunu kontrol edin.",
@@ -131,6 +135,10 @@ export const digestMessages = defineMessages({
     smsHint: "Your phone's messaging app opens; you confirm sending.",
     readableHeading: "Readable line from the code (on this device, no AI)",
     readableHint: "Iris status codes in the text were read with fixed rules.",
+    otherLanguage: "Another language…",
+    otherLanguageName: "Language name",
+    otherLanguagePlaceholder: "E.g. Swahili, Tagalog, Georgian",
+    offlineLangs: "Status codes translate into {n} languages with no internet. Free text needs a connection; any language works.",
 
     errNoAi: "No model is available right now. Try again when you are online.",
     errCloud: "Could not reach the cloud model. Check your connection or App Check in Settings.",

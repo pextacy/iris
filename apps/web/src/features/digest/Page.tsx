@@ -23,12 +23,14 @@ import {
   MAX_TRANSLATE_CHARS,
   TARGET_LANGUAGES,
   extractLinks,
+  OTHER_LANGUAGE,
+  customTarget,
   findTarget,
   mergeLinks,
-  readableStatusLines,
   statusCodesIn,
   type ExtractedLink,
 } from "./logic.ts";
+import { OFFLINE_STATUS_LANGS, statusLinesIn } from "./statusI18n.ts";
 import { runDigest, runTranslate, type DigestRun, type RunFailure, type TranslateRun } from "./run.ts";
 import "./digest.css";
 
@@ -295,12 +297,10 @@ function TranslateSection({
 
   useEffect(() => () => ctrl.current?.abort(), []);
 
-  const targetLang = findTarget(target);
+  const [otherName, setOtherName] = useState("");
+  const targetLang = target === OTHER_LANGUAGE ? customTarget(otherName) : findTarget(target);
   const hasCodes = useMemo(() => statusCodesIn(text).length > 0, [text]);
-  const readable = useMemo(
-    () => (hasCodes && (target === "tr" || target === "en") ? readableStatusLines(text, target) : []),
-    [hasCodes, text, target],
-  );
+  const readable = useMemo(() => (hasCodes ? statusLinesIn(text, target) : []), [hasCodes, text, target]);
 
   const onSubmit = async (e: FormEvent) => {
     e.preventDefault();
@@ -362,8 +362,26 @@ function TranslateSection({
                   {l.label}
                 </option>
               ))}
+              <option value={OTHER_LANGUAGE}>{t("otherLanguage")}</option>
             </select>
+            <p className="muted small">{t("offlineLangs", { n: OFFLINE_STATUS_LANGS.size })}</p>
           </div>
+          {target === OTHER_LANGUAGE ? (
+            <div className="field">
+              <label htmlFor="translate-other">{t("otherLanguageName")}</label>
+              <input
+                id="translate-other"
+                className="input"
+                value={otherName}
+                maxLength={40}
+                onChange={(e) => {
+                  setOtherName(e.target.value);
+                  setRun(null);
+                }}
+                placeholder={t("otherLanguagePlaceholder")}
+              />
+            </div>
+          ) : null}
           <Row>
             <Button type="submit" variant="primary" size="lg" disabled={!canRun || busy || !text.trim()}>
               {busy ? t("translating") : t("translate")}
@@ -380,7 +398,7 @@ function TranslateSection({
               <h2 id="readable-h">{t("readableHeading")}</h2>
               <SourceBadge source="rules" />
             </div>
-            <ul className="digest-lines" lang={target}>
+            <ul className="digest-lines" lang={target} dir={targetLang.rtl ? "rtl" : "ltr"}>
               {readable.map((l, i) => (
                 <li key={i}>{l}</li>
               ))}

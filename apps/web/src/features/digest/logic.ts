@@ -188,7 +188,40 @@ export const TARGET_LANGUAGES: readonly TargetLanguage[] = [
   { code: "de", prompt: "German", label: "Deutsch" },
   { code: "fr", prompt: "French", label: "Français" },
   { code: "es", prompt: "Spanish", label: "Español" },
+  { code: "it", prompt: "Italian", label: "Italiano" },
+  { code: "pt", prompt: "Portuguese", label: "Português" },
+  { code: "nl", prompt: "Dutch", label: "Nederlands" },
+  { code: "pl", prompt: "Polish", label: "Polski" },
+  { code: "el", prompt: "Greek", label: "Ελληνικά" },
+  { code: "ro", prompt: "Romanian", label: "Română" },
+  { code: "zh", prompt: "Chinese (Simplified)", label: "中文" },
+  { code: "ja", prompt: "Japanese", label: "日本語" },
+  { code: "ko", prompt: "Korean", label: "한국어" },
+  { code: "hi", prompt: "Hindi", label: "हिन्दी" },
+  { code: "ur", prompt: "Urdu", label: "اردو", rtl: true },
+  { code: "id", prompt: "Indonesian", label: "Bahasa Indonesia" },
+  { code: "he", prompt: "Hebrew", label: "עברית", rtl: true },
+  { code: "bg", prompt: "Bulgarian", label: "Български" },
+  { code: "sq", prompt: "Albanian", label: "Shqip" },
+  { code: "bs", prompt: "Bosnian", label: "Bosanski" },
+  { code: "ka", prompt: "Georgian", label: "ქართული" },
+  { code: "hy", prompt: "Armenian", label: "Հայերեն" },
+  { code: "uz", prompt: "Uzbek", label: "Oʻzbekcha" },
+  { code: "kk", prompt: "Kazakh", label: "Қазақша" },
+  { code: "ps", prompt: "Pashto", label: "پښتو", rtl: true },
+  { code: "bn", prompt: "Bengali", label: "বাংলা" },
+  { code: "vi", prompt: "Vietnamese", label: "Tiếng Việt" },
+  { code: "th", prompt: "Thai", label: "ไทย" },
+  { code: "sw", prompt: "Swahili", label: "Kiswahili" },
 ];
+
+/** Picker value for "any other language": the user types the language name, which goes to the prompt. */
+export const OTHER_LANGUAGE = "other";
+
+export function customTarget(name: string): TargetLanguage {
+  const clean = name.replace(/[^\p{L}\p{M} ()-]/gu, "").trim().slice(0, 40);
+  return { code: "und", prompt: clean || "English", label: clean || "English" };
+}
 
 export const PROMPT_LANG_NAME: Record<Lang, string> = { tr: "Turkish", en: "English" };
 
