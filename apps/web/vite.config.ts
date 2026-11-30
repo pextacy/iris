@@ -66,8 +66,8 @@ export default defineConfig({
         display: "standalone",
         display_override: ["standalone", "minimal-ui"],
         orientation: "any",
-        background_color: "#0f1720",
-        theme_color: "#0f1720",
+        background_color: "#121519",
+        theme_color: "#121519",
         categories: ["utilities", "social", "medical"],
         icons: [
           { src: "icon-192.png", sizes: "192x192", type: "image/png", purpose: "any" },

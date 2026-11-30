@@ -8,7 +8,7 @@
 
 .digest-lines { margin: 0; padding-left: 1.4em; display: flex; flex-direction: column; gap: 10px; }
 .digest-lines li { font-size: 1.08rem; line-height: 1.5; overflow-wrap: anywhere; }
-.digest-lines li.is-unverified { padding-left: 8px; border-left: 4px solid var(--help); }
+.digest-lines li.is-unverified { padding-left: 8px; border-left: 3px solid var(--help); }
 .digest-warn { display: block; color: var(--text); background: var(--help-bg); border-radius: var(--radius-sm); padding: 6px 10px; margin-top: 4px; }
 
 .digest-links { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; }
@@ -29,5 +29,5 @@
   background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-sm); word-break: break-all;
 }
 
-.digest-error { border-left: 6px solid var(--danger); }
+.digest-error { border-left: 3px solid var(--danger); }
 .digest-error p { margin: 0; }

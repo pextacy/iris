@@ -9,7 +9,7 @@
   --state: var(--text-muted);
   --state-bg: var(--surface-2);
   border: 1px solid var(--border);
-  border-left: 6px solid var(--state);
+  border-left: 3px solid var(--state);
   border-radius: var(--radius);
   background: var(--surface);
   padding: 14px 16px;
@@ -27,7 +27,7 @@
 
 .board-state {
   display: inline-flex; align-items: center; gap: 6px;
-  padding: 2px 10px; border-radius: 999px; font-weight: 700; font-size: 0.9rem;
+  padding: 2px 10px; border-radius: 999px; font-weight: 600; font-size: 0.9rem;
   color: var(--state); background: var(--state-bg);
 }
 .board-state::before {

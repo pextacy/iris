@@ -13,6 +13,7 @@
     "test:watch": "vitest"
   },
   "dependencies": {
+    "@fontsource-variable/urbanist": "^5.3.0",
     "@iris/core": "workspace:*",
     "firebase": "^13.4.0",
     "react": "^19.3.1",

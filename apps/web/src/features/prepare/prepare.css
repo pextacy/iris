@@ -3,7 +3,7 @@
 .prep-page { min-width: 0; }
 .prep-h2 { margin: 0 0 8px; font-size: 1.2rem; }
 .prep-h2:focus { outline: none; }
-.prep-h2:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.prep-h2:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
 .prep-h3 { margin: 8px 0 6px; font-size: 1rem; }
 .prep-stepof { margin: 0 0 2px; }
 .prep-grow { flex: 1 1 200px; min-width: 0; }
@@ -24,17 +24,17 @@
 .prep-step {
   display: inline-flex; align-items: center; gap: 8px;
   min-height: var(--touch); padding: 0 14px;
-  border: 2px solid var(--border); border-radius: 999px;
+  border: 1px solid var(--border); border-radius: 999px;
   background: var(--surface); color: var(--text);
   font: inherit; white-space: nowrap; cursor: pointer;
 }
 .prep-step:hover { border-color: var(--text-muted); }
-.prep-step:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.prep-step:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
 .prep-step[aria-current="step"] { border-color: var(--accent); }
 .prep-step-n {
   display: inline-grid; place-items: center;
   width: 26px; height: 26px; border-radius: 50%;
-  background: var(--surface-2); font-weight: 700; font-size: 0.9rem;
+  background: var(--surface-2); font-weight: 600; font-size: 0.9rem;
 }
 .prep-step[aria-current="step"] .prep-step-n { background: var(--accent); color: var(--accent-text); }
 
@@ -51,12 +51,12 @@
   padding: 12px 14px; margin: 0; min-width: 0;
   display: flex; flex-direction: column; gap: 10px;
 }
-.prep-member legend, .prep-fieldset legend { font-weight: 700; padding: 0 6px; }
+.prep-member legend, .prep-fieldset legend { font-weight: 600; padding: 0 6px; }
 .prep-link {
   background: none; border: 0; padding: 0; font: inherit; color: var(--text-muted);
   text-decoration: underline; cursor: pointer; text-align: start;
 }
-.prep-link:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.prep-link:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
 .prep-kv-row { display: contents; }
 
 /* Guide quotes */
@@ -68,7 +68,7 @@
 .prep-quote { margin: 0; }
 .prep-quote blockquote, .prep-cite blockquote {
   margin: 0 0 6px; padding: 8px 12px;
-  border-left: 4px solid var(--border); background: var(--surface-2);
+  border-left: 3px solid var(--border); background: var(--surface-2);
   border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
   overflow-wrap: anywhere;
 }

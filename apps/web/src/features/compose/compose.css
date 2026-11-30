@@ -17,8 +17,8 @@
 .cmp-states { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; }
 .cmp-state {
   min-height: 60px; padding: 8px 12px; border-radius: var(--radius-sm);
-  border: 2px solid var(--border); background: var(--surface); color: var(--text);
-  font: inherit; font-weight: 700; text-align: left; cursor: pointer;
+  border: 1px solid var(--border); background: var(--surface); color: var(--text);
+  font: inherit; font-weight: 600; text-align: left; cursor: pointer;
   display: flex; align-items: center; gap: 10px;
 }
 .cmp-state-dot { width: 14px; height: 14px; border-radius: 50%; flex-shrink: 0; background: currentColor; }
@@ -38,29 +38,29 @@
 /* Stepper */
 .cmp-stepper { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 .cmp-stepper .btn { min-width: var(--touch); padding: 0 12px; font-size: 1.3rem; }
-.cmp-stepper-value { min-width: 3ch; text-align: center; font-size: 1.4rem; font-weight: 800; font-variant-numeric: tabular-nums; }
+.cmp-stepper-value { min-width: 3ch; text-align: center; font-size: 1.4rem; font-weight: 600; font-variant-numeric: tabular-nums; }
 
 /* Segmented control that wraps on phones */
 .cmp-segmented { display: flex; flex-wrap: wrap; gap: 6px; }
 .cmp-segmented button,
 .cmp-chip {
   min-height: var(--touch); padding: 0 16px; border-radius: 999px;
-  border: 2px solid var(--border); background: var(--surface); color: var(--text);
+  border: 1px solid var(--border); background: var(--surface); color: var(--text);
   font: inherit; font-weight: 600; cursor: pointer;
 }
 .cmp-segmented button[aria-pressed="true"],
-.cmp-chip[aria-pressed="true"] { background: var(--text); border-color: var(--text); color: var(--bg); }
+.cmp-chip[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); color: var(--text); }
 .cmp-chip[aria-pressed="true"]::before { content: "✓ "; }
 
 /* Preview */
 .cmp-code {
-  font-family: var(--font-mono); font-size: 1.05rem; font-weight: 700;
+  font-family: var(--font-mono); font-size: 1.05rem; font-weight: 600;
   background: var(--surface-2); border-radius: var(--radius-sm); padding: 12px;
   overflow-wrap: anywhere; word-break: break-all; margin: 0; user-select: all;
 }
 .cmp-body {
   font-family: var(--font-mono); font-size: 0.95rem;
-  border: 2px dashed var(--border); border-radius: var(--radius-sm); padding: 12px;
+  border: 1px dashed var(--border); border-radius: var(--radius-sm); padding: 12px;
   overflow-wrap: anywhere; white-space: pre-wrap; margin: 0; user-select: all;
 }
 .cmp-meter { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }

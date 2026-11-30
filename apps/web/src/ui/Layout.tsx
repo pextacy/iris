@@ -21,14 +21,13 @@ export const NAV_ITEMS: ReadonlyArray<{ to: string; key: NavKey }> = [
 
 function BrandMark() {
   return (
-    <svg className="brand-mark" viewBox="0 0 512 512" aria-hidden="true">
-      <rect width="512" height="512" rx="112" fill="#0f1720" />
-      <g fill="none" strokeLinecap="round" strokeWidth="34">
-        <path d="M96 352a160 160 0 0 1 320 0" stroke="#e86a4f" />
-        <path d="M150 352a106 106 0 0 1 212 0" stroke="#f2c14e" />
-        <path d="M204 352a52 52 0 0 1 104 0" stroke="#5cc8a8" />
+    <svg className="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+      <g fill="none" strokeLinecap="round" strokeWidth="3.2">
+        <path d="M8 44a24 24 0 0 1 48 0" stroke="currentColor" opacity="0.28" />
+        <path d="M16 44a16 16 0 0 1 32 0" stroke="currentColor" opacity="0.6" />
+        <path d="M24 44a8 8 0 0 1 16 0" stroke="var(--accent)" />
       </g>
-      <circle cx="256" cy="352" r="14" fill="#f4f6f8" />
+      <circle cx="32" cy="44" r="2.6" fill="currentColor" />
     </svg>
   );
 }
@@ -45,7 +44,7 @@ export function Layout() {
         <NavLink to="/compose" className="brand">
           <BrandMark />
           <span style={{ minWidth: 0 }}>
-            <span className="brand-name">{t("appName")}</span>
+            <span className="brand-name" lang="en">iris</span>
             <span className="brand-tagline" style={{ display: "block" }}>
               {t("tagline")}
             </span>
