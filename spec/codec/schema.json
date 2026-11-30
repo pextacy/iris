@@ -1,0 +1,152 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://iris.app/spec/codec/schema.json",
+  "title": "Iris status codec I1",
+  "description": "Normative specification of the one-SMS status code. The JSON Schema part ($defs.StatusFields) validates the structured fields; the 'codec' object below is the exact algorithm. Reference implementation: packages/core/src/codec (TypeScript). Ports (Kotlin, Swift) MUST reproduce spec/codec/golden.json exactly.",
+  "type": "object",
+  "$ref": "#/$defs/StatusFields",
+  "$defs": {
+    "StatusState": {
+      "type": "string",
+      "enum": ["S", "H", "T", "I", "U"],
+      "description": "S safe, H need help, T trapped, I injured person with me, U unknown"
+    },
+    "Need": {
+      "type": "string",
+      "enum": ["W", "F", "M", "X", "C", "E"],
+      "description": "W water, F food, M medicine, X shelter, C charging, E rescue"
+    },
+    "StatusFields": {
+      "type": "object",
+      "required": ["state", "needs", "t"],
+      "additionalProperties": false,
+      "properties": {
+        "state": { "$ref": "#/$defs/StatusState" },
+        "people": { "type": ["integer", "null"], "minimum": 0, "maximum": 9, "description": "people with me" },
+        "injured": { "type": ["integer", "null"], "minimum": 0, "maximum": 9, "description": "injured with me" },
+        "building": { "type": ["integer", "null"], "enum": [0, 1, 2, 3, null], "description": "0 ok, 1 damaged, 2 collapsed, 3 we are outside" },
+        "needs": { "type": "array", "items": { "$ref": "#/$defs/Need" }, "uniqueItems": true, "maxItems": 6 },
+        "geohash": { "type": ["string", "null"], "pattern": "^[0-9bcdefghjkmnpqrstuvwxyz]{7}$", "description": "only when the user added location; never produced by a model" },
+        "t": { "type": "string", "description": "UTC ISO time. Decoder output is always YYYY-MM-DDTHH:mm:00Z." },
+        "name": { "type": ["string", "null"], "maxLength": 12, "pattern": "^[A-Za-z0-9.-](?:[A-Za-z0-9 .-]{0,10}[A-Za-z0-9.-])?$" }
+      }
+    }
+  },
+  "codec": {
+    "version": "I1",
+    "format": "I1|<state>|P<n>|J<n>|B<n>|N<needs>|G<geohash7>|T<yyMMddHHmm>|U<name>|C<crc2>",
+    "charset": "Printable ASCII 0x20-0x7E only (GSM-7 safe). Turkish letters are folded; see 'folding'.",
+    "maxLength": 60,
+    "separator": "|",
+    "fields": [
+      { "order": 0, "tag": "I", "name": "version", "required": true, "value": "decimal version, '1' for this spec", "encode": "always 'I1'" },
+      { "order": 1, "tag": null, "name": "state", "required": true, "value": "exactly one of S H T I U (untagged, positional: always the first field after the version)" },
+      { "order": 2, "tag": "P", "name": "people", "required": false, "value": "one digit 0-9", "omitWhen": "absent or null; 0 IS written as P0" },
+      { "order": 3, "tag": "J", "name": "injured", "required": false, "value": "one digit 0-9", "omitWhen": "absent or null; 0 IS written as J0" },
+      { "order": 4, "tag": "B", "name": "building", "required": false, "value": "one digit 0-3", "omitWhen": "absent or null; 0 IS written as B0" },
+      { "order": 5, "tag": "N", "name": "needs", "required": false, "value": "1-6 distinct letters from W F M X C E; encoder writes them in canonical order W,F,M,X,C,E", "omitWhen": "needs absent, null or empty" },
+      { "order": 6, "tag": "G", "name": "geohash", "required": false, "value": "exactly 7 lowercase geohash chars (alphabet 0123456789bcdefghjkmnpqrstuvwxyz)", "omitWhen": "absent, null or empty string" },
+      { "order": 7, "tag": "T", "name": "t", "required": true, "value": "10 digits yyMMddHHmm in UTC; yy = year - 2000 (years 2000-2099)" },
+      { "order": 8, "tag": "U", "name": "name", "required": false, "value": "folded name, 1-12 chars of [A-Za-z0-9 .-], no leading/trailing space, no double space", "omitWhen": "absent, null, or foldName(name) is empty" },
+      { "order": 9, "tag": "C", "name": "crc", "required": true, "value": "2 chars of the RFC 4648 base32 alphabet, always last" }
+    ],
+    "encoder": {
+      "input": "StatusFields. null and absent are equivalent for optional fields.",
+      "steps": [
+        "1. state must be exactly one of the uppercase strings S H T I U, else BAD_STATE (lowercase is rejected by the encoder).",
+        "2. people, injured: if present must be an integer number 0..9 (strings, fractions, negatives rejected) else OUT_OF_RANGE. building: integer 0..3 else OUT_OF_RANGE.",
+        "3. needs: absent/null -> []. Must be an array whose elements are each one of W F M X C E (uppercase) else BAD_NEEDS. Duplicates are removed; order is canonicalised to W,F,M,X,C,E. Empty -> N omitted.",
+        "4. geohash: absent/null/'' -> omitted. Otherwise must be a string of length >= 7 whose chars (case-insensitive) are all in the geohash alphabet, else BAD_GEOHASH. Value written = lowercase(first 7 chars).",
+        "5. t: absent/null/'' -> MISSING_FIELD. Must match ^(\\d{4})-(\\d{2})-(\\d{2})T(\\d{2}):(\\d{2})(?::(\\d{2})(?:\\.\\d{1,9})?)?(Z|[+-]\\d{2}:\\d{2})$ with a valid calendar date/time (seconds 0-59, offset hours 0-23, minutes 0-59) else BAD_TIME. Convert to UTC by subtracting the offset, truncate seconds and fractions (no rounding). The UTC year must be 2000..2099 else BAD_TIME. Written as yyMMddHHmm.",
+        "6. name: absent/null -> omitted; non-string -> BAD_NAME; otherwise v = foldName(name) (see folding.name); v == '' -> omitted.",
+        "7. Validation order (first error wins): state, people, injured, building, needs, geohash, t, name.",
+        "8. prefix = join('|', ['I1', state, 'P'+people?, 'J'+injured?, 'B'+building?, 'N'+needs?, 'G'+geohash?, 'T'+t, 'U'+name?]) skipping omitted fields.",
+        "9. code = prefix + '|C' + crcChars(prefix)."
+      ]
+    },
+    "crc": {
+      "algorithm": "CRC-16/CCITT-FALSE",
+      "width": 16,
+      "poly": "0x1021",
+      "init": "0xFFFF",
+      "refin": false,
+      "refout": false,
+      "xorout": "0x0000",
+      "check": { "input": "123456789", "value": "0x29B1" },
+      "input": "The bytes of asciiUpper(prefix), where prefix is the code text from the 'I' of the version up to but excluding the '|C' that starts the CRC field, and asciiUpper maps only a-z to A-Z (all other bytes unchanged). One byte per char (prefix is ASCII). Uppercasing makes the CRC case-insensitive, so a lowercased SMS still validates.",
+      "bitSelection": "v = crc16 >> 6 (the top 10 bits, 0..1023). char1 = ALPHABET[(v >> 5) & 31], char2 = ALPHABET[v & 31].",
+      "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ234567",
+      "pseudocode": "crc=0xFFFF; for byte b in data: crc ^= b<<8; repeat 8: crc = (crc & 0x8000) ? ((crc<<1) ^ 0x1021) & 0xFFFF : (crc<<1) & 0xFFFF"
+    },
+    "folding": {
+      "ascii": "foldAscii(text): iterate Unicode code points (not UTF-16 units). If the code point is a key in 'table' emit its value; else if it is 0x20-0x7E or LF (0x0A) emit it unchanged; else drop it (CR, other control chars, combining marks, emoji, all other non-ASCII). Do NOT apply Unicode normalisation first; decomposed input (base letter + combining mark) therefore folds to the base letter.",
+      "name": "foldName(raw): 1) s = foldAscii(raw); 2) replace LF with space; 3) drop every char not in [A-Za-z0-9 .-]; 4) collapse runs of 2+ spaces to one space and trim both ends; 5) take the first 12 chars; 6) remove trailing spaces. Result may be '' (field omitted).",
+      "search": "foldForSearch(text) = ASCII-lowercase(foldAscii(text)). Turkish-aware: I, İ, ı and i all become i.",
+      "table": {
+        "ç": "c", "Ç": "C", "ğ": "g", "Ğ": "G", "ı": "i", "İ": "I",
+        "ö": "o", "Ö": "O", "ş": "s", "Ş": "S", "ü": "u", "Ü": "U",
+        "â": "a", "Â": "A", "î": "i", "Î": "I", "û": "u", "Û": "U",
+        "ê": "e", "Ê": "E", "ə": "e", "Ə": "E",
+        "à": "a", "á": "a", "ä": "a", "ã": "a", "å": "a", "ā": "a",
+        "À": "A", "Á": "A", "Ä": "A", "Ã": "A", "Å": "A", "Ā": "A",
+        "è": "e", "é": "e", "ë": "e", "ē": "e",
+        "È": "E", "É": "E", "Ë": "E", "Ē": "E",
+        "ì": "i", "í": "i", "ï": "i", "ī": "i",
+        "Ì": "I", "Í": "I", "Ï": "I", "Ī": "I",
+        "ò": "o", "ó": "o", "ô": "o", "õ": "o", "ø": "o", "ō": "o",
+        "Ò": "O", "Ó": "O", "Ô": "O", "Õ": "O", "Ø": "O", "Ō": "O",
+        "ù": "u", "ú": "u", "ū": "u", "Ù": "U", "Ú": "U", "Ū": "U",
+        "ñ": "n", "Ñ": "N", "ý": "y", "ÿ": "y", "Ý": "Y",
+        "ß": "ss", "æ": "ae", "Æ": "AE", "œ": "oe", "Œ": "OE", "ł": "l", "Ł": "L",
+        "ś": "s", "Ś": "S", "ź": "z", "Ź": "Z", "ż": "z", "Ż": "Z", "ć": "c", "Ć": "C", "ń": "n", "Ń": "N",
+        "č": "c", "Č": "C", "š": "s", "Š": "S", "ž": "z", "Ž": "Z",
+        " ": " ", " ": " ", " ": " ", "\t": " ",
+        "‘": "'", "’": "'", "‚": "'", "′": "'",
+        "“": "\"", "”": "\"", "„": "\"",
+        "–": "-", "—": "-", "−": "-",
+        "…": "...", "·": "."
+      }
+    },
+    "geohash": {
+      "precision": 7,
+      "approxCell": "~153 m x 153 m at the equator",
+      "alphabet": "0123456789bcdefghjkmnpqrstuvwxyz",
+      "encode": "Standard Niemeyer geohash: intervals lat [-90,90], lon [-180,180]; bits alternate starting with LONGITUDE; for each bit mid = (min+max)/2, value >= mid -> bit 1 and min = mid, else bit 0 and max = mid; every 5 bits (MSB first) -> one alphabet char. Lowercase output.",
+      "decode": "Reverse: returns cell centre (lat, lon) and half-size errors (latErr, lonErr) in degrees."
+    },
+    "decoder": {
+      "input": "Any text (a whole SMS, a pasted chat, a QR payload).",
+      "steps": [
+        "1. Normalise separators: replace every match of the regex [ \\t\\r\\n\\u00A0]*\\|[ \\t\\r\\n\\u00A0]* with a single '|'. No other whitespace is changed.",
+        "2. Scan (on the normalised text s) for candidates, for each index i ascending: s[i] is 'I' or 'i'; i == 0 or s[i-1] is not an ASCII letter/digit; then 1-3 ASCII digits (greedy, at most 3) = version, immediately followed by '|' at index k. Then find the smallest j >= k such that s[j] == '|', s[j+1] is 'C' or 'c', s[j+2] and s[j+3] are RFC 4648 base32 chars (case-insensitive), and s[j+4] is end of text or not an ASCII letter/digit; abort this i if a CR or LF is met before such j. Candidate = { version, body = s[k..j) (empty or starting with '|'), crc = s[j+2..j+4) }. Equivalent regex: (?<![A-Za-z0-9])[Ii](\\d{1,3})((?:\\|[^|\\r\\n]*)*?)\\|[Cc]([A-Za-z2-7]{2})(?![A-Za-z0-9]).",
+        "3. Decode candidates left to right; return the first one that decodes ok. If none decodes ok return the error of the leftmost candidate. If there are no candidates return NOT_FOUND.",
+        "4. Per candidate, in this order (first failure wins): (a) version != '1' (exact string; '01' is unknown) -> UNKNOWN_VERSION. (b) prefix = 'I' + version + body; any char outside 0x20-0x7E -> MALFORMED. (c) crcChars(prefix) != asciiUpper(crc) -> BAD_CRC. (d) fields = body == '' ? [] : split(body without its leading '|', '|'); fields empty -> MISSING_FIELD. (e) fields[0] must be exactly 1 char and asciiUpper of it in S H T I U else BAD_STATE. (f) for each following field left to right: empty -> MALFORMED; tag = asciiUpper(first char) must be one of P J B N G T U else MALFORMED; its position in order P,J,B,N,G,T,U must be strictly greater than the previous tag's (covers repeats and wrong order) else MALFORMED; then validate the value (rest of the field) per tag: P/J ^[0-9]$ else OUT_OF_RANGE; B ^[0-3]$ else OUT_OF_RANGE; N 1-6 letters (case-insensitive) each in W F M X C E, no repeats, else BAD_NEEDS (any order accepted, output canonical order); G exactly 7 geohash-alphabet chars case-insensitive else BAD_GEOHASH (output lowercase); T ^[0-9]{10}$ and valid calendar minute (month 1-12, day within month incl. leap years, hour 0-23, minute 0-59, year 2000+yy) else BAD_TIME; U must match ^[A-Za-z0-9.-](?:[A-Za-z0-9 .-]{0,10}[A-Za-z0-9.-])?$ and contain no double space else BAD_NAME (case preserved as received). (g) no T field -> MISSING_FIELD.",
+        "5. Output on success: fields in key order state, people?, injured?, building?, needs (always an array, canonical order, possibly empty), geohash?, t (YYYY-MM-DDTHH:mm:00Z), name?; absent optional fields are omitted (not null). Plus code = encoder(fields) (canonical form: uppercase tags/state/needs, lowercase geohash, name as received, recomputed CRC)."
+      ],
+      "tolerance": [
+        "whitespace (space, tab, CR, LF, NBSP) adjacent to '|' separators",
+        "code embedded anywhere in longer text, preceded/followed by non-alphanumeric chars",
+        "any letter case (version tag, state, tags, needs, geohash, crc; the CRC is computed over the uppercased prefix)",
+        "needs letters in any order",
+        "several codes in one text (first valid wins; decodeAll returns all valid)"
+      ]
+    },
+    "errors": {
+      "NOT_FOUND": "no candidate code in the text",
+      "UNKNOWN_VERSION": "version is not 1",
+      "MALFORMED": "non-ASCII inside the code, empty field, unknown tag, or fields out of order/repeated",
+      "BAD_CRC": "checksum mismatch",
+      "MISSING_FIELD": "state or T missing (decoder) / t missing (encoder)",
+      "BAD_STATE": "state not in S H T I U",
+      "OUT_OF_RANGE": "P/J not 0-9 or B not 0-3",
+      "BAD_NEEDS": "unknown, repeated or empty needs",
+      "BAD_GEOHASH": "geohash invalid length or chars",
+      "BAD_TIME": "time malformed, invalid calendar value, or outside 2000-2099",
+      "BAD_NAME": "name invalid (decoder) or not a string (encoder)"
+    },
+    "sms": {
+      "budget": 160,
+      "body": "<code> <ASCII-folded human line>, truncated with '...' so the total is <= 160 chars. The human line is informative only; the code is authoritative."
+    }
+  }
+}

@@ -1,0 +1,5 @@
+"CFBundleDisplayName" = "Iris";
+"NSMicrophoneUsageDescription" = "Iris records your voice note only while you hold the record button, to turn it into a status message. Audio stays on your phone.";
+"NSSpeechRecognitionUsageDescription" = "Iris turns your voice note into text on your phone so it can prepare your status message.";
+"NSLocationWhenInUseUsageDescription" = "Iris adds your approximate location to a status only when you tap Add location. It is shared only in the message you send.";
+"NSCameraUsageDescription" = "Iris uses the camera only while you scan a status or family invite QR code. Nothing is recorded or uploaded.";

@@ -1,0 +1,60 @@
+/* Volunteer desk (owned by the desk feature agent). Uses theme tokens from ui/theme.css. */
+
+.desk-textarea { min-height: 160px; font-family: var(--font-mono); font-size: 0.9rem; }
+
+.desk-file { position: relative; overflow: hidden; }
+.desk-file input[type="file"] {
+  position: absolute; inset: 0; opacity: 0; cursor: pointer; width: 100%; height: 100%;
+}
+.desk-file:focus-within { outline: 3px solid var(--focus); outline-offset: 2px; }
+
+.desk-note { margin: 0; }
+
+.desk-consent { border-width: 2px; border-color: var(--help); background: var(--help-bg); }
+.desk-consent h3 { margin: 0; }
+.desk-consent p { margin: 0; }
+
+.desk-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.desk-chip {
+  min-height: 40px; padding: 0 14px; border-radius: 999px; border: 2px solid var(--border);
+  background: var(--surface); color: var(--text); font: inherit; font-weight: 600; cursor: pointer;
+  display: inline-flex; align-items: center; gap: 8px;
+}
+.desk-chip[aria-pressed="true"] { background: var(--text); color: var(--bg); border-color: var(--text); }
+.desk-chip-count { font-variant-numeric: tabular-nums; opacity: 0.8; }
+
+.desk-controls { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) auto; gap: 12px; align-items: end; }
+@media (max-width: 640px) { .desk-controls { grid-template-columns: 1fr; } }
+
+.desk-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.desk-item {
+  border: 1px solid var(--border); border-left: 6px solid var(--border); border-radius: var(--radius-sm);
+  background: var(--surface); padding: 12px 14px; display: flex; flex-direction: column; gap: 8px; min-width: 0;
+}
+.desk-item[data-label="rescue"] { border-left-color: var(--danger); }
+.desk-item[data-label="medical"] { border-left-color: var(--help); }
+.desk-item[data-label="supplies"] { border-left-color: var(--info); }
+.desk-item[data-label="info"] { border-left-color: var(--safe); }
+.desk-item[data-label="duplicate"] { border-left-color: var(--border); opacity: 0.85; }
+
+.desk-item-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.desk-item-index { font-family: var(--font-mono); color: var(--text-muted); font-size: 0.85rem; }
+.desk-item-meta { color: var(--text-muted); font-size: 0.85rem; overflow-wrap: anywhere; }
+.desk-item-summary { margin: 0; font-weight: 600; overflow-wrap: anywhere; }
+.desk-item-text { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.desk-item-text.clamped { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.desk-facts { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 0; font-size: 0.92rem; }
+.desk-facts div { display: flex; gap: 6px; min-width: 0; }
+.desk-facts dt { color: var(--text-muted); }
+.desk-facts dd { margin: 0; overflow-wrap: anywhere; }
+.desk-item-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
+.desk-item-foot .select { min-height: 40px; }
+
+.desk-label { font-weight: 700; }
+.desk-label-rescue { color: var(--danger); background: var(--danger-bg); }
+.desk-label-medical { color: var(--help); background: var(--help-bg); }
+.desk-label-supplies { color: var(--info); background: var(--info-bg); }
+.desk-label-info { color: var(--safe); background: var(--safe-bg); }
+.desk-label-duplicate { color: var(--text-muted); background: var(--surface-2); }
+
+.desk-link { background: none; border: 0; padding: 0; color: var(--focus); font: inherit; cursor: pointer; text-decoration: underline; min-height: 32px; }

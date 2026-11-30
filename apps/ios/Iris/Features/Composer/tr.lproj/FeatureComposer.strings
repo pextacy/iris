@@ -1,0 +1,157 @@
+/* Composer özelliği (Türkçe) */
+"title" = "Durum yaz";
+"intro" = "Nasıl olduğunu söyle ya da yaz. Iris bunu ailenin internet olmadan da okuyabileceği tek bir kısa SMS'e çevirir.";
+
+"input.header" = "Mesajın";
+"input.placeholder" = "Örn. İyiyim, annem yanımda, bina hasarlı, su lazım";
+"input.a11y" = "Mesajın";
+"lang.label" = "Mesaj dili";
+
+"voice.hold" = "Konuşmak için basılı tut";
+"voice.release" = "Bitirmek için bırak";
+"voice.listening" = "Dinleniyor…";
+"voice.onDevice" = "Konuşma bu cihazda tanındı";
+"voice.server" = "Bu dil için cihazda konuşma tanıma yok: Apple sunucusu kullanılır ve internet gerekir";
+"voice.start.a11y" = "Sesli notu başlat";
+"voice.stop.a11y" = "Sesli notu durdur";
+"voice.hint.a11y" = "Kaydetmek için basılı tut. VoiceOver ile başlatmak için çift dokun, durdurmak için tekrar çift dokun.";
+"voice.transcript.a11y" = "Canlı metin";
+"voice.error.speechDenied" = "Iris için konuşma tanıma kapalı. Ayarlar'dan açabilir ya da mesajını yazabilirsin.";
+"voice.error.micDenied" = "Iris için mikrofon erişimi kapalı. Ayarlar'dan açabilir ya da mesajını yazabilirsin.";
+"voice.error.language" = "Bu dil için sesli giriş yok. Lütfen mesajını yaz.";
+"voice.error.unavailable" = "Sesli giriş şu anda kullanılamıyor. Lütfen mesajını yaz.";
+"voice.error.audio" = "Mikrofon başlatılamadı. Lütfen mesajını yaz.";
+"voice.error.noMic" = "Mikrofon bulunamadı. Lütfen mesajını yaz.";
+"voice.error.noSpeech" = "Ses duyulmadı. Konuşurken düğmeyi basılı tut.";
+
+"action.fill" = "Mesajdan durumu doldur";
+"action.filling" = "Mesajın okunuyor…";
+"action.manual" = "Formu kendim doldurayım";
+"action.done" = "Bitti";
+"action.ok" = "Tamam";
+"action.send" = "Göndermek için SMS'i aç";
+"action.send.hint" = "Mesajlar uygulamasını metin dolu olarak açar. Kime göndereceğini sen seçer ve Gönder'e sen dokunursun.";
+"action.copy" = "Kopyala";
+"action.share" = "Paylaş";
+"action.startOver" = "Baştan başla";
+
+"ai.hint.onDevice" = "Cihazdaki model kullanılır: internetsiz çalışır, mesajın bu telefonda kalır.";
+"ai.hint.cloud" = "Bu cihazda yerel model yok: bulut modeli kullanılır. Mesajın Firebase üzerinden Gemini'ye gönderilir.";
+"ai.hint.trCloud" = "Cihazdaki model Türkçeyi desteklemeyebilir. Başarısız olursa bulut modeli kullanılır.";
+"ai.hint.trNoCloud" = "Cihazdaki model Türkçeyi desteklemeyebilir. Başarısız olursa Iris anahtar kelimelerden doldurabildiğini doldurur.";
+"ai.hint.none" = "Şu anda yapay zekâ yok. Iris anahtar kelimelerden doldurabildiğini doldurur. Her alanı kontrol et.";
+
+"review.header" = "Durumunu kontrol et";
+"review.hint" = "Mesajlar'da Gönder'e dokunana kadar hiçbir şey gönderilmez. Yanlış olanı düzelt.";
+"origin.keywords" = "Anahtar kelime";
+"origin.manual" = "Elle";
+"fill.note.noAI" = "Yapay zekâ modeli yok; form anahtar kelimelerden dolduruldu.";
+"fill.note.aiFailed" = "Yapay zekâ modeli mesajı okuyamadı; form anahtar kelimelerden dolduruldu.";
+"fill.note.invalid" = "Yapay zekânın cevabı geçersizdi ve kullanılmadı.";
+"fill.note.dropped" = "Yapay zekânın bazı alanları geçersizdi ve boş bırakıldı. Lütfen doldur.";
+"fill.note.keywordsEmpty" = "Açık bir bilgi bulunamadı. Lütfen aşağıdan durumunu seç.";
+
+"field.state" = "Nasılsın?";
+"field.state.required" = "Mesajı hazırlamak için birini seç.";
+"field.people" = "Yanımdaki kişi sayısı";
+"field.injured" = "Yanımdaki yaralı sayısı";
+"field.building" = "Bina";
+"field.needs" = "İhtiyaçlar";
+"field.name" = "Adın";
+"field.name.placeholder" = "Ad (isteğe bağlı)";
+"field.name.folded" = "Kodda: %@";
+"field.name.remember" = "Adımı bu telefonda hatırla";
+
+"state.S" = "Güvendeyim";
+"state.H" = "Yardım lazım";
+"state.T" = "Enkaz altındayım";
+"state.I" = "Yanımda yaralı var";
+"state.U" = "Belirsiz";
+
+"building.0" = "Bina sağlam";
+"building.1" = "Hasarlı";
+"building.2" = "Yıkıldı";
+"building.3" = "Dışarıdayız";
+
+"need.W" = "Su";
+"need.F" = "Yiyecek";
+"need.M" = "İlaç";
+"need.X" = "Barınak";
+"need.C" = "Şarj";
+"need.E" = "Kurtarma ekibi";
+
+"count.notStated" = "Belirtilmedi";
+"count.set" = "Belirt";
+"count.increase" = "Artır";
+"count.decrease" = "Azalt";
+"count.clear" = "Temizle";
+
+"location.header" = "Konum (isteğe bağlı)";
+"location.add" = "Konumumu ekle";
+"location.locating" = "Konum bulunuyor…";
+"location.added" = "Konum eklendi (bölge kodu %@, yaklaşık 150 m)";
+"location.approximate" = "Iris'e yalnızca yaklaşık konum izni verilmiş; konum birkaç km sapabilir.";
+"location.remove" = "Konumu kaldır";
+"location.privacy" = "Konumun yalnızca düğmeye dokunursan eklenir ve yalnızca bu mesajda paylaşılır. GPS internetsiz çalışır.";
+"location.error.denied" = "Iris için konum erişimi kapalı. Ayarlar'dan açabilir ya da konumsuz gönderebilirsin.";
+"location.error.failed" = "Konum alınamadı. Açık havada tekrar dene ya da konumsuz gönder.";
+
+"preview.header" = "Mesaj önizlemesi";
+"preview.needState" = "Mesajı görmek için nasıl olduğunu seç.";
+"preview.error" = "Kod oluşturulamadı (alan: %@). Lütfen formu kontrol et.";
+"preview.code" = "Iris kodu";
+"preview.code.a11y" = "Iris kodu: %@";
+"preview.sms" = "SMS metni";
+"preview.budget" = "%d / %d karakter (tek SMS)";
+"preview.budget.a11y" = "%d / %d karakter, tek SMS'e sığıyor";
+"preview.notGsm" = "Bu metinde SMS'i uzatabilecek bir karakter var.";
+"preview.youSend" = "Iris hiçbir zaman kendi başına mesaj göndermez. Alıcıları sen seçer, Gönder'e sen dokunursun.";
+
+"sms.unavailable.title" = "SMS kullanılamıyor";
+"sms.unavailable.body" = "Bu cihaz SMS ekranını açamıyor. Mesaj kopyalandı: herhangi bir mesajlaşma uygulamasına yapıştırabilirsin.";
+
+"toast.sent" = "Gönderildi. Son durumun olarak kaydedildi.";
+"toast.sendFailed" = "Mesaj gönderilmedi. Tekrar dene.";
+"toast.copied" = "Kopyalandı. Son durumun olarak kaydedildi.";
+
+"last.header" = "Son durumun";
+"last.hint" = "Aile panonda gösterilir.";
+
+"safety.note" = "Iris bir acil durum hizmeti değildir ve AFAD, Kızılay ya da herhangi bir kurumla bağlantılı değildir. Tehlikedeysen 112'yi ara.";
+
+/* Önizleme (VoiceOver) */
+"preview.sms.a11y" = "SMS metni: %@";
+"preview.shortened" = "Açıklama tek SMS'e sığması için kısaltıldı. Kod eksiksiz.";
+
+/* Aile için çevrilmiş satır (çevrimiçi) */
+"translate.header" = "Aile için satır ekle (isteğe bağlı)";
+"translate.hint" = "İnternet varken Iris açıklamanızı başka bir dilde ekleyebilir. Kod asla çevrilmez. Göndermeden önce kontrol edersiniz.";
+"translate.target" = "Aile dili";
+"translate.none" = "Ek satır yok";
+"translate.action" = "Açıklamayı çevir";
+"translate.working" = "Çevriliyor…";
+"translate.result" = "Eklenen satır (%@)";
+"translate.result.a11y" = "%1$@ dilinde eklenen satır: %2$@";
+"translate.included.a11y" = "%@ dilinde bir satır içerir";
+"translate.check" = "Makine çevirisi, SMS için özel harfler olmadan yazıldı. İsimleri ve sayıları kontrol edin.";
+"translate.remove" = "Eklenen satırı kaldır";
+"translate.note.offline" = "Çeviri için internet gerekir. Mesajınız çeviri olmadan da çalışır.";
+"translate.note.noAI" = "Çeviri için kullanılabilir yapay zekâ modeli yok. Mesajınız çeviri olmadan da çalışır.";
+"translate.note.failed" = "Çeviri başarısız oldu. Mesajınız çeviri olmadan da çalışır.";
+"translate.note.invalid" = "Çeviri geçersizdi ve atıldı.";
+"translate.drop.tooLong" = "Eklenen satır tek SMS'e sığmıyor, bu yüzden eklenmedi.";
+"translate.drop.containsCode" = "Çeviride koda benzeyen bir metin vardı, bu yüzden eklenmedi.";
+"translate.drop.notLatin" = "Bu çeviri SMS harfleriyle yazılamıyor, bu yüzden eklenmedi.";
+"translate.drop.empty" = "Çeviri boş ya da açıklamanızla aynı, bu yüzden eklenmedi.";
+
+/* VoiceOver duyuruları */
+"a11y.filled.aiOnDevice" = "Form cihazdaki modelle dolduruldu. Lütfen her alanı kontrol edin.";
+"a11y.filled.aiCloud" = "Form bulut modeliyle dolduruldu. Lütfen her alanı kontrol edin.";
+"a11y.filled.keywords" = "Form anahtar kelimelerden dolduruldu. Lütfen her alanı kontrol edin.";
+"a11y.filled.manual" = "Boş form açıldı. Durumunuzu seçin.";
+"a11y.sms.ready" = "SMS hazır, %d / %d karakter.";
+"a11y.sms.tooLong" = "Mesaj çok uzundu. Açıklama tek SMS'e sığması için kısaltıldı.";
+"a11y.location.added" = "Konum mesaja eklendi.";
+"a11y.location.removed" = "Konum mesajdan kaldırıldı.";
+"a11y.translation.added" = "Çevrilmiş satır mesaja eklendi.";
+"a11y.translation.removed" = "Çevrilmiş satır kaldırıldı.";

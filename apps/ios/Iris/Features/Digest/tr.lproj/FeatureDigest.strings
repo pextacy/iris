@@ -1,0 +1,57 @@
+/* Duyuru özeti + çeviri (Türkçe) */
+"title" = "Duyuru özeti";
+"entry" = "Özet";
+"entry.a11y" = "Duyuru özeti";
+"intro" = "Uzun bir duyuruyu yapıştırın. İnternet varken Iris onu 3 satıra kısaltır, bağlantılarını listeler ve özeti aileniz için çevirebilir.";
+"disclaimer" = "Özet yalnızca yapıştırdığınız metni kullanır. Her zaman asıl duyuruyu kontrol edin. Iris'in AFAD, Kızılay veya herhangi bir kurumla bağlantısı yoktur. Tehlikedeyseniz 112'yi arayın.";
+
+"disabled.title" = "Özet kapalı";
+"disabled.body" = "Duyuru özeti şu anda kullanılamıyor.";
+
+"offline.title" = "Çevrimdışısınız";
+"offline.body" = "Özet ve çeviri için internet gerekir. Yapıştırılan metindeki bağlantılar yine aşağıda listelenir.";
+"cloud.fallback.onDevice" = "Bunun yerine cihazdaki model kullanılacak. Uzun duyurular daha uzun sürebilir.";
+"cloud.fallback.none" = "Kullanılabilir yapay zekâ modeli yok; özet ve çeviri kapalı.";
+
+"input.header" = "Duyuru";
+"input.placeholder" = "Duyuru metnini buraya yapıştırın";
+"input.a11y" = "Duyuru metni";
+"input.count" = "%d karakter";
+"input.tooLong" = "%d karakter: yalnızca ilk %d karakter özetlenir";
+"source.label" = "Duyurunun kaynağı";
+"source.placeholder" = "Nereden geldi? (isteğe bağlı)";
+"lang.label" = "Özet dili";
+
+"action.summarise" = "3 satırda özetle";
+"action.summarising" = "Özetleniyor…";
+"action.summarise.hint" = "Yapıştırılan metni yapay zekâ modeline gönderir ve 3 satırlık özet gösterir.";
+"action.clear" = "Temizle";
+"action.copy" = "Kopyala";
+"action.done" = "Bitti";
+"action.translate" = "Çevir";
+"action.translating" = "Çevriliyor…";
+
+"result.header" = "Özet";
+"result.note" = "Özetler hatalı olabilir. Sayılar, saatler ve yerler metninizle karşılaştırılır.";
+"line.unverified" = "Asıl metinde yok: %@. Duyuruyu kontrol edin.";
+
+"links.header" = "Duyurudaki bağlantılar";
+"links.found.header" = "Metinde bulunan bağlantılar";
+"links.none" = "Bağlantı bulunamadı.";
+"links.host" = "%@ açılır";
+"links.hint" = "Bağlantıyı tarayıcıda açar.";
+"links.note" = "Yalnızca metninizde geçen bağlantılar gösterilir.";
+"links.dropped" = "Yapay zekânın verdiği %d bağlantı metninizde yoktu ve kaldırıldı.";
+
+"translate.header" = "Özeti çevir";
+"translate.target" = "Dil";
+"translate.codesChanged" = "Çeviride bir durum kodu değişti (%@). Asıl kodu kullanın.";
+"translate.note" = "Makine çevirisi. İsimler, sayılar ve yerler değişmemeli: kontrol edin.";
+
+"error.noModel" = "Şu anda kullanılabilir yapay zekâ modeli yok. İnternet varken tekrar deneyin.";
+"error.invalid" = "Yapay zekâ yanıtı geçersizdi ve atıldı. Tekrar deneyin.";
+"error.failed" = "Yapay zekâ isteği başarısız oldu. Tekrar deneyin.";
+
+"a11y.ready" = "Özet hazır, %d satır.";
+"a11y.translated" = "Çeviri hazır.";
+"a11y.copied" = "Kopyalandı.";

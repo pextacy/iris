@@ -1,0 +1,110 @@
+/* Prepare feature (English). Guide text itself is never in this file: it is quoted from guides/<lang>/pack.json. */
+"intro" = "Make your household plan before a disaster. Everything here stays on this phone and works without internet.";
+"summary.plan" = "Plan";
+"summary.bag" = "Go-bag";
+"guide.language" = "Guide language";
+"guide.language.footer" = "Checklist items and tips are quoted word for word from the stored guide in this language.";
+"guide.missing" = "The guide pack could not be loaded. You can still fill in your plan.";
+
+"tips.fromGuide" = "From the guide";
+"tips.overview" = "What the guide says about planning";
+"tips.communication" = "From the guide: staying in touch";
+"tips.bag" = "From the guide: why and where";
+"tips.bagCare" = "From the guide: keeping the bag ready";
+
+"members.header" = "Household";
+"members.footer" = "Add everyone you are responsible for. Notes are for needs to remember, such as medication, a mobility aid or a pet.";
+"members.empty" = "No one added yet.";
+"members.add" = "Add person";
+"member.name" = "Name";
+"member.phone" = "Phone (optional)";
+"member.notes" = "Needs to remember (optional)";
+
+"meeting.header" = "Meeting points";
+"meeting.footer" = "Agree on these with your household and practise getting there.";
+"meeting.nearHome" = "Near home";
+"meeting.outsideArea" = "Outside the neighbourhood";
+"meeting.assembly" = "Assembly area";
+"meeting.place" = "Place or address";
+"meeting.notes" = "How to get there, landmarks (optional)";
+
+"outOfArea.header" = "Out-of-area contact";
+"outOfArea.footer" = "Someone in another city. Everyone in the household reports to this person by SMS.";
+"inCity.header" = "In-city support person";
+"inCity.footer" = "A relative or neighbour in your city you can turn to for help.";
+"contact.name" = "Name";
+"contact.phone" = "Phone";
+"contact.city.outOfArea" = "City";
+"contact.city.inCity" = "Neighbourhood (optional)";
+"contact.message" = "Message this contact";
+"contact.message.hint" = "Opens Messages. You write and send the message yourself.";
+
+"bag.header" = "Go-bag checklist";
+"bag.clear" = "Clear packed marks";
+"bag.clear.confirm" = "Clear all packed marks? Your own items stay in the list.";
+"custom.header" = "Added by you";
+"custom.footer" = "Your own items. These are not from the guide.";
+"custom.placeholder" = "Add an item";
+"custom.add" = "Add item";
+
+"share.plan" = "Share plan as text";
+"share.footer" = "Opens the share sheet. You choose who gets it. Location is never added.";
+"share.title" = "Our household emergency plan (Iris)";
+"share.emergency" = "Emergency: call 112.";
+
+"sync.header" = "Family sync (optional)";
+"sync.footer" = "Shares the plan (not the checklist) with your family group. The newest plan wins. Without a connection the upload waits on this phone.";
+"sync.familyId" = "Family ID";
+"sync.offline" = "Offline: uploads will wait until you are back online.";
+"sync.push" = "Upload";
+"sync.pull" = "Download";
+"sync.last" = "Last synced: %@";
+"sync.replace.title" = "Use the family plan?";
+"sync.replace.body" = "The family copy is newer. It will replace the plan on this phone.";
+"sync.replace.confirm" = "Replace";
+"sync.result.pushed" = "Plan uploaded to your family.";
+"sync.result.queued" = "Saved. It will upload when you are online.";
+"sync.result.pulled" = "Family plan downloaded.";
+"sync.result.localNewer" = "Your plan is already the newest.";
+"sync.result.remoteNewer" = "The family has a newer plan. Download it first.";
+"sync.result.nothing" = "Your family has not shared a plan yet.";
+"sync.result.denied" = "Not allowed. Check the family ID and that you joined the family.";
+"sync.result.unavailable" = "Cloud unavailable right now. Your plan is safe on this phone.";
+"sync.result.failed" = "Sync did not work (%@). Your plan is safe on this phone.";
+"sync.family.joined" = "Family group: %@";
+"sync.family.other" = "The plan currently syncs with another family ID: %@";
+"sync.family.use" = "Sync with this family group";
+"sync.family.none" = "Join or create a family group on the %@ tab to sync the plan, or type a family ID below.";
+"sync.manual" = "Use another family ID";
+"sync.result.kept" = "Kept the plan on this phone. The family copy was not changed.";
+"sync.remote.title" = "Family copy (changed %@)";
+"sync.remote.notSet" = "not set";
+"sync.remote.mine" = "This is the copy you uploaded.";
+"sync.remote.newer" = "The family copy is newer than the plan on this phone.";
+"sync.remote.older" = "The family copy is the same age or older than the plan on this phone.";
+"sync.remote.adopt" = "Use the family copy";
+"sync.remote.keep" = "Keep mine";
+
+"sources.header" = "Sources";
+"sources.footer" = "Guide pack %@. Quoted from public documents; Iris is not affiliated with these publishers.";
+
+"action.cancel" = "Cancel";
+"a11y.progress" = "%1$ld of %2$ld";
+"a11y.citation" = "Source passage %1$@, %2$@";
+"a11y.packed" = "Packed";
+"a11y.notPacked" = "Not packed";
+
+/* Ready-made "I'm safe" SMS to the out-of-area contact */
+"safe.title" = "Ready-made \"I'm safe\" message";
+"safe.intro" = "After an earthquake, tell your out-of-area contact with one SMS. The code uses the time at the moment you tap.";
+"safe.member" = "Household member";
+"safe.name" = "Name in the message";
+"safe.name.hint" = "In the code the name is written without Turkish letters, up to 12 characters.";
+"safe.people" = "People with me";
+"safe.people.none" = "Leave out";
+"safe.preview" = "Message preview";
+"safe.to" = "To: %@";
+"safe.noContact" = "First enter the out-of-area contact's phone in the plan.";
+"safe.open" = "Open in Messages";
+"safe.noApp" = "Messages is not available on this device. The message was copied; paste it into your SMS app.";
+"safe.note" = "No location is added. You send the message yourself; Iris never sends on its own.";

@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Family board strings (English, default). -->
+<resources>
+    <string name="board_title">Family board</string>
+    <string name="board_subtitle">Who is safe and who needs help. Works offline from the messages you paste or share.</string>
+
+    <!-- Paste -->
+    <string name="board_paste_title">Add messages</string>
+    <string name="board_paste_label">Paste an SMS or message with an Iris code</string>
+    <string name="board_paste_hint">Example: I1|S|P2|T2611181605|UAyse|C…</string>
+    <string name="board_paste_from_clipboard">Paste</string>
+    <string name="board_paste_read">Read codes</string>
+    <string name="board_paste_share_tip">Tip: in your SMS app, share a message to Iris and it is read automatically.</string>
+    <string name="board_paste_shared_received">Shared message read.</string>
+    <string name="board_paste_none">No Iris status code found in this text.</string>
+    <string name="board_paste_found">Codes read: %1$d. Board rows updated: %2$d.</string>
+    <string name="board_paste_invalid_title">Could not read:</string>
+
+    <!-- My status -->
+    <string name="board_my_title">My status</string>
+    <string name="board_my_empty">Create your status in the Status tab and send it by SMS. You can also paste your own code here to put it on the board.</string>
+    <string name="board_my_label">My status code</string>
+    <string name="board_my_publish">Put on board</string>
+    <string name="board_my_publish_family">Publish to family</string>
+    <string name="board_publish_local">Saved on this phone.</string>
+    <string name="board_publish_synced">Published to the family board.</string>
+    <string name="board_publish_queued">Saved. It will reach the family board when a connection appears.</string>
+    <string name="board_publish_kept_newer">The family board already has a newer status for this person.</string>
+    <string name="board_publish_cloud_unavailable">Saved on this phone. Cloud unavailable, so the family board was not updated.</string>
+    <string name="board_publish_failed">Saved on this phone. Family board update failed: %1$s</string>
+    <string name="board_publish_invalid">This is not a valid status code: %1$s</string>
+
+    <!-- Family -->
+    <string name="board_family_title">Family group</string>
+    <string name="board_family_none">Not in a family group. The board stays on this phone.</string>
+    <string name="board_family_cloud_unavailable">Cloud unavailable in this build. The board works on this phone only.</string>
+    <string name="board_family_offline_note">Creating or joining needs a connection once. After that the board syncs whenever a connection appears.</string>
+    <string name="board_family_name_label">Family name</string>
+    <string name="board_family_create">Create group</string>
+    <string name="board_family_join_label">Invite code</string>
+    <string name="board_family_join">Join</string>
+    <string name="board_family_joined">Family: %1$s</string>
+    <string name="board_family_unnamed">Family group</string>
+    <string name="board_family_code">Invite code: %1$s</string>
+    <string name="board_family_code_secret">Anyone with this code can join and see the board. Share it only with family.</string>
+    <string name="board_family_share">Share invite</string>
+    <string name="board_family_invite_intro">Join our Iris family board. In Iris, open Family and enter this invite code:</string>
+    <string name="board_family_share_received">Also share statuses I paste with the family</string>
+    <string name="board_family_leave">Leave group</string>
+    <string name="board_family_leave_confirm">Leave this family group? Your board stays on this phone.</string>
+    <string name="board_family_left">Left the family group.</string>
+    <string name="board_family_left_offline">Left on this phone. The group will be updated when a connection appears.</string>
+    <string name="board_family_created">Family group created.</string>
+    <string name="board_family_join_ok">Joined the family group.</string>
+    <string name="board_family_bad_id">That does not look like an invite code.</string>
+    <string name="board_family_failed">Could not reach the family group. Check the code and the connection.</string>
+    <string name="board_family_needs_connection">Cloud unavailable right now. Try again when there is a connection.</string>
+
+    <!-- List -->
+    <string name="board_list_title">Statuses</string>
+    <string name="board_list_empty">No statuses yet. Paste or share a message that contains an Iris code.</string>
+    <string name="board_origin_sms">from message</string>
+    <string name="board_origin_firestore">from family board</string>
+    <string name="board_origin_qr">from QR</string>
+    <string name="board_origin_manual">my status</string>
+    <string name="board_pending_sync">Waiting to sync</string>
+    <string name="board_updates_count">%1$d updates</string>
+    <string name="board_copy_code">Copy code</string>
+    <string name="board_remove">Remove</string>
+    <string name="board_remove_cd">Remove %1$s from this phone</string>
+    <string name="board_copied">Copied.</string>
+    <string name="board_clear">Clear board on this phone</string>
+    <string name="board_clear_confirm">Remove all statuses from this phone? The family board is not changed.</string>
+    <string name="board_cancel">Cancel</string>
+    <string name="board_confirm">OK</string>
+    <string name="board_card_cd">%1$s. %2$s. %3$s.</string>
+    <!-- QR of my status -->
+    <string name="board_my_show_qr">Show as QR</string>
+    <string name="board_qr_title">My status as QR</string>
+    <string name="board_qr_hint">Another phone with Iris can scan this with its camera. No connection needed.</string>
+    <string name="board_qr_cd">QR code of your status: %1$s</string>
+    <string name="board_qr_too_long">This status is too long for a QR code. Share the code as text instead.</string>
+    <string name="board_close">Close</string>
+
+    <!-- iris:// links -->
+    <string name="board_link_prefilled">Status from a link or QR code. Check it, then tap Read codes.</string>
+    <string name="board_link_family_prefilled">Invite code from a link. Check it, then tap Join.</string>
+    <string name="board_link_family_already">Invite link received, but you are already in a family group. Leave it first to join another.</string>
+
+    <!-- Per-person history -->
+    <string name="board_history_open">Show update history</string>
+    <string name="board_history_title">History: %1$s</string>
+    <string name="board_history_intro">Newest first. This phone keeps up to %1$d different statuses per person.</string>
+    <string name="board_history_current">Shown on the board</string>
+    <string name="board_history_place">Location (geohash): %1$s</string>
+    <string name="board_history_no_place">No location shared</string>
+    <string name="board_history_undecodable">This stored code could not be read.</string>
+</resources>

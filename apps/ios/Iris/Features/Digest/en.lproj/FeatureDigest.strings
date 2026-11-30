@@ -1,0 +1,57 @@
+/* Announcement digest + translation (English) */
+"title" = "Announcement digest";
+"entry" = "Digest";
+"entry.a11y" = "Announcement digest";
+"intro" = "Paste a long announcement. When you are online, Iris shortens it to 3 lines and lists its links, and can translate the summary for your family.";
+"disclaimer" = "The summary only uses the text you pasted. Always check the original announcement. Iris is not affiliated with AFAD, Kızılay or any authority. In danger, call 112.";
+
+"disabled.title" = "Digest is turned off";
+"disabled.body" = "The announcement digest is not available right now.";
+
+"offline.title" = "You are offline";
+"offline.body" = "Summary and translation need internet. Links in the pasted text are still listed below.";
+"cloud.fallback.onDevice" = "The on-device model will be used instead. Long announcements may take longer.";
+"cloud.fallback.none" = "No AI model is available, so summary and translation are turned off.";
+
+"input.header" = "Announcement";
+"input.placeholder" = "Paste the announcement text here";
+"input.a11y" = "Announcement text";
+"input.count" = "%d characters";
+"input.tooLong" = "%d characters: only the first %d are summarised";
+"source.label" = "Source of the announcement";
+"source.placeholder" = "Where is it from? (optional)";
+"lang.label" = "Summary language";
+
+"action.summarise" = "Summarise in 3 lines";
+"action.summarising" = "Summarising…";
+"action.summarise.hint" = "Sends the pasted text to the AI model and shows a 3-line summary.";
+"action.clear" = "Clear";
+"action.copy" = "Copy";
+"action.done" = "Done";
+"action.translate" = "Translate";
+"action.translating" = "Translating…";
+
+"result.header" = "Summary";
+"result.note" = "Summaries can be wrong. Numbers, times and places are checked against your text.";
+"line.unverified" = "Not in the original text: %@. Check the announcement.";
+
+"links.header" = "Links in the announcement";
+"links.found.header" = "Links found in the text";
+"links.none" = "No links found.";
+"links.host" = "Opens %@";
+"links.hint" = "Opens the link in your browser.";
+"links.note" = "Only links that appear in your text are shown.";
+"links.dropped" = "%d link(s) from the AI were not in your text and were removed.";
+
+"translate.header" = "Translate the summary";
+"translate.target" = "Language";
+"translate.codesChanged" = "A status code changed in the translation (%@). Use the original code.";
+"translate.note" = "Machine translation. Names, numbers and places should be unchanged: check them.";
+
+"error.noModel" = "No AI model is available right now. Try again when you are online.";
+"error.invalid" = "The AI answer was not valid and was discarded. Try again.";
+"error.failed" = "The AI request failed. Try again.";
+
+"a11y.ready" = "Summary ready, %d lines.";
+"a11y.translated" = "Translation ready.";
+"a11y.copied" = "Copied.";

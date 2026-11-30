@@ -1,0 +1,526 @@
+{
+  "lang": "tr",
+  "version": "2026.11.18",
+  "sources": [
+    {
+      "id": "afad-deprem-aninda",
+      "publisher": "AFAD (T.C. İçişleri Bakanlığı Afet ve Acil Durum Yönetimi Başkanlığı)",
+      "title": "Deprem Anında Neler Yapmalısınız?",
+      "url": "https://www.afad.gov.tr/deprem-aninda-neler-yapmalisiniz",
+      "date": "2026-11-18",
+      "licence": "Kamuya açık belge; alıntı kaynak gösterilerek yapılmıştır. Metin değiştirilmeden aktarılmıştır."
+    },
+    {
+      "id": "afadem-deprem",
+      "publisher": "AFAD — Afet ve Acil Durum Eğitim Merkezi (AFADEM)",
+      "title": "Deprem (Afete Karşı Alınacak Önlemler)",
+      "url": "https://www.afad.gov.tr/afadem/deprem",
+      "date": "2026-11-18",
+      "licence": "Kamuya açık belge; alıntı kaynak gösterilerek yapılmıştır. Metin değiştirilmeden aktarılmıştır."
+    },
+    {
+      "id": "afad-onlem",
+      "publisher": "AFAD (T.C. İçişleri Bakanlığı Afet ve Acil Durum Yönetimi Başkanlığı)",
+      "title": "Deprem Öncesi, Anı ve Sonrası Önlemini Al, Güvende Kal",
+      "url": "https://www.afad.gov.tr/deprem-oncesi-ani-ve-sonrasi-onlemini-al-guvende-kal",
+      "date": "2026-11-18",
+      "licence": "Kamuya açık belge; alıntı kaynak gösterilerek yapılmıştır. Metin değiştirilmeden aktarılmıştır."
+    },
+    {
+      "id": "afad-deprem-haftasi",
+      "publisher": "AFAD (T.C. İçişleri Bakanlığı Afet ve Acil Durum Yönetimi Başkanlığı)",
+      "title": "1-7 Mart Deprem Haftası’nı Hazırlık ile Değerlendirin (Basın Bülteni)",
+      "url": "https://www.afad.gov.tr/1-7-mart-deprem-haftasini-hazirlik-ile-degerlendirin",
+      "date": "2026-11-18",
+      "licence": "Kamuya açık belge; alıntı kaynak gösterilerek yapılmıştır. Metin değiştirilmeden aktarılmıştır."
+    },
+    {
+      "id": "afad-canta",
+      "publisher": "AFAD (T.C. İçişleri Bakanlığı Afet ve Acil Durum Yönetimi Başkanlığı)",
+      "title": "Afet ve Acil Durum Çantası Nasıl Hazırlanmalı?",
+      "url": "https://www.afad.gov.tr/afet-ve-acil-durum-cantasi-nasil-hazirlanmali",
+      "date": "2026-11-18",
+      "licence": "Kamuya açık belge; alıntı kaynak gösterilerek yapılmıştır. Metin değiştirilmeden aktarılmıştır."
+    },
+    {
+      "id": "afad-toplanma",
+      "publisher": "AFAD (T.C. İçişleri Bakanlığı Afet ve Acil Durum Yönetimi Başkanlığı)",
+      "title": "Afet ve Acil Durum Toplanma Alanları (Aile ve Bireyler İçin broşür)",
+      "url": "https://www.afad.gov.tr/kurumlar/afad.gov.tr/39521/xfiles/toplanma_alanlari.pdf",
+      "date": "2026-11-18",
+      "licence": "Kamuya açık belge; alıntı kaynak gösterilerek yapılmıştır. Metin değiştirilmeden aktarılmıştır."
+    },
+    {
+      "id": "afad-farkindalik",
+      "publisher": "AFAD Samsun İl Afet ve Acil Durum Müdürlüğü",
+      "title": "Afet Farkındalık Eğitimi (sunum)",
+      "url": "https://samsun.afad.gov.tr/kurumlar/samsun.afad/E-Kutuphane/Afet-Farkindalik-Egitimi/Afet-Farkindalik-Egitimi-Sunumu.pdf",
+      "date": "2026-11-18",
+      "licence": "Kamuya açık belge; alıntı kaynak gösterilerek yapılmıştır. Metin değiştirilmeden aktarılmıştır."
+    },
+    {
+      "id": "afad-ilk-6-saat",
+      "publisher": "AFAD İstanbul İl Afet ve Acil Durum Müdürlüğü",
+      "title": "Deprem Sonrası İlk 6 Saate Dikkat (Basın Bülteni)",
+      "url": "https://istanbul.afad.gov.tr/deprem-sonrasi-ilk-6-saate-dikkat---basin-bulteni",
+      "date": "2026-11-18",
+      "licence": "Kamuya açık belge; alıntı kaynak gösterilerek yapılmıştır. Metin değiştirilmeden aktarılmıştır."
+    },
+    {
+      "id": "afadem-yangin",
+      "publisher": "AFAD — Afet ve Acil Durum Eğitim Merkezi (AFADEM)",
+      "title": "Yangın (Afete Karşı Alınacak Önlemler)",
+      "url": "https://www.afad.gov.tr/afadem/yangin",
+      "date": "2026-11-18",
+      "licence": "Kamuya açık belge; alıntı kaynak gösterilerek yapılmıştır. Metin değiştirilmeden aktarılmıştır."
+    },
+    {
+      "id": "kizilay-ilk-yardim-cep",
+      "publisher": "Türk Kızılay",
+      "title": "İlk Yardım Cep Kitabı",
+      "url": "https://www.kizilay.org.tr/Upload/Dokuman/Dosya/ilk-yardim-cep-kitabi--28-11-2018-74712434.pdf",
+      "date": "2026-11-18",
+      "licence": "Kamuya açık belge; alıntı kaynak gösterilerek yapılmıştır. Kitap yalnızca bilgi amaçlıdır; beceri için Temel İlk Yardım Eğitimi gerekir."
+    }
+  ],
+  "passages": [
+    {
+      "id": "tr-afad-001",
+      "sourceId": "afad-deprem-aninda",
+      "section": "Deprem sırasında: bina içindeyseniz",
+      "text": "Kesinlikle panik yapmayınız. Sabitlenmemiş dolap, raf, pencere vb. eşyalardan uzak durunuz. Güvenli bir yer bulup, diz üstü ÇÖK, baş ve enseyi koruyacak şekilde KAPAN, düşmemek için sabit bir yere TUTUN hareketini yapın. Deprem sırasında sarsıntı durana kadar olduğunuz yerde kalın."
+    },
+    {
+      "id": "tr-afad-002",
+      "sourceId": "afad-deprem-aninda",
+      "section": "Deprem sırasında: bina içindeyseniz",
+      "text": "Cam, pencere, dışarıya bakan duvar ve kapılardan, aydınlatma tesisatı veya armatürü gibi üzerinize düşecek her tür eşyadan uzak durun. Sarsıntı başladığında yataktaysanız orada kalın. Üzerinize düşecek ağır bir eşya yoksa bir yastıkla başınızı koruyun; varsa en yakındaki güvenli alana geçin."
+    },
+    {
+      "id": "tr-afad-003",
+      "sourceId": "afad-deprem-aninda",
+      "section": "Deprem sırasında: kapılar ve çıkışlar",
+      "text": "Size yakın çok sağlam ve yüke dayanıklı bildiğiniz bir kapı değilse, kapıyı kullanmayın. Çoğu iç mekan kapısı basitçe inşa edilmiştir ve sizi korumaktan uzaktır. Merdivenlere ya da çıkışlara doğru koşmayın. Sarsıntı bitene kadar içeride kalın, ancak sarsıntı bitince dışarı çıkmak güvenlidir. Sarsıntı sırasında binayı terk etmeye çalışmayın. Araştırmalar, çoğu yaralanmanın bina içinde hareket ederken veya dışarı çıkmaya çalışırken oluştuğunu göstermektedir."
+    },
+    {
+      "id": "tr-afad-004",
+      "sourceId": "afad-deprem-aninda",
+      "section": "Deprem sırasında: balkon, asansör, telefon",
+      "text": "Balkona çıkmayın. Balkonlardan ya da pencerelerden atlamayın. Asansör kullanmayın. ACİL DURUMLARI ve YANGINLARI bildirmek dışında telefonları KULLANMAYIN. Kibrit ve çakmak YAKMAYIN, elektrik düğmelerine DOKUNMAYIN. Elektriklerin kesilebileceğinin; yangın alarmlarının çalışabileceğinin ve yangın söndürme sistemlerinin devreye girebileceğinin farkında olun"
+    },
+    {
+      "id": "tr-afad-005",
+      "sourceId": "afad-deprem-aninda",
+      "section": "Deprem sırasında: tekerlekli sandalye, mutfak ve iş yerleri",
+      "text": "Tekerlekli sandalyede iseniz tekerlekleri kilitleyerek başınızı ve boynunuzu korumaya alın. Mutfak, imalathane, laboratuvar gibi iş aletlerinin bulunduğu yerlerde; ocak, fırın vb. cihazları kapatın. Dökülebilecek malzeme ve maddelerden uzaklaşın."
+    },
+    {
+      "id": "tr-afad-006",
+      "sourceId": "afadem-deprem",
+      "section": "Deprem sırasında: pencereler ve asansörler",
+      "text": "Pencerelerden ve camdan yapılmış eşyalardan uzak durulmalıdır. Binalarda asansörlerin kapı yanlarına \"Deprem Sırasında Kullanılmaz\" levhası asılmalıdır."
+    },
+    {
+      "id": "tr-afad-007",
+      "sourceId": "afad-deprem-haftasi",
+      "section": "Deprem sırasında: özet",
+      "text": "Cam, pencere, dışarıya bakan duvar ve kapılardan, aydınlatma tesisatı veya armatürü gibi üzerinize düşecek her tür eşyadan uzak durun. Güvenli bir yer bulup, diz üstü ÇÖKün, başınızı ve ensenizi koruyacak şekilde KAPANın, düşmemek için sabit bir yere TUTUNun Merdivenlere, asansörlere ya da balkonlara doğru koşmayın."
+    },
+    {
+      "id": "tr-afad-008",
+      "sourceId": "afad-ilk-6-saat",
+      "section": "Deprem sırasında ve hemen sonrasında: ilk 6 saat",
+      "text": "Deprem sonrası ilk 6 saat, canların kurtulması için büyük önem taşıyor. İlk olarak deprem anında sakin kalın. Balkon, merdiven ve asansörlerden uzak durun. Çök, kapan, tutun hareketiyle hedefinizi küçültün."
+    },
+    {
+      "id": "tr-afad-009",
+      "sourceId": "afad-deprem-aninda",
+      "section": "Deprem sırasında: açık alandaysanız",
+      "text": "Dışarıda kalın. Enerji hatlarından, diğer binalardan, direklerden, ağaçlardan ve duvar diplerinden uzaklaşın. Açık arazide çömelerek etraftan gelen tehlikelere karşı hazırlıklı olun. Deniz kıyısından uzaklaşın. Toprak kayması, taş veya kaya düşebilecek yamaç altlarında bulunmayın. Böyle bir ortamda bulunuyorsanız, en seri şekilde güvenli bir ortama geçin."
+    },
+    {
+      "id": "tr-afad-010",
+      "sourceId": "afad-deprem-aninda",
+      "section": "Deprem sırasında: açık alandaysanız",
+      "text": "Binalardan düşebilecek baca, cam kırıkları ve sıvalara karşı tedbirli olun. Toprak altındaki kanalizasyon, elektrik ve gaz hatlarından gelecek tehlikelere karşı dikkatli olun. En büyük tehlike binaların dış duvarlarının yıkılmasıdır. Depremlerdeki ölümlerin önemli bir kısmını bina içinden dışarı kaçarak enkaz altında kalanlar oluşturabilmektedir."
+    },
+    {
+      "id": "tr-afad-011",
+      "sourceId": "afad-deprem-aninda",
+      "section": "Deprem sırasında: açık alandaysanız",
+      "text": "Deprem sırasındaki yer hareketi nadiren ölüme veya yaralanmaya sebep olur. Depremle ilgili çoğu ölüm çöken duvarlar, parçalanan camlar ve düşen eşyalardan kaynaklanmaktadır."
+    },
+    {
+      "id": "tr-afad-012",
+      "sourceId": "afad-deprem-aninda",
+      "section": "Deprem sırasında: araç kullanıyorsanız",
+      "text": "Araç kara yolunda seyir halindeyken sarsıntı olursa ve bulunduğunuz yer güvenli ise ( bina, ağaç, direkler yanında, üst geçit altlarında durmaktan sakınarak) yolu kapatmadan, sağa yanaşıp durun. Kontak anahtarını yerinde bırakıp, pencereler kapalı olarak araç içerisinde kalın. Sarsıntının geçmesini ihtiyatla bekleyin. Depremde hasar gören yol, köprü ve rampaları kullanmayın."
+    },
+    {
+      "id": "tr-afad-013",
+      "sourceId": "afad-deprem-aninda",
+      "section": "Deprem sırasında: araç kullanıyorsanız",
+      "text": "Normal trafikten, ağaçlardan, direklerden ve enerji nakil hatlarından mümkün olduğu kadar uzaklaşın. Ancak sarsıntı durduktan sonra açık alanlara gidin. Araç meskun mahallerde ise ya da güvenli bir yerde değilse aracı durdurun; kontak anahtarını üzerinde bırakarak aracı terk edin ve açık alanlara gidin."
+    },
+    {
+      "id": "tr-afad-014",
+      "sourceId": "afad-deprem-aninda",
+      "section": "Deprem sırasında: tünelde veya kapalı otoparkta",
+      "text": "Bir tünelin içinde iseniz ve çıkışa yakın değilseniz, aracınızı durdurup aşağıya inin ve aracınızın yanına yan yatarak ayaklarınızı karnınıza çekin, ellerinizi de başınızın üstüne kavuşturun. Kapalı bir otoparkta iseniz; arabanızın dışına çıkıp yanına yatın. Üzerinize yıkılacak tavan, tünel gibi büyük kitleler aracı belki ezecek, ama yok etmeyecektir. Araç içinde olduğunuz takdirde, üzerinize düşen bir parça ile ezilmenize sebep olabilir."
+    },
+    {
+      "id": "tr-afad-015",
+      "sourceId": "afad-deprem-aninda",
+      "section": "Deprem sırasında: metro ve toplu taşıma",
+      "text": "Gerekmedikçe, kesinlikle metro ve trenden inmeyin. Elektriğe kapılabilir veya diğer bir trenin çarpması ile zarar görebilirsiniz. Trenin içinde sıkıca tutturulmuş askı, korkuluk veya herhangi bir yere tutunun. Metro veya tren personeli tarafından verilen talimatları izleyin."
+    },
+    {
+      "id": "tr-afad-016",
+      "sourceId": "afad-deprem-aninda",
+      "section": "Deprem sonrası: vanalar ve tahliye",
+      "text": "Sarsıntı geçtikten sonra elektrik, gaz ve su vanalarını kapatın; soba ve ısıtıcıları söndürün. Diğer güvenlik önlemlerini alın; daha önceden hazırlanmış acil durum çantası ile gerekli olan eşya ve malzemeyi yanınıza alarak binayı daha önce tespit ettiğiniz yoldan derhal terk edip toplanma bölgesine gidin."
+    },
+    {
+      "id": "tr-afad-017",
+      "sourceId": "afad-onlem",
+      "section": "Deprem sonrası: binayı terk etmek",
+      "text": "Sarsıntı durduğunda, etrafınıza bakarak çevreniz ve kendi emniyetinizden emin olduktan sonra binayı terk edin. Sarsıntı bittikten sonra afet ve acil durum çantanızı yanınıza alarak toplanma bölgesine gidin. Deniz kenarındaysanız tsunami tehlikesine karşı sahilden uzaklaşıp mümkün olduğunca yüksek yerlere çıkın."
+    },
+    {
+      "id": "tr-afad-018",
+      "sourceId": "afadem-deprem",
+      "section": "Deprem sonrası: kapalı alandaysanız",
+      "text": "Önce kendi emniyetinizden emin olun. Sonra çevrenizde yardım edebileceğiniz kimse olup olmadığını kontrol edin. Dökülen tehlikeli maddeleri temizleyin. Acil durum çantanızı yanınıza alın, mahalle buluşma noktanıza doğru harekete geçin. Radyo ve televizyon gibi kitle iletişim araçlarıyla size yapılacak uyarıları dinleyin. Cadde ve sokakların acil yardım araçları için boş bırakın."
+    },
+    {
+      "id": "tr-afad-019",
+      "sourceId": "afadem-deprem",
+      "section": "Deprem sonrası: açık alandaysanız",
+      "text": "Çevrenizdeki hasara dikkat ederek bunları not edin. Hasarlı binalardan ve enerji nakil hatlarından uzak durun. Önce hemen yakın çevrenizde acil yardıma gerek duyanlara yardım edin. Sonra mahalle toplanma noktanıza gidin. Yardım çalışmalarına katılın. Özel ilgiye ihtiyacı olan afetzedelere -yaşlılar, bebekler, özürlüler- yardımcı olun."
+    },
+    {
+      "id": "tr-afad-020",
+      "sourceId": "afad-deprem-haftasi",
+      "section": "Deprem sonrası: özet",
+      "text": "Kibrit ya da çakmak yakmayın, elektrik düğmelerine dokunmayın. Gaz ve su vanalarını, gaz kokusu yoksa elektrik vanasını kapatın; soba ve ısıtıcıları söndürün. Afet ve acil durum çantanızı yanınıza alarak toplanma alanına gidin. Deprem sonrası yardıma ihtiyaç duyabilecek bebek, çocuk, yaşlı, engelli ve hamilelere destek olun."
+    },
+    {
+      "id": "tr-afad-021",
+      "sourceId": "afad-deprem-haftasi",
+      "section": "Deprem sonrası: resmi uyarıları takip etmek",
+      "text": "Radyo ve TV gibi kitle iletişim araçları ile sosyal medyadan yetkili kurumların size yapacağı uyarıları dinleyin. Cadde ve sokakları acil yardım araçları için boş bırakın."
+    },
+    {
+      "id": "tr-afad-022",
+      "sourceId": "afad-ilk-6-saat",
+      "section": "Deprem sonrası: ilk 6 saat",
+      "text": "Yangın ve patlamaları engellemek için ocağı, su vanasını ve gaz kokusu alınmıyorsa elektrik şalterini kapatın. Afet ve acil durum çantanızı yanınıza alarak hızlı adımlarla binayı terk edin. E-devlet üzerinde size belirtilen en yakın toplanma alanına yürüyerek gidiniz."
+    },
+    {
+      "id": "tr-afad-023",
+      "sourceId": "afad-ilk-6-saat",
+      "section": "Deprem sonrası: toplanma alanında beklemek ve araç kullanmamak",
+      "text": "Yetkililer çağrıda bulununcaya kadar toplanma alanında kalın. Toplanma alanından barınma alanına geçiş için yetkililerin yönlendirmelerini bekleyin. Acil yardım araçlarının hızlı ulaşım sağlamaları için ilk 6 saat aracınızı kesinlikle kullanmayın ve trafiğe çıkmayın."
+    },
+    {
+      "id": "tr-afad-024",
+      "sourceId": "afad-farkindalik",
+      "section": "Deprem sonrası: ikincil riskler",
+      "text": "İkincil risklere dikkat edin! Yangın Gaz kaçağı Hasarlı elektrik kabloları Devrilen enerji hatları Düşen nesneler Kirleticiler Devrilen veya hasar gören bacalar"
+    },
+    {
+      "id": "tr-afad-025",
+      "sourceId": "afad-farkindalik",
+      "section": "Deprem sonrası: tahliye",
+      "text": "Aksi söylenmediği takdirde, önceden belirlenmiş olan tahliye güzergahlarını kullanın Vaktiniz varsa tesisatları kapatın Afet ve acil durum çantanızı yanınıza alın Kapınızı kilitleyin Asansörleri kullanmayın Desteğe ihtiyacı olan kişilere yardım edin Sessiz olarak, seri bir şekilde güvenli alanlara ilerleyin Önceden belirlenmiş toplanma yerine gidin"
+    },
+    {
+      "id": "tr-afad-026",
+      "sourceId": "afad-onlem",
+      "section": "Gaz kokusu",
+      "text": "Eğer gaz kokusu alırsanız, gaz vanasını kapatın, camları ve kapıları açın, hemen binayı terk edin."
+    },
+    {
+      "id": "tr-afad-027",
+      "sourceId": "afadem-deprem",
+      "section": "Gaz kokusu ve deprem sonrası yangınlar",
+      "text": "Depremlerden sonra çıkan yangınlar oldukça sık görülen ikincil afetlerdir. Bu nedenle eğer gaz kokusu alırsanız, gaz vanasını kapatın. Camları ve kapıları açın. Hemen binayı terk edin."
+    },
+    {
+      "id": "tr-kizilay-001",
+      "sourceId": "kizilay-ilk-yardim-cep",
+      "section": "Gaz kokusu: olay yerini güvenli hale getirmek",
+      "text": "Gaz varlığı söz konusu ise; zehirlenmelerin önlenmesi için gerekli önlemler alınmalıdır. Gaz tüpünün vanası kapatılmalı, ortam havalandırılmalıdır. Kıvılcım oluşturacak ışıklandırma veya çağrı araçlarının kullanımına izin verilmemelidir."
+    },
+    {
+      "id": "tr-afad-028",
+      "sourceId": "afadem-yangin",
+      "section": "Yangın anında: ihbar ve ilk müdahale",
+      "text": "Telaşa kapılmadan çevrede yangın ihbar düğmesi varsa ona basılmalıdır, 110 nolu telefondan yangın itfaiyeye bildirilmelidir. Yangının adresi en kısa ve doğru şekilde mümkünse yangının cinsi ile birlikte (bina, benzin, ahşap, araç vb)bildirilmelidir. İtfaiye gelinceye kadar mümkünse yangını söndürmek için eldeki mevcut imkanlardan yararlanılmalıdır."
+    },
+    {
+      "id": "tr-afad-029",
+      "sourceId": "afadem-yangin",
+      "section": "Yangın anında: yayılmayı önlemek ve dumandan korunmak",
+      "text": "Yangın kapalı alandaysa yayılmasını önlemek için kapı ve pencereler kapatılmalıdır, Bunlar yapılırken kendimiz ve başkaları tehlikeye atılmamalıdır, Dumandan boğulmamak için yardım gelene kadar eğilerek ve sürünerek hareket edilmeli, ağız ve burun ıslak bez ya da mendille kapatılarak nefes alınmalıdır, Duman ve yanık kokusu başka odadan geliyorsa kapılar açılmamalı, kapıya dokunulmamalıdır."
+    },
+    {
+      "id": "tr-afad-030",
+      "sourceId": "afadem-yangin",
+      "section": "Yangın anında: çıkış yoksa, kıyafet tutuşursa, yanık",
+      "text": "Eğer alevler çoğalmışsa ve binadan çıkış olanaksızsa, yatak altlarına dolaplara saklanılmamalı, pencereden dışarıdakilerle iletişim kurulmaya çalışılmalıdır, Kıyafetiniz alev almışsa; koşmadan durup yere yatarak yuvarlanılmalıdır. Battaniye türü örtüler alınarak alevler boğulmaya çalışılmalıdır. Eğer vücudumuzda yanık varsa, hemen soğuk suya tutulmalıdır."
+    },
+    {
+      "id": "tr-afad-031",
+      "sourceId": "afadem-yangin",
+      "section": "Yangın söndürme tüpü",
+      "text": "YANGIN SÖNDÜRME TÜPLERİ; Kolayca ulaşılabilecek bir yerde tutulmalıdır. Yeri herkes tarafından bilinmelidir. Duvara sıkıca sabitlenmelidir. Her yıl ilgili firma tarafından bakımı yapılmalıdır. Bir kez kullanıldıktan sonra mutlaka tekrar doldurulmalıdır. YANGIN SÖNDÜRME TÜPLERİNİN KULLANIMI; Pimi çek, Ateşin kaynağına yönelt, Sık, Süpür"
+    },
+    {
+      "id": "tr-afad-032",
+      "sourceId": "afadem-yangin",
+      "section": "Konutlarda yangına karşı önlemler",
+      "text": "Soba, kalorifer ve mutfak ocakları dikkatli kullanılmalıdır, Elektrik tesisatından çıkabilecek yangınlara karşı tesisatın düzenli bakımı yaptırılmalıdır, Konut Yangınlarında tahliye zamanı çok kısıtlıdır, bu nedenle konutlar için tahliye planı yapılmalıdır. Yangınlarda erken uyarı çok önemlidir, bu nedenle her konutta mümkünse bir kaç tane duman dedektörü bulundurulmalı, bunların düzenli olarak kontrolleri yapılmalıdır."
+    },
+    {
+      "id": "tr-afad-033",
+      "sourceId": "afad-deprem-aninda",
+      "section": "Enkaz altında kaldıysanız",
+      "text": "Kibrit ve çakmak yakmayın. Hareket etmeyin ve toz kaldırmayın. Ağzınızı ve burnunuzu mendil ya da kıyafetinizle kapatın. Borulara ya da duvarlara vurarak yerinizi arama kurtarma ekiplerine bildirmeye çalışın ve ıslık çalın. Bağırmayı son çare olarak kullanın. Çünkü bağırmak tehlikeli boyutlarda toz yutmanıza neden olabilir."
+    },
+    {
+      "id": "tr-afad-034",
+      "sourceId": "afadem-deprem",
+      "section": "Yıkıntı altında mahsur kaldıysanız",
+      "text": "Paniklemeden durumunuzu kontrol edin. Hareket kabiliyetiniz kısıtlanmışsa çıkış için hayatınızı riske atacak hareketlere kalkışmayın. Biliniz ki kurtarma ekipleri en kısa zamanda size ulaşmak için çaba gösterecektir. Enerjinizi en tasarruflu şekilde kullanmak için hareketlerinizi kontrol altında tutun."
+    },
+    {
+      "id": "tr-afad-035",
+      "sourceId": "afadem-deprem",
+      "section": "Yıkıntı altında mahsur kaldıysanız",
+      "text": "El ve ayaklarınızı kullanabiliyorsanız su, kalorifer, gaz tesisatlarına, zemine vurmak suretiyle varlığınızı duyurmaya çalışın. Sesinizi kullanabiliyorsanız kurtarma ekiplerinin seslerini duymaya ve onlara seslenmeye çalışınız. Ancak enerjinizi kontrollü kullanın."
+    },
+    {
+      "id": "tr-afad-036",
+      "sourceId": "afad-deprem-aninda",
+      "section": "Artçı depremler",
+      "text": "Her büyük depremden sonra mutlaka artçı deprem olur. Artçı depremler zaman içerisinde seyrekleşir ve büyüklükleri azalır. Artçı depremler hasarlı binalarda zarara yol açabilir. Bu nedenle sarsıntılar tamamen bitene kadar hasarlı binalara girmeyin. Artçı depremler sırasında da ana depremde yapmanız gerekenleri yapın."
+    },
+    {
+      "id": "tr-kizilay-002",
+      "sourceId": "kizilay-ilk-yardim-cep",
+      "section": "İlk yardım: temel ilkeler",
+      "text": "Hasta/yaralının durumu değerlendirilmeli, Hasta/yaralının korku ve endişeleri giderilmeli, Hasta/yaralının yarasını görmesine izin verilmemeli, Hasta/yaralıları hareket ettirmeden müdahalede bulunulmalı, Ancak herhangi bir tehlike yok ise hasta ya da yaralı yerinden kımıldatılmamalıdır."
+    },
+    {
+      "id": "tr-kizilay-003",
+      "sourceId": "kizilay-ilk-yardim-cep",
+      "section": "İlk yardım: yaralıyı hareket ettirmemek",
+      "text": "Olay yerinde hasta/yaralılara müdahale; hızlı ancak sakin ve bilinçli bir şekilde yapılmalıdır. Eğer ilk yardım bilinmiyorsa asla hasta/yaralıya dokunulmamalı ve hasta/yaralı kımıldatılmamalıdır. Hasta/yaralılar yerlerinden kımıldatılmamalıdır."
+    },
+    {
+      "id": "tr-kizilay-004",
+      "sourceId": "kizilay-ilk-yardim-cep",
+      "section": "İlk yardım: 112'yi aramak",
+      "text": "Gerekli yardım kuruluşlarına (112) en hızlı şekilde haber verilmesidir. 112 arandığında kesin yer ve adres, kim, hangi numaradan arıyor, olayın tanımı, hasta ya da yaralı sayısı, durumu, nasıl bir yardım aldıkları açıklanmalıdır."
+    },
+    {
+      "id": "tr-kizilay-005",
+      "sourceId": "kizilay-ilk-yardim-cep",
+      "section": "İlk yardım: dış kanama",
+      "text": "Dış Kanamalarda İlk Yardım • Yara üzerine direkt baskı uygulayın. • Kanama durmazsa ikinci bir bez koyarak basıncı arttırın. • Gerekirse bandaj ile sarıp kanlanmış bezleri kaldırmadan basıncı arttırın. • Kanayan bölgeye en yakın basınç noktasına basınç uygulayın."
+    },
+    {
+      "id": "tr-kizilay-006",
+      "sourceId": "kizilay-ilk-yardim-cep",
+      "section": "İlk yardım: dış kanama",
+      "text": "• Kanayan bölgeyi yukarı kaldırın. • Kanama kol veya bacaklardaysa ve kırık şüphesi yoksa kanama bölgesini kalp hizasından yukarıda tutun. • Şok pozisyonu verin. • Sık sık yaşam bulgularını kontrol edin. (2-3 dk. arayla)."
+    },
+    {
+      "id": "tr-kizilay-007",
+      "sourceId": "kizilay-ilk-yardim-cep",
+      "section": "İlk yardım: turnike koşulları",
+      "text": "Turnike Uygulama Koşulları • Uzuv kopmuşsa, • Tüm kanama durdurma uygulamaları yetersiz kalıyorsa, • Hasta/yaralının uzun mesafede taşınması gerekiyorsa, • Çok sayıda hasta/yaralının bulunduğu ortamda tek ilk yardımcı varsa uygulanır."
+    },
+    {
+      "id": "tr-kizilay-008",
+      "sourceId": "kizilay-ilk-yardim-cep",
+      "section": "İlk yardım: iç kanama",
+      "text": "İç Kanamalarda İlk Yardım • Hasta/yaralının bilincini ve solunumunu değerlendirin. • Üzerini örterek ayaklarını 30 cm. kaldırın. • Asla ağızdan yiyecek içecek vermeyin. • Kapalı kırık varsa, kan damarlarının yaralanmasını önlemek ve bir iç kanamaya sebep olmamak için hasta ya da yaralının hareketsiz kalmasını sağlayın. • 112’yi arayarak tıbbi yardım isteyin."
+    },
+    {
+      "id": "tr-kizilay-009",
+      "sourceId": "kizilay-ilk-yardim-cep",
+      "section": "İlk yardım: şok",
+      "text": "Şokta İlk Yardım • Hasta/yaralının endişe ve korkularını giderin. • Mümkün olduğunca temiz hava solumasını sağlayın. • Hava yolunun açıklığını sağlayın. • Kanama varsa hemen durdurun. • Şok pozisyonu verin. • Hasta/yaralıyı sıcak tutun. • Hasta/yaralıyı gereksiz yere hareket ettirmeyin. • 112’yi arayın."
+    },
+    {
+      "id": "tr-kizilay-010",
+      "sourceId": "kizilay-ilk-yardim-cep",
+      "section": "İlk yardım: şok pozisyonu",
+      "text": "Şok Pozisyonu Nasıl Verilir? 1. Hasta/yaralıyı düz olarak sırt üstü yatırın. 2. Hasta/yaralının bacaklarını 30 cm kadar yukarı kaldırarak, bacakların altına destek koyun (Çarşaf, battaniye yastık, kıvrılmış giysi vb.). 3. Hasta/yaralının üzerini örterek ısınmasını sağlayın. 4. Yardım gelinceye kadar hasta/yaralının yanında kalın."
+    },
+    {
+      "id": "tr-kizilay-011",
+      "sourceId": "kizilay-ilk-yardim-cep",
+      "section": "İlk yardım: kırıklar",
+      "text": "Kırıklarda İlk Yardım • Yaşamı tehdit eden başka yaralanma varsa önceliği ona verin. • Hasta/yaralıyı hareket ettirmeyin. • Kırık olan bölgenin hareket etmesini önleyin. • Açık kırık varsa; tespitten önce yaranın üzerini temiz bir bezle kapatın. • Hastayı sıcak tutun. • Tıbbi yardım sağlayın. • Kırık olan bölgenin hareket ettirilmesine izin vermeyin."
+    },
+    {
+      "id": "tr-kizilay-012",
+      "sourceId": "kizilay-ilk-yardim-cep",
+      "section": "İlk yardım: yaralanmalar ve batan cisim",
+      "text": "Yaralanmalarda İlk Yardım • Kanama varsa durdurun. • Batan cisim varsa çıkarmayın. Yaralının sağlık kuruluşuna gitmesini sağlayın."
+    },
+    {
+      "id": "tr-kizilay-013",
+      "sourceId": "kizilay-ilk-yardim-cep",
+      "section": "İlk yardım: burun kanaması",
+      "text": "Burun Kanamasında İlk Yardım • Öncelikle sakin olun. • Hastanın başını öne doğru eğin. Mümkünse oturtun • Burun kanatlarını sıkıştırarak iki parmağınızla sıkın. • Bu işleme yaklaşık 5 dakika kadar devam edin."
+    },
+    {
+      "id": "tr-afad-037",
+      "sourceId": "afad-canta",
+      "section": "Deprem çantası (afet ve acil durum çantası): neden",
+      "text": "Deprem sonrası ilk 72 saatte, yardım ekipleri ulaşana kadar acil ihtiyaçlarınızı ve değerli evraklarınızı saklayacağınız bir Afet ve Acil Durum Çantası sizin ve sevdiklerinizin hayatını kurtarabilir. Afetlerden hemen sonra ihtiyaç duyabileceğiniz malzemelerin bulunduğu bir Afet ve Acil Durum Çantanızın hazır ve ulaşılabilecek bir yerde olması önemlidir. Çanta, sorumlu olduğunuz kişi/kişiler (bebekler, yaşlılar, engelliler) ve varsa evcil hayvanlarınız için gerekli ihtiyaçları da içermelidir."
+    },
+    {
+      "id": "tr-afad-038",
+      "sourceId": "afad-canta",
+      "section": "Deprem çantası: nerede durmalı",
+      "text": "Bir afet sonrası yiyecek, içecek ve acil ihtiyaçları temin edebileceğiniz yerlere ulaşamayabilirsiniz. Küçük yaralanmalarınız varsa bunları kendiniz giderebilirsiniz. Bu tip durumlar için afet çantanızın içinde olması gerekenleri doğru belirleyip, çantanızı kolay ulaşacağınız bir yerde saklamanız çok önemlidir. Afet ve Acil Durum Çantası sadece evinizde, iş yerinizde değil okulunuzda, sınıfınızda da olmalıdır."
+    },
+    {
+      "id": "tr-afad-039",
+      "sourceId": "afad-canta",
+      "section": "Deprem çantası: gıda ve su",
+      "text": "Afet ve Acil Durum Çantasının İçerisinde Neler Olmalı? Gıda Yüksek kalorili, vitamin ve karbonhidrat içeren, su kaybını önleyen ve dayanıklı (çabuk bozulmayan) gıdalar (Konserve, kuru meyveler, tahin–pekmez, meyve suyu, vb.). Su Her bir aile üyesi düşünülerek yeterli içme suyu alınmalı."
+    },
+    {
+      "id": "tr-afad-040",
+      "sourceId": "afad-canta",
+      "section": "Deprem çantası: önemli belge fotokopileri",
+      "text": "Önemli belge fotokopileri Kimlik kartları (nüfus cüzdanı, ehliyet vb.) Tapu, sigorta, ruhsat belgeleri Zorunlu Deprem Poliçesi Diplomalar Pasaport, banka cüzdanı vb. Diğer (evcil hayvan sağlık karnesi, vb.)"
+    },
+    {
+      "id": "tr-afad-041",
+      "sourceId": "afad-canta",
+      "section": "Deprem çantası: giyecek ve hijyen",
+      "text": "Giyecekler İç çamaşırı Çorap Yağmurluk İklime uygun giysiler Hijyen malzemeler Sabun ve Dezenfektanlar Diş fırçası ve macunu Islak mendil Tuvalet kâğıdı Hijyenik ped"
+    },
+    {
+      "id": "tr-afad-042",
+      "sourceId": "afad-canta",
+      "section": "Deprem çantası: diğer malzemeler",
+      "text": "Diğer malzemeler İlk yardım çantası Uyku tulumu veya battaniye Çakı, düdük, küçük makas Kâğıt, kalem Pilli radyo, el feneri ve yedek piller (dayanıklı/uzun ömürlü pil seçilmeli)"
+    },
+    {
+      "id": "tr-afad-043",
+      "sourceId": "afad-canta",
+      "section": "Deprem çantası: engelli bireyler ve kontrol",
+      "text": "Engelli bireylerin özel ihtiyaçlarıyla alakalı çantanızın içine eklemeniz gerekenleri de unutmamalısınız. İçinde bulunan yiyecek ve içecekleri düzenli olarak kontrol edip, bozulmadan nasıl saklamanız gerektiğini büyüklerinizden öğrenmelisiniz."
+    },
+    {
+      "id": "tr-afad-044",
+      "sourceId": "afad-farkindalik",
+      "section": "Deprem çantası: belgeler ve bilgi kartı",
+      "text": "Önemli evrakı su geçirmez bir poşet içinde Afet ve Acil Durum Çantası’na yerleştirin. Afet ve Acil Durum Bilgi Kartı Hazırlayın Bir kopyasını Afet ve Acil Durum Çantanıza koymayı unutmayın!"
+    },
+    {
+      "id": "tr-afad-045",
+      "sourceId": "afadem-deprem",
+      "section": "Aile afet ve acil durum planı",
+      "text": "Tüm bireylerin katılımı ile (evde, iş yerinde, apartmanda, okulda) “Afete hazırlık planları” yapılmalı, her altı ayda bir bu plan gözden geçirilmelidir. Zaman zaman bu plana göre nasıl davranılması gerektiğinin tatbikatları yapılmalıdır."
+    },
+    {
+      "id": "tr-afad-046",
+      "sourceId": "afadem-deprem",
+      "section": "Aile planı: iletişim ve bölge dışı bağlantı kişisi",
+      "text": "Bir afet ve acil durumda eve ulaşılamayacak durumlar için aile bireyleri ile iletişimin nasıl sağlayacağı, alternatif buluşma yerleri ve bireylerin ulaşabileceği bölge dışı bağlantı kişisi (ev, işyeri, okul içinde, dışında ve ya mahalle dışında) belirlenmelidir. Önemli evrakların (kimlik kartları, tapu, sigorta belgeleri, sağlık karnesi, diplomalar, pasaport, banka cüzdanı vb.) kopyaları hazırlanarak su geçirmeyecek bir şekilde saklanmalı, ayrıca bu evrakların bir örneği de bölge dışı bağlantı kişisinde bulunmalıdır."
+    },
+    {
+      "id": "tr-afad-047",
+      "sourceId": "afad-deprem-haftasi",
+      "section": "Aile planı: deprem öncesi hazırlık",
+      "text": "• Afet ve acil durum çantanızı hazırlayın. • Evinizde tehlike avı yapın. • Aile afet ve acil durum planınızı yapın, güncelleyin, uygulayın ve tekrar edin. • Tüm aile, Çök-Kapan-Tutun hareketini öğrenin ve uygulayın. • Deprem sonrası buluşma yerinizi belirleyin. • Size en yakın acil toplanma alanlarının yerini, e-Devlet’ten kolayca öğrenin."
+    },
+    {
+      "id": "tr-afad-048",
+      "sourceId": "afad-toplanma",
+      "section": "Aile planı: yapılacaklar",
+      "text": "Olası acil durumlar için aile afet ve acil durum planınızı yapın: Acil durumlarda iletişim kuracağınız kişileri ve telefon numaralarını önceden belirleyin. Toplanma alanınızı öğrenin. Evinizi nasıl tahliye edeceğinizi belirleyin. Aile bireyleriyle buluşma yerlerinizi alternatifli olarak belirleyin."
+    },
+    {
+      "id": "tr-afad-049",
+      "sourceId": "afad-onlem",
+      "section": "Aile planı: Çök-Kapan-Tutun tatbikatı",
+      "text": "Ailenizle, deprem anındaki mevcut riskleri daha da büyütecek yanlış hareketleri yapmamak için Çök-Kapan-Tutun hareketinin tatbikatını yapın."
+    },
+    {
+      "id": "tr-afad-050",
+      "sourceId": "afad-toplanma",
+      "section": "Toplanma alanı nedir",
+      "text": "Toplanma Alanı; Afet ve acil durumlar sonrasında geçici barınma merkezleri hazır olana kadar geçecek süre içerisinde yaşanacak paniği önlemek ve sağlıklı bilgi alışverişini sağlamak amacıyla halkın tehlikeli bölgeden uzaklaşarak toplanabileceği güvenli alanlardır."
+    },
+    {
+      "id": "tr-afad-051",
+      "sourceId": "afad-toplanma",
+      "section": "Toplanma alanını öğrenmek",
+      "text": "Size en yakın “Afet ve Acil Durum Toplanma Alanlarını “ www.turkiye.gov.tr üzerinden öğrenebilirsiniz. E-Devlet ‘e T.C. kimlik numaranızı girin, Ardından AFAD’ın sunduğu hizmetlerden Afet ve Acil Durum Toplanma Alanlarını seçin, İkamet ettiğiniz adrese en yakın toplanma alanını belirleyin, Harita özelliğinden alanın yerini öğrenin, Alanın adres ve koordinat bilgilerini kaydedin, Afet ve Acil Durum Planınıza bu alanı ekleyin,"
+    },
+    {
+      "id": "tr-afad-052",
+      "sourceId": "afad-toplanma",
+      "section": "Toplanma alanında buluşmak",
+      "text": "Aile bireyleri ile bu alanı paylaşın, Afet ve acil durumlarda paylaştığınız alanda buluşmayı kararlaştırın, Alana giderken Afet ve Acil Durum Çantanızı alın, Çantanızda bulunan pilli radyoyu çalıştırın, Geçici barınma merkezleri oluşturulana kadar bu alanda bulunun. Bu alanda tehlikelerden uzak olacağınızı ve doğru bilgilerin size ulaşacağını unutmayın,"
+    },
+    {
+      "id": "tr-afad-053",
+      "sourceId": "afad-ilk-6-saat",
+      "section": "İletişim: arama yerine SMS",
+      "text": "İletişim sistemlerinin kilitlenmemesi amacıyla operatörünüz üzerinden arama yapmayın. SMS ve internet tabanlı uygulamaları tercih edin."
+    },
+    {
+      "id": "tr-afad-054",
+      "sourceId": "afad-farkindalik",
+      "section": "İletişim: bölge dışı bağlantı kişisi ve kısa mesaj",
+      "text": "Özellikle başkent ve büyükşehirler dışında bir bölge dışı bağlantı kişisi (iletişim kişisi) belirleyin. Sizi merak edecek bütün aile ve akrabalarınızın telefon numaralarını bu kişiye verin. Aile ve akrabalarınıza da bu kişinin telefon numarasını verin; afet sonrası durumunuzu bölge dışı bağlantı kişisine kısa mesajla bildirin."
+    },
+    {
+      "id": "tr-afad-055",
+      "sourceId": "afad-farkindalik",
+      "section": "İletişim: şehir içi destek kişisi",
+      "text": "Yaşadığınız şehirde destek ve yardım alınabileceğiniz Şehir İçi Destek Kişisi belirleyin. Bu kişi akraba veya komşunuz olabilir."
+    },
+    {
+      "id": "tr-afad-056",
+      "sourceId": "afad-farkindalik",
+      "section": "İletişim: acil durum numaralarını aramak",
+      "text": "Acil durum telefon numaralarını aradığınızda; Kim olduğunuzu ve hangi numaradan aradığınızı Kesin yer ve adres bilgisini Olayın tanımını Olaydan etkilenenlerin durumunu ve sayısını Acil durumlar olmadığı sürece Acil Durum Telefon Numaralarını gereksiz yere aramayın."
+    },
+    {
+      "id": "tr-afad-057",
+      "sourceId": "afad-onlem",
+      "section": "Deprem öncesi: tesisat ve sabitleme",
+      "text": "Hasarlı elektrik kablolarını ve gaz sızıntısı yapabilecek tesisat bağlantılarını onarın. Bunlar potansiyel yangın kaynaklarıdır. Bu konuda profesyonel yardım alın; elektrik ve gaz tesisatları üzerinde kendi başınıza işlem yapmayın. Su ısıtıcınızı (kombi/termosifon/şofben), buzdolabınızı, fırın ve gaz tertibatını uygun malzemelerle duvara ve/veya yere sabitleyin. Otkıran, böcekkıran ve yanıcı/parlayıcı malzemeleri kilidi olan kapalı dolaplarda ve alt raflarda muhafaza edin."
+    },
+    {
+      "id": "tr-afad-058",
+      "sourceId": "afadem-deprem",
+      "section": "Deprem öncesi: eşyaları sabitlemek",
+      "text": "Dolaplar ve devrilebilecek benzeri eşyaları birbirine ve duvara sabitlenmelidir. İçinde ağır eşyalar bulunan dolap kapakları mekanik kilitler takılarak sıkıca kapalı kalmaları sağlanmalı. Karyolalar pencerenin ve üzerine devrilebilecek ağır dolapların yanına konulmamalı, karyolanın üzerinde ağır eşya olan raf bulundurulmamalıdır."
+    },
+    {
+      "id": "tr-afad-059",
+      "sourceId": "afadem-deprem",
+      "section": "Deprem öncesi: çıkış yolları",
+      "text": "Binadan acilen çıkmak için kullanılacak yollardaki tehlikeler ortadan kaldırılmalı, bu yollar işaretlemeli, çıkışı engelleyebilecek eşyalar çıkış yolu üzerinden kaldırılmalıdır. Geniş çıkış yolları oluşturulmalıdır. Dışa doğru açılan kapılar kullanılmalı, acil çıkış kapıları kilitli olmamalıdır. Acil çıkışlar aydınlatılmalıdır."
+    },
+    {
+      "id": "tr-afad-060",
+      "sourceId": "afad-deprem-haftasi",
+      "section": "Deprem öncesi: binanın sağlamlığı",
+      "text": "Evlerinin bulunduğu binanın depreme dirençli olup olmadığından emin değillerse yetkin ve yetkili kuruluşlara ölçüm ve test yaptırmalılar. • Binanızın bulunduğu noktanın deprem tehlikesini “https://tdth.afad.gov.tr” adresinden öğrenin. • Binanızın yük taşıyan kolon ve duvarlarına müdahale edilmesine izin vermeyin."
+    }
+  ]
+}

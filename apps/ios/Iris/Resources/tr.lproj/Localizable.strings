@@ -1,0 +1,98 @@
+/* Iris uygulama kabuğu (tr). Özellik metinleri kendi tablolarındadır: Feature<Ad>.strings. */
+
+"tab.compose" = "Durum";
+"tab.board" = "Aile";
+"tab.guide" = "Rehber";
+"tab.prepare" = "Hazırlık";
+"tab.settings" = "Ayarlar";
+
+
+"common.yes" = "Evet";
+"common.no" = "Hayır";
+
+"badge.onDevice" = "Cihazda";
+"badge.onDevice.a11y" = "Bu cihazda yanıtlandı";
+"badge.cloud" = "Bulut";
+"badge.cloud.a11y" = "Bulutta yanıtlandı";
+
+"offline.title" = "Çevrimdışı";
+"offline.body" = "Iris çalışmaya devam ediyor: durum yazma, aile panosu ve rehber bu telefonda çalışır.";
+
+"cloud.available" = "Bulut kullanılabilir";
+"cloud.unavailable.title" = "Bulut kullanılamıyor";
+"cloud.reason.notConfigured" = "Bu sürümde Firebase kurulu değil. Çevrimdışı özellikler çalışır.";
+"cloud.reason.offline" = "Bağlantı yok. Çevrimdışı özellikler çalışır.";
+"cloud.reason.disabled" = "Bulut yedeği Ayarlar'da kapalı.";
+
+"call112.short" = "112";
+"call112.long" = "112'yi ara";
+"call112.a11y" = "112 acil çağrı";
+"call112.hint" = "112'yi aramak için Telefon uygulamasını açar.";
+
+"settings.ai.header" = "Yapay zekâ";
+"settings.ai.onDevice" = "Cihaz içi model";
+"settings.ai.cloud" = "Bulut modeli";
+"settings.ai.turkish" = "Cihazda Türkçe";
+"settings.ai.allowCloud" = "Bulut yedeğine izin ver";
+"settings.ai.openSettings" = "Apple Intelligence'ı aç";
+"settings.ai.footer" = "Iris durum, rehber ve sınıflandırma için cihaz içi modeli (Apple Foundation Models) tercih eder; böylece çevrimdışı çalışır ve veriler telefonda kalır. Bulut yedeği açıksa, cihaz içi model yoksa Firebase AI Logic üzerinden Gemini kullanılır; uzun duyuru özetleri ve çeviri için önce bulut denenir. Her yanıtta Cihazda veya Bulut etiketi görünür.";
+"settings.ai.od.available" = "Hazır";
+"settings.ai.od.notEligible" = "Bu cihaz desteklemiyor";
+"settings.ai.od.notEnabled" = "Apple Intelligence kapalı";
+"settings.ai.od.notReady" = "Model indiriliyor";
+"settings.ai.od.unsupported" = "Kullanılamıyor";
+"settings.ai.od.unavailable" = "Kullanılamıyor";
+
+"settings.firebase.header" = "Bulut (Firebase)";
+"settings.firebase.config" = "Firebase";
+"settings.firebase.configured" = "Kurulu";
+"settings.firebase.notConfigured" = "Bulut kullanılamıyor";
+"settings.firebase.notConfiguredFooter" = "Bu sürümde GoogleService-Info.plist yok. Çevrimdışı önemli olan her şey çalışır: durum yazma, SMS'ten aile panosu ve rehber yanıtları.";
+"settings.firebase.auth" = "Hesap";
+"settings.firebase.anonymous" = "Anonim";
+"settings.firebase.signingIn" = "Giriş yapılıyor…";
+"settings.firebase.notSignedIn" = "Giriş yapılmadı (çevrimdışı)";
+"settings.firebase.remoteConfig" = "Remote Config";
+"settings.firebase.cloudModel" = "Bulut modeli";
+"settings.rc.defaults" = "Yerleşik varsayılanlar";
+"settings.rc.fetching" = "Güncelleniyor…";
+"settings.rc.failed" = "Kayıtlı değerler kullanılıyor";
+
+"settings.appcheck.header" = "App Check";
+"settings.appcheck.mode" = "Mod";
+"settings.appcheck.mode.none" = "Kapalı";
+"settings.appcheck.mode.debug" = "Hata ayıklama sağlayıcısı";
+"settings.appcheck.mode.attest" = "App Attest";
+"settings.appcheck.placeholder" = "Hata ayıklama belirteci";
+"settings.appcheck.show" = "Belirteci göster";
+"settings.appcheck.hide" = "Belirteci gizle";
+"settings.appcheck.save" = "Belirteci kaydet";
+"settings.appcheck.clear" = "Belirteci kaldır";
+"settings.appcheck.restart" = "Değişikliğin uygulanması için Iris'i yeniden başlatın.";
+"settings.appcheck.footer" = "Test edenler için: Firebase konsolunda kayıtlı bir App Check hata ayıklama belirteci yapıştırın. Yalnızca bu cihazda saklanır, uygulamanın içinde yer almaz.";
+
+"settings.guides.header" = "Rehber paketleri";
+"settings.guides.lang.tr" = "Türkçe";
+"settings.guides.lang.en" = "İngilizce";
+"settings.guides.missing" = "Eksik";
+"settings.guides.remoteVersion" = "Güncel sürüm";
+"settings.guides.sources" = "Kaynaklar";
+"settings.guides.footer" = "Rehber yanıtları yalnızca cihazda saklanan bu kamuya açık belgelerden alıntı yapar. Rehberde yoksa Iris bunu söyler ve 112'yi aramanızı ister.";
+"settings.guides.noAffiliation" = "Iris'in AFAD, Kızılay veya herhangi bir kurumla bağlantısı yoktur. Bu kamuya açık belgeler kaynağı belirtilerek alıntılanır.";
+"settings.prompts.title" = "İstem şablonları";
+"settings.prompts.bundled" = "uygulama içi";
+"settings.prompts.remote" = "Remote Config";
+"settings.guides.differs" = "Duyurulan rehber sürümü %2$@, bu telefondaki paketten (%1$@) farklı. Yanıtlar kayıtlı paketten, kaynağı ve tarihiyle alıntılanmaya devam eder.";
+
+"settings.language.header" = "Dil";
+"settings.language.current" = "Uygulama dili";
+"settings.language.name" = "Türkçe";
+"settings.language.change" = "iOS Ayarlar'da değiştir";
+"settings.language.footer" = "Iris Türkçe ve İngilizce kullanılabilir. Uygulama, iOS Ayarlar'da Iris için seçilen dili izler.";
+
+"settings.safety.header" = "Güvenlik";
+"settings.safety.body" = "Iris bir acil durum veya sağlık hizmeti değildir ve teşhis koymaz. Acil durumda 112'yi arayın. Iris hiçbir zaman kendiliğinden mesaj göndermez: mesajı her zaman Mesajlar uygulamasından siz gönderirsiniz; konumunuz yalnızca siz eklerseniz paylaşılır.";
+
+"settings.about.header" = "Hakkında";
+"settings.about.version" = "Sürüm";
+"settings.about.privacy" = "Durumlar ve mesajlar mümkün olduğunda telefonunuzda işlenir. Bir bulut özelliği kullanmadıkça veya bir aile grubuna katılmadıkça hiçbir şey yüklenmez.";

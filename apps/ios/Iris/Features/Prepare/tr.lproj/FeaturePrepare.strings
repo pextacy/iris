@@ -1,0 +1,110 @@
+/* Hazırlık özelliği (Türkçe). Rehber metni bu dosyada yoktur: guides/<lang>/pack.json'dan aynen alıntılanır. */
+"intro" = "Afetten önce hane planınızı yapın. Buradaki her şey bu telefonda kalır ve internetsiz çalışır.";
+"summary.plan" = "Plan";
+"summary.bag" = "Afet çantası";
+"guide.language" = "Rehber dili";
+"guide.language.footer" = "Liste maddeleri ve ipuçları bu dildeki kayıtlı rehberden kelimesi kelimesine alıntılanır.";
+"guide.missing" = "Rehber paketi yüklenemedi. Planınızı yine de doldurabilirsiniz.";
+
+"tips.fromGuide" = "Rehberden";
+"tips.overview" = "Rehber planlama hakkında ne diyor";
+"tips.communication" = "Rehberden: iletişimde kalmak";
+"tips.bag" = "Rehberden: neden ve nerede";
+"tips.bagCare" = "Rehberden: çantayı hazır tutmak";
+
+"members.header" = "Hane";
+"members.footer" = "Sorumlu olduğunuz herkesi ekleyin. Notlar ilaç, yürüme yardımcısı ya da evcil hayvan gibi hatırlanacak ihtiyaçlar içindir.";
+"members.empty" = "Henüz kimse eklenmedi.";
+"members.add" = "Kişi ekle";
+"member.name" = "Ad";
+"member.phone" = "Telefon (isteğe bağlı)";
+"member.notes" = "Hatırlanacak ihtiyaçlar (isteğe bağlı)";
+
+"meeting.header" = "Buluşma yerleri";
+"meeting.footer" = "Bunları hanenizle birlikte kararlaştırın ve oraya gitmeyi deneyin.";
+"meeting.nearHome" = "Evin yakını";
+"meeting.outsideArea" = "Mahalle dışı";
+"meeting.assembly" = "Toplanma alanı";
+"meeting.place" = "Yer veya adres";
+"meeting.notes" = "Nasıl gidilir, yer işaretleri (isteğe bağlı)";
+
+"outOfArea.header" = "Bölge dışı bağlantı kişisi";
+"outOfArea.footer" = "Başka bir şehirdeki biri. Hanedeki herkes durumunu bu kişiye SMS ile bildirir.";
+"inCity.header" = "Şehir içi destek kişisi";
+"inCity.footer" = "Şehrinizde yardım isteyebileceğiniz bir akraba ya da komşu.";
+"contact.name" = "Ad";
+"contact.phone" = "Telefon";
+"contact.city.outOfArea" = "Şehir";
+"contact.city.inCity" = "Mahalle (isteğe bağlı)";
+"contact.message" = "Bu kişiye mesaj yaz";
+"contact.message.hint" = "Mesajlar açılır. Mesajı siz yazar ve siz gönderirsiniz.";
+
+"bag.header" = "Afet çantası listesi";
+"bag.clear" = "İşaretleri temizle";
+"bag.clear.confirm" = "Tüm işaretler temizlensin mi? Kendi eklediğiniz maddeler listede kalır.";
+"custom.header" = "Sizin eklediğiniz";
+"custom.footer" = "Kendi maddeleriniz. Bunlar rehberden değildir.";
+"custom.placeholder" = "Madde ekleyin";
+"custom.add" = "Madde ekle";
+
+"share.plan" = "Planı metin olarak paylaş";
+"share.footer" = "Paylaşım ekranını açar. Kime gideceğini siz seçersiniz. Konum asla eklenmez.";
+"share.title" = "Hane afet ve acil durum planımız (Iris)";
+"share.emergency" = "Acil durumda 112'yi arayın.";
+
+"sync.header" = "Aile eşitleme (isteğe bağlı)";
+"sync.footer" = "Planı (listeyi değil) aile grubunuzla paylaşır. En yeni plan geçerli olur. Bağlantı yoksa yükleme bu telefonda bekler.";
+"sync.familyId" = "Aile kimliği";
+"sync.offline" = "Çevrimdışı: yükleme bağlantı gelince yapılır.";
+"sync.push" = "Yükle";
+"sync.pull" = "İndir";
+"sync.last" = "Son eşitleme: %@";
+"sync.replace.title" = "Aile planı kullanılsın mı?";
+"sync.replace.body" = "Ailedeki kopya daha yeni. Bu telefondaki planın yerine geçecek.";
+"sync.replace.confirm" = "Değiştir";
+"sync.result.pushed" = "Plan ailenize yüklendi.";
+"sync.result.queued" = "Kaydedildi. Çevrimiçi olunca yüklenecek.";
+"sync.result.pulled" = "Aile planı indirildi.";
+"sync.result.localNewer" = "Planınız zaten en yenisi.";
+"sync.result.remoteNewer" = "Ailede daha yeni bir plan var. Önce onu indirin.";
+"sync.result.nothing" = "Aileniz henüz plan paylaşmadı.";
+"sync.result.denied" = "İzin yok. Aile kimliğini ve aileye katıldığınızı kontrol edin.";
+"sync.result.unavailable" = "Bulut şu an kullanılamıyor. Planınız bu telefonda güvende.";
+"sync.result.failed" = "Eşitleme olmadı (%@). Planınız bu telefonda güvende.";
+"sync.family.joined" = "Aile grubu: %@";
+"sync.family.other" = "Plan şu an başka bir aile kimliğiyle eşitleniyor: %@";
+"sync.family.use" = "Bu aile grubuyla eşitle";
+"sync.family.none" = "Planı eşitlemek için %@ sekmesinde bir aile grubuna katılın ya da grup oluşturun veya aşağıya bir aile kimliği yazın.";
+"sync.manual" = "Başka bir aile kimliği kullan";
+"sync.result.kept" = "Bu telefondaki plan korundu. Ailedeki kopya değiştirilmedi.";
+"sync.remote.title" = "Ailedeki kopya (değişiklik: %@)";
+"sync.remote.notSet" = "girilmemiş";
+"sync.remote.mine" = "Bu, sizin yüklediğiniz kopya.";
+"sync.remote.newer" = "Ailedeki kopya bu telefondaki plandan daha yeni.";
+"sync.remote.older" = "Ailedeki kopya bu telefondaki planla aynı yaşta ya da daha eski.";
+"sync.remote.adopt" = "Ailedeki kopyayı kullan";
+"sync.remote.keep" = "Benimkini koru";
+
+"sources.header" = "Kaynaklar";
+"sources.footer" = "Rehber paketi %@. Kamuya açık belgelerden alıntılanmıştır; Iris bu yayıncılarla bağlantılı değildir.";
+
+"action.cancel" = "Vazgeç";
+"a11y.progress" = "%1$ld / %2$ld";
+"a11y.citation" = "Kaynak bölüm %1$@, %2$@";
+"a11y.packed" = "Hazır";
+"a11y.notPacked" = "Hazır değil";
+
+/* Bölge dışı bağlantı kişisine hazır "İyiyim" SMS'i */
+"safe.title" = "Hazır \"İyiyim\" mesajı";
+"safe.intro" = "Deprem sonrası bölge dışı bağlantı kişinize tek SMS ile haber verin. Kod, düğmeye bastığınız anın saatiyle oluşturulur.";
+"safe.member" = "Hane üyesi";
+"safe.name" = "Mesajdaki ad";
+"safe.name.hint" = "Kodda ad Türkçe harfler olmadan, en fazla 12 karakterle yazılır.";
+"safe.people" = "Yanımdaki kişi sayısı";
+"safe.people.none" = "Belirtme";
+"safe.preview" = "Mesaj önizlemesi";
+"safe.to" = "Alıcı: %@";
+"safe.noContact" = "Önce plan içinde bölge dışı bağlantı kişisinin telefonunu girin.";
+"safe.open" = "Mesajlar'da aç";
+"safe.noApp" = "Bu cihazda Mesajlar kullanılamıyor. Mesaj kopyalandı; SMS uygulamanıza yapıştırın.";
+"safe.note" = "Konum eklenmez. Mesajı siz gönderirsiniz; Iris kendi kendine göndermez.";

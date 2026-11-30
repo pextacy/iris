@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Window theme only; Compose draws everything with app.iris.ui.IrisTheme. -->
+    <style name="Theme.Iris" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@color/iris_background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="colorPrimary">@color/iris_primary</item>
+    </style>
+</resources>

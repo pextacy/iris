@@ -1,0 +1,157 @@
+/* Composer feature (English) */
+"title" = "Compose status";
+"intro" = "Say or type how you are. Iris turns it into one short SMS your family can read, even with no internet.";
+
+"input.header" = "Your message";
+"input.placeholder" = "e.g. I'm OK, my mother is with me, the building is damaged, we need water";
+"input.a11y" = "Your message";
+"lang.label" = "Message language";
+
+"voice.hold" = "Hold to talk";
+"voice.release" = "Release to finish";
+"voice.listening" = "Listening…";
+"voice.onDevice" = "Speech recognized on this device";
+"voice.server" = "This language has no on-device speech recognizer: Apple's server is used and needs internet";
+"voice.start.a11y" = "Start voice note";
+"voice.stop.a11y" = "Stop voice note";
+"voice.hint.a11y" = "Hold to record. With VoiceOver, double-tap to start and again to stop.";
+"voice.transcript.a11y" = "Live transcript";
+"voice.error.speechDenied" = "Speech recognition is off for Iris. You can turn it on in Settings, or type your message.";
+"voice.error.micDenied" = "Microphone access is off for Iris. You can turn it on in Settings, or type your message.";
+"voice.error.language" = "Voice input is not available for this language. Please type your message.";
+"voice.error.unavailable" = "Voice input is not available right now. Please type your message.";
+"voice.error.audio" = "Could not start the microphone. Please type your message.";
+"voice.error.noMic" = "No microphone found. Please type your message.";
+"voice.error.noSpeech" = "No speech heard. Hold the button while you talk.";
+
+"action.fill" = "Fill status from message";
+"action.filling" = "Reading your message…";
+"action.manual" = "Fill the form myself";
+"action.done" = "Done";
+"action.ok" = "OK";
+"action.send" = "Open SMS to send";
+"action.send.hint" = "Opens Messages with the text filled in. You choose who to send it to and tap Send.";
+"action.copy" = "Copy";
+"action.share" = "Share";
+"action.startOver" = "Start over";
+
+"ai.hint.onDevice" = "Uses the on-device model: works offline, your message stays on this phone.";
+"ai.hint.cloud" = "No on-device model here: the cloud model is used. Your message is sent to Gemini through Firebase.";
+"ai.hint.trCloud" = "The on-device model may not support Turkish. If it fails, the cloud model is used.";
+"ai.hint.trNoCloud" = "The on-device model may not support Turkish. If it fails, Iris fills what it can from keywords.";
+"ai.hint.none" = "No AI available right now. Iris fills what it can from keywords. Check every field.";
+
+"review.header" = "Check your status";
+"review.hint" = "Nothing is sent until you tap Send in Messages. Fix anything that is wrong.";
+"origin.keywords" = "Keywords";
+"origin.manual" = "Manual";
+"fill.note.noAI" = "No AI model is available, so the form was filled from keywords.";
+"fill.note.aiFailed" = "The AI model could not read the message, so the form was filled from keywords.";
+"fill.note.invalid" = "The AI answer was not valid and was discarded.";
+"fill.note.dropped" = "Some AI fields were not valid and were left empty. Please fill them in.";
+"fill.note.keywordsEmpty" = "No clear details found. Please choose your status below.";
+
+"field.state" = "How are you?";
+"field.state.required" = "Choose one to prepare the message.";
+"field.people" = "People with me";
+"field.injured" = "Injured with me";
+"field.building" = "Building";
+"field.needs" = "Needs";
+"field.name" = "Your name";
+"field.name.placeholder" = "First name (optional)";
+"field.name.folded" = "In the code: %@";
+"field.name.remember" = "Remember my name on this phone";
+
+"state.S" = "I'm safe";
+"state.H" = "I need help";
+"state.T" = "I'm trapped";
+"state.I" = "Injured person with me";
+"state.U" = "Unclear";
+
+"building.0" = "Building OK";
+"building.1" = "Damaged";
+"building.2" = "Collapsed";
+"building.3" = "We are outside";
+
+"need.W" = "Water";
+"need.F" = "Food";
+"need.M" = "Medicine";
+"need.X" = "Shelter";
+"need.C" = "Charging";
+"need.E" = "Rescue team";
+
+"count.notStated" = "Not stated";
+"count.set" = "Set";
+"count.increase" = "Increase";
+"count.decrease" = "Decrease";
+"count.clear" = "Clear";
+
+"location.header" = "Location (optional)";
+"location.add" = "Add my location";
+"location.locating" = "Finding location…";
+"location.added" = "Location added (area code %@, about 150 m)";
+"location.approximate" = "Only approximate location is allowed for Iris, so this may be several km off.";
+"location.remove" = "Remove location";
+"location.privacy" = "Your location is added only if you tap the button, and is shared only in this message. GPS works without internet.";
+"location.error.denied" = "Location access is off for Iris. You can turn it on in Settings, or send without location.";
+"location.error.failed" = "Could not get your location. Try again outdoors, or send without location.";
+
+"preview.header" = "Message preview";
+"preview.needState" = "Choose how you are to see the message.";
+"preview.error" = "Could not build the code (field: %@). Please check the form.";
+"preview.code" = "Iris code";
+"preview.code.a11y" = "Iris code: %@";
+"preview.sms" = "SMS text";
+"preview.budget" = "%d / %d characters (one SMS)";
+"preview.budget.a11y" = "%d of %d characters, fits in one SMS";
+"preview.notGsm" = "This text has a character that may make the SMS longer.";
+"preview.youSend" = "Iris never sends messages by itself. You choose the recipients and tap Send.";
+
+"sms.unavailable.title" = "SMS not available";
+"sms.unavailable.body" = "This device cannot open the SMS composer. The message was copied: paste it into any messaging app.";
+
+"toast.sent" = "Sent. Saved as your latest status.";
+"toast.sendFailed" = "The message was not sent. Try again.";
+"toast.copied" = "Copied. Saved as your latest status.";
+
+"last.header" = "Your latest status";
+"last.hint" = "Shown on your family board.";
+
+"safety.note" = "Iris is not an emergency service and is not affiliated with AFAD, Kızılay or any authority. In danger, call 112.";
+
+/* Preview (VoiceOver) */
+"preview.sms.a11y" = "SMS text: %@";
+"preview.shortened" = "The description was shortened to fit one SMS. The code is complete.";
+
+/* Translated line for family (online) */
+"translate.header" = "Add a line for family (optional)";
+"translate.hint" = "When you are online, Iris can add your description in another language. The code is never translated. You check it before sending.";
+"translate.target" = "Family language";
+"translate.none" = "No extra line";
+"translate.action" = "Translate the description";
+"translate.working" = "Translating…";
+"translate.result" = "Added line (%@)";
+"translate.result.a11y" = "Added line in %1$@: %2$@";
+"translate.included.a11y" = "Includes a line in %@";
+"translate.check" = "Machine translation, written without special letters for SMS. Check names and numbers.";
+"translate.remove" = "Remove the added line";
+"translate.note.offline" = "Translation needs internet. Your message works without it.";
+"translate.note.noAI" = "No AI model is available for translation. Your message works without it.";
+"translate.note.failed" = "The translation failed. Your message works without it.";
+"translate.note.invalid" = "The translation was not valid and was discarded.";
+"translate.drop.tooLong" = "The added line does not fit in one SMS, so it is left out.";
+"translate.drop.containsCode" = "The translation contained a code-like text, so it is left out.";
+"translate.drop.notLatin" = "This translation cannot be written in SMS letters, so it is left out.";
+"translate.drop.empty" = "The translation is empty or the same as your description, so it is left out.";
+
+/* VoiceOver announcements */
+"a11y.filled.aiOnDevice" = "Form filled by the on-device model. Please check every field.";
+"a11y.filled.aiCloud" = "Form filled by the cloud model. Please check every field.";
+"a11y.filled.keywords" = "Form filled from keywords. Please check every field.";
+"a11y.filled.manual" = "Empty form opened. Choose how you are.";
+"a11y.sms.ready" = "SMS ready, %d of %d characters.";
+"a11y.sms.tooLong" = "The message was too long. The description was shortened to fit one SMS.";
+"a11y.location.added" = "Location added to the message.";
+"a11y.location.removed" = "Location removed from the message.";
+"a11y.translation.added" = "Translated line added to the message.";
+"a11y.translation.removed" = "Translated line removed.";

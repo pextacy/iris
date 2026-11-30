@@ -1,0 +1,33 @@
+/* Digest feature styles. Uses the shared tokens from src/ui/theme.css only. */
+
+.digest-intro { margin: 0; }
+.digest-textarea { min-height: 200px; }
+
+.digest-result-head { margin: 0; }
+.digest-result-head h2 { margin: 0; }
+
+.digest-lines { margin: 0; padding-left: 1.4em; display: flex; flex-direction: column; gap: 10px; }
+.digest-lines li { font-size: 1.08rem; line-height: 1.5; overflow-wrap: anywhere; }
+.digest-lines li.is-unverified { padding-left: 8px; border-left: 4px solid var(--help); }
+.digest-warn { display: block; color: var(--text); background: var(--help-bg); border-radius: var(--radius-sm); padding: 6px 10px; margin-top: 4px; }
+
+.digest-links { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; }
+.digest-links li { display: flex; flex-direction: column; gap: 2px; }
+.digest-links a { font-weight: 600; word-break: break-all; min-height: 32px; display: inline-flex; align-items: center; }
+.digest-host { word-break: break-all; }
+
+.digest-original {
+  margin: 8px 0 0; padding: 10px 12px; max-height: 320px; overflow: auto;
+  white-space: pre-wrap; overflow-wrap: anywhere; font-family: var(--font-sans); font-size: 0.92rem;
+  background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius-sm);
+}
+.digest-details > summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-weight: 600; }
+
+.digest-translation { margin: 0; font-size: 1.1rem; line-height: 1.55; white-space: pre-wrap; overflow-wrap: anywhere; }
+.digest-code {
+  display: inline-block; margin: 6px 6px 0 0; padding: 4px 8px; font-family: var(--font-mono);
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-sm); word-break: break-all;
+}
+
+.digest-error { border-left: 6px solid var(--danger); }
+.digest-error p { margin: 0; }

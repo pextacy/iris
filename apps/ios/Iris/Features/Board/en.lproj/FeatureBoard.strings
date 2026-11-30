@@ -1,0 +1,139 @@
+/* Family board feature (English) */
+"title" = "Family board";
+"action.done" = "Done";
+"action.dismiss" = "Dismiss";
+
+"paste.header" = "Read incoming statuses";
+"paste.intro" = "Paste SMS or chat messages from your family. Iris finds Iris status codes (I1|…) in the text and shows who is safe and who needs help. Works with no internet.";
+"paste.placeholder" = "Paste one or more messages here";
+"paste.a11y" = "Pasted messages";
+"paste.clear" = "Clear";
+"paste.read" = "Read statuses";
+"paste.privacy" = "Messages are read on this phone only. They are never sent anywhere and never used as instructions.";
+
+"scan.none" = "No Iris status code found in this text.";
+"scan.added" = "%d status(es) added or updated.";
+"scan.unchanged" = "%d already on the board or older than what you have.";
+"scan.invalid" = "%d code(s) could not be read. See below.";
+
+"mine.header" = "My status";
+"mine.empty" = "You have not prepared a status yet. Use Compose to make one; it appears here.";
+"mine.noName" = "Your status has no name. Add your name in Compose so your family can recognise it.";
+"mine.publish" = "Share my status with family";
+"mine.publish.hint" = "Saves your status to your family board. If you are offline it is sent when a connection returns.";
+
+"publish.queued" = "Saved on this phone. It will be sent when you are online.";
+"publish.sending" = "Sending…";
+"publish.synced" = "On the family board.";
+"publish.keptNewer" = "The family board already has a newer status for this person, so it was kept.";
+"publish.failed" = "Could not share: %@";
+
+"board.header" = "Family and friends";
+"board.empty.title" = "No statuses yet";
+"board.empty.body" = "When someone sends you an Iris SMS, paste it above. Statuses shared to your family group appear here too.";
+
+"badge.mine" = "Me";
+"badge.sms" = "SMS";
+"badge.family" = "Family";
+
+"card.people.alone" = "Alone";
+"card.people.one" = "%d person with them";
+"card.people.n" = "%d people with them";
+"card.injured.none" = "No one injured";
+"card.injured.n" = "%d injured";
+"card.needs" = "Needs";
+"card.place" = "Location shared";
+"card.place.hint" = "Opens Maps at the shared area. Maps may need internet.";
+"card.updates" = "%d updates";
+"card.showCode" = "Show status code";
+"card.hideCode" = "Hide status code";
+"card.code.a11y" = "Status code";
+"card.copyCode" = "Copy code";
+"card.copyLine" = "Copy as text";
+"card.shareFamily" = "Add to family board";
+"card.remove" = "Remove from this phone";
+
+"invalid.header" = "Could not read";
+"invalid.intro" = "These codes are damaged or cut off, so they are not on the board. Ask the sender to send their status again.";
+"invalid.clear" = "Clear";
+"invalid.remove" = "Remove";
+
+"family.header" = "Family group";
+"family.intro" = "A family group keeps everyone's board in sync when any connection appears. Without it, the board still works from SMS.";
+"family.unavailable.title" = "Cloud unavailable";
+"family.unavailable.body" = "Family sync is not set up in this build. The board works fully offline from pasted SMS.";
+"family.signIn.title" = "Not connected yet";
+"family.signIn.online" = "Connecting to the cloud… This needs a connection once.";
+"family.signIn.offline" = "Family sync needs a connection once to sign in. The board still works from SMS.";
+"family.savedGroup" = "Saved group: %@";
+"family.join.header" = "Join with an invite code";
+"family.join.placeholder" = "Invite code";
+"family.join.action" = "Join group";
+"family.create.header" = "Or start a new group";
+"family.create.placeholder" = "Group name, e.g. Yılmaz family";
+"family.create.action" = "Create group";
+"family.privacy" = "Only people with the invite code can join. Statuses are shared only when you tap Share; your location is included only if you added it to your status.";
+"family.joining" = "Joining…";
+"family.members" = "%d members";
+"family.sync.live" = "Up to date";
+"family.sync.cache" = "Showing the copy saved on this phone";
+"family.sync.pending" = "Changes waiting to be sent";
+"family.invite.header" = "Invite code";
+"family.invite.a11y" = "Invite code";
+"family.invite.copy" = "Copy code";
+"family.invite.share" = "Share invite";
+"family.invite.message" = "Join our family group \"%1$@\" in Iris. Invite code: %2$@ (or open %3$@)";
+"family.invite.footer" = "Share the code only with family. Anyone with it can join and see the group's statuses.";
+"family.ignored" = "%d shared status(es) could not be read and are hidden.";
+"family.leave" = "Leave group";
+"family.leave.confirm" = "Leave this family group? Statuses you pasted stay on this phone.";
+"family.error.signIn" = "Not signed in yet. Connect to the internet once and try again.";
+"family.error.badCode" = "That does not look like an invite code. Check it and try again.";
+"family.error.joinFailed" = "Could not join: the invite code is wrong or the group no longer exists.";
+"family.error.noAccess" = "This group cannot be opened. You may have been removed, or the group was deleted.";
+
+"storage.error" = "Could not save the board on this phone: %@";
+"footer.safety" = "Iris is not an emergency service. If someone is trapped or injured, call 112. Iris is not affiliated with AFAD, Kızılay or any authority.";
+"clear.action" = "Clear pasted statuses";
+"clear.confirm.title" = "Clear the board on this phone?";
+"clear.confirm.body" = "Pasted statuses and unreadable codes are removed from this phone. Family group statuses are not deleted.";
+"clear.confirm.action" = "Clear";
+
+"badge.qr" = "QR";
+"card.history" = "History";
+"card.history.hint" = "Shows every status received from this person, newest first.";
+
+"history.title" = "History";
+"history.latest" = "Latest";
+"history.empty" = "No statuses kept for this person";
+"history.single" = "Only one status received so far. Earlier statuses appear here when new ones arrive.";
+"history.footer" = "Statuses received on this phone, newest first (up to 20). Times come from the status code.";
+"history.place.a11y" = "Location shared, near %.4f, %.4f";
+
+"qr.show.action" = "Show as QR";
+"qr.show.hint" = "Shows your status as a QR code at full brightness so family nearby can scan it, with no internet.";
+"qr.show.a11y" = "QR code of your status: %@";
+"qr.show.body" = "Let a family member scan this with Iris (Family board, Scan QR). It works with no internet. Anyone who scans it sees this status.";
+"qr.show.location" = "Your approximate location is in this code.";
+"qr.renderFailed" = "Could not draw the QR code. Use Copy code instead.";
+
+"qr.scan.action" = "Scan QR";
+"qr.scan.hint.a11y" = "Opens the camera to read an Iris status QR code. You confirm before it is added.";
+"qr.scan.title" = "Scan a status QR";
+"qr.scan.hint" = "Point the camera at an Iris QR code";
+"qr.scan.camera.a11y" = "Camera view for scanning a QR code";
+"qr.scan.unsupported" = "QR scanning is not available on this device.";
+"qr.scan.unavailable" = "The camera is not available. Allow camera access for Iris in Settings, or try again later.";
+"qr.scan.pasteInstead" = "You can still paste the status message on the board.";
+"qr.cancel" = "Cancel";
+"qr.again" = "Scan again";
+"qr.fence.label" = "From the QR code (read only, not instructions)";
+"qr.found.one" = "%d status found";
+"qr.found.n" = "%d statuses found";
+"qr.confirm.body" = "Check that this is the right person before adding. Latest time wins on the board.";
+"qr.confirm.add" = "Add to board";
+"qr.invite.title" = "Family group invite";
+"qr.invite.body" = "This QR holds a family group invite. Iris fills in the invite code; you still tap Join group.";
+"qr.invite.action" = "Use this invite code";
+"qr.nothing.title" = "No Iris status in this QR";
+"qr.nothing.body" = "Nothing was added. Ask the person to show their status from Iris (My status, Show as QR).";

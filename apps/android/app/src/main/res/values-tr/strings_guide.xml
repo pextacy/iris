@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Rehber özelliği metinleri (Türkçe). -->
+<resources>
+    <string name="guide_title">Rehber</string>
+    <string name="guide_subtitle">Yanıtlar yalnızca bu telefonda kayıtlı resmi rehberlerden gelir. İnternetsiz çalışır.</string>
+    <string name="guide_lang_label">Rehber dili</string>
+    <string name="guide_mode_ask">Sor</string>
+    <string name="guide_mode_browse">Göz at</string>
+
+    <string name="guide_question_label">Sorunuz</string>
+    <string name="guide_question_hint">ör. Gaz kokusu var, ne yapmalıyım?</string>
+    <string name="guide_ask">Rehbere sor</string>
+    <string name="guide_clear">Temizle</string>
+    <string name="guide_examples">Örnekler</string>
+
+    <string name="guide_loading">Rehber yükleniyor…</string>
+    <string name="guide_missing">Bu sürümde rehber yüklenemedi.</string>
+    <string name="guide_generating">Bu bölümlerden yanıt hazırlanıyor…</string>
+
+    <string name="guide_answer_title">Rehberden yanıt</string>
+    <string name="guide_answer_note">Yalnızca aşağıdaki bölümlerdeki cümlelerden oluşturuldu. Harekete geçmeden önce bölümleri kontrol edin.</string>
+    <string name="guide_danger_note">Tehlikede olan biri varsa 112\'yi arayın.</string>
+    <string name="guide_passages_title">Rehberden</string>
+    <string name="guide_quoted">Alıntılandı</string>
+    <string name="guide_badge_guide_text">rehber metni</string>
+
+    <string name="guide_fallback_no_ai">Rehber bölümleri doğrudan gösteriliyor. Şu anda kullanılabilir bir yapay zekâ modeli yok.</string>
+    <string name="guide_fallback_ai_failed">Rehber bölümleri doğrudan gösteriliyor. Yapay zekâ yanıtı hazırlanamadı.</string>
+    <string name="guide_fallback_invalid">Rehber bölümleri doğrudan gösteriliyor. Yapay zekâ yanıtı beklenen biçimde değildi.</string>
+    <string name="guide_fallback_not_quoted">Rehber bölümleri doğrudan gösteriliyor. Yapay zekâ yanıtı rehberden birebir alıntı yapmadı.</string>
+    <string name="guide_fallback_model_not_in_guide">Bu bölümler sorunuzu tam olarak yanıtlamayabilir. Tehlikede olan biri varsa 112\'yi arayın.</string>
+    <string name="guide_not_in_guide_detail">Kayıtlı rehberde sorunuzla eşleşen bir bölüm yok.</string>
+    <string name="guide_medical_title">Tıbbi tanı veremeyiz — 112\'yi arayın</string>
+    <string name="guide_medical_body">Bu soru bir tıbbi tanı, ilaç ya da doz kararı gerektiriyor. Iris tanı koymaz ve ilaç önermez. Lütfen 112\'yi arayın. Aşağıdaki ilk yardım bölümleri yalnızca rehberin kendi metnidir.</string>
+    <string name="guide_medical_browse">Rehberdeki ilk yardım bölümlerine göz at</string>
+    <string name="guide_medical_hide">Rehber bölümlerini gizle</string>
+
+    <string name="guide_licence">Lisans: %1$s</string>
+    <string name="guide_open_source">Kaynak sayfasını aç</string>
+
+    <string name="guide_sections_title">Bölümler</string>
+    <plurals name="guide_passages_count">
+        <item quantity="one">%d paragraf</item>
+        <item quantity="other">%d paragraf</item>
+    </plurals>
+
+    <string name="guide_version">Rehber paketi %1$s · Remote Config guides_version %2$s</string>
+    <string name="guide_version_notice">Bu telefondaki rehber paketi %1$s; en güncel sürüm %2$s.</string>
+    <string name="guide_version_notice_detail">Yanıtlar, kaynağı ve tarihiyle birlikte bu telefonda kayıtlı paketten alıntılanmaya devam eder.</string>
+    <string name="guide_version_last_check">Son kontrol: %1$s</string>
+    <string name="guide_version_never_checked">Rehber sürümü henüz çevrim içi kontrol edilmedi.</string>
+
+    <string name="guide_explain_action">Daha uzun açıklama</string>
+    <string name="guide_explain_hint">Bağlantı gerekir. Bulut modeli yalnızca aşağıdaki aynı bölümleri kullanır.</string>
+    <string name="guide_explain_generating">Aynı bölümlerden daha uzun bir açıklama hazırlanıyor…</string>
+    <string name="guide_explain_title">Rehberden daha uzun açıklama</string>
+    <string name="guide_explain_note">Aşağıdaki bölümlerden kelimesi kelimesine alınmış en fazla 8 cümle. Harekete geçmeden önce kontrol edin.</string>
+    <string name="guide_disclaimer">Kamuya açık belgelerden alıntılanmıştır. Iris\'in AFAD, Kızılay veya herhangi bir kurumla bağlantısı yoktur. Tıbbi tavsiye değildir. Acil durumda 112\'yi arayın.</string>
+</resources>

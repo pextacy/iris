@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Hazırlık modu (Türkçe). Rehber içeriği guides/<lang>/pack.json dosyasından gelir, buradan değil. -->
+<resources>
+    <string name="prepare_tab_plan">Hane planı</string>
+    <string name="prepare_tab_bag">Afet çantası</string>
+
+    <!-- Plan -->
+    <string name="prepare_plan_title">Hane planı</string>
+    <string name="prepare_plan_intro">Bir şey olmadan önce birlikte kararlaştırın: evde kimler var, nerede buluşacaksınız, herkes kime haber verecek. Plan bu telefonda durur ve internetsiz çalışır.</string>
+    <string name="prepare_plan_updated">Planın son değişikliği: %1$s</string>
+    <string name="prepare_stored_locally">Aşağıdan ailenizle eşitlemediğiniz sürece yalnızca bu telefonda saklanır.</string>
+
+    <string name="prepare_members_title">Hane üyeleri</string>
+    <string name="prepare_members_empty">Henüz kimse eklenmedi.</string>
+    <string name="prepare_members_add">Üye ekle</string>
+    <string name="prepare_members_edit">Üyeyi düzenle</string>
+    <string name="prepare_members_edit_cd">%1$s kişisini düzenle</string>
+
+    <string name="prepare_meeting_title">Buluşma yerleri</string>
+    <string name="prepare_meeting_intro">Herkesin bildiği ve yürüyerek ulaşabileceği yerler seçin. İlki güvenli değilse diye ikinci bir yer de ekleyin.</string>
+    <string name="prepare_meeting_near_home">Evin yakını</string>
+    <string name="prepare_meeting_near_home_hint">Evinize yakın açık bir alan</string>
+    <string name="prepare_meeting_outside">Mahalle dışı</string>
+    <string name="prepare_meeting_outside_hint">Eve ulaşamazsanız alternatif yer</string>
+    <string name="prepare_meeting_assembly">Resmi toplanma alanı</string>
+    <string name="prepare_meeting_assembly_hint">Evinize en yakın afet ve acil durum toplanma alanı</string>
+
+    <string name="prepare_out_of_area_title">Bölge dışı bağlantı kişisi</string>
+    <string name="prepare_out_of_area_intro">Başka bir şehirde yaşayan biri. Afetten sonra hanedeki herkes bu kişiye kısa mesajla haber verir, böylece kimin güvende olduğu bilinir.</string>
+    <string name="prepare_in_city_title">Şehir içi destek kişisi</string>
+    <string name="prepare_in_city_intro">Yaşadığınız şehirde yardım isteyebileceğiniz bir akraba veya komşu.</string>
+
+    <string name="prepare_field_name">Ad</string>
+    <string name="prepare_field_phone">Telefon</string>
+    <string name="prepare_field_city">Şehir</string>
+    <string name="prepare_field_place">Yer</string>
+    <string name="prepare_field_place_notes">Nasıl gidilir / notlar</string>
+    <string name="prepare_field_member_notes">İhtiyaçlar ve notlar</string>
+    <string name="prepare_field_member_notes_hint">Örneğin ilaç, yürüme yardımcısı, evcil hayvan</string>
+
+    <string name="prepare_action_remove">Kaldır</string>
+    <string name="prepare_action_cancel">Vazgeç</string>
+
+    <!-- Paylaşım -->
+    <string name="prepare_share_title">Planı paylaşın</string>
+    <string name="prepare_share_intro">Herkeste bir kopyası olsun diye planı hane üyelerine ve bölge dışı bağlantı kişinize gönderin.</string>
+    <string name="prepare_share_sms">SMS ile gönder</string>
+    <string name="prepare_share_sms_contact">Bölge dışı kişiye SMS</string>
+    <string name="prepare_share_other">Paylaş…</string>
+    <string name="prepare_share_you_send">Iris yalnızca metni hazırlar. Metni siz kontrol edip mesaj uygulamanızdan gönderirsiniz.</string>
+    <string name="prepare_share_no_app">Bunu gönderebilecek bir uygulama bulunamadı.</string>
+    <string name="prepare_text_header">Iris hane planı</string>
+    <string name="prepare_text_footer">Acil durumda 112\'yi arayın.</string>
+
+    <!-- Eşitleme -->
+    <string name="prepare_sync_title">Aileyle eşitle (isteğe bağlı)</string>
+    <string name="prepare_sync_no_firebase">Bu sürümde bulut bağlantısı yok, plan bu telefonda kalır. Bunun yerine SMS ile paylaşın.</string>
+    <string name="prepare_sync_intro">Aile grubunuz için tek bir ortak plan tutun. En son değiştirilen sürüm geçerli olur.</string>
+    <string name="prepare_sync_family_id">Aile kimliği</string>
+    <string name="prepare_sync_family_id_hint">Aile sekmesinden kopyalayın. Planı yalnızca o ailenin üyeleri görebilir.</string>
+    <string name="prepare_sync_offline">Çevrimdışı. Yüklemeler bu telefonda bekler ve bağlantı gelince gönderilir.</string>
+    <string name="prepare_sync_push">Planımı yükle</string>
+    <string name="prepare_sync_pull">Aile planını al</string>
+    <string name="prepare_sync_pushed">Plan ailenizle paylaşıldı.</string>
+    <string name="prepare_sync_queued">Kaydedildi. Bağlantı gelince yüklenecek.</string>
+    <string name="prepare_sync_pulled_found">Daha yeni bir aile planı bulundu.</string>
+    <string name="prepare_sync_local_newer">Bu telefondaki plan zaten en güncel olanı.</string>
+    <string name="prepare_sync_remote_newer">Ailenin daha yeni bir planı var. Önce onu alın, sonra değişikliklerinizi yapın.</string>
+    <string name="prepare_sync_nothing_remote">Henüz aile planı yok. Başlatmak için kendi planınızı yükleyin.</string>
+    <string name="prepare_sync_denied">İzin verilmedi. Aile sekmesinden bu aileye katıldığınızı kontrol edin.</string>
+    <string name="prepare_sync_failed">Eşitleme başarısız (%1$s). Planınız bu telefonda duruyor.</string>
+    <string name="prepare_sync_last">Son eşitleme: %1$s</string>
+    <string name="prepare_sync_privacy">Adlar ve telefon numaraları yalnızca bu ailenin üyeleriyle paylaşılır. Siz yükle\'ye dokunana kadar hiçbir şey paylaşılmaz.</string>
+    <string name="prepare_sync_replace_title">Aile planı kullanılsın mı?</string>
+    <string name="prepare_sync_replace_body">Aile planı %1$s tarihinde değiştirildi ve %2$d üye içeriyor. Bu telefondaki planın yerine geçecek.</string>
+    <string name="prepare_sync_replace_confirm">Değiştir</string>
+
+    <!-- Afet çantası -->
+    <string name="prepare_bag_title">Afet ve acil durum çantası</string>
+    <string name="prepare_bag_intro">Aşağıdaki her madde, kaynağıyla birlikte kayıtlı rehberden alıntıdır. Çantanızda olanları işaretleyin.</string>
+    <string name="prepare_bag_progress">%2$d maddeden %1$d tanesi hazır</string>
+    <string name="prepare_bag_custom_title">Kendi eklediğiniz maddeler</string>
+    <string name="prepare_bag_custom_note">Bunları siz eklediniz, rehberden değildir.</string>
+    <string name="prepare_bag_custom_add_label">Madde ekle</string>
+    <string name="prepare_bag_custom_add">Madde ekle</string>
+    <string name="prepare_bag_custom_remove_cd">%1$s maddesini kaldır</string>
+    <string name="prepare_bag_reset">Tüm işaretleri kaldır</string>
+    <string name="prepare_bag_reset_body">Çantanızı yeniden kontrol ederken kullanın. Kendi eklediğiniz maddeler listede kalır.</string>
+    <string name="prepare_bag_reset_confirm">İşaretleri kaldır</string>
+
+    <!-- Rehber alıntıları -->
+    <string name="prepare_from_guide">Rehberden · %1$s</string>
+    <string name="prepare_citation">Kaynak: %1$s · bölüm %2$s</string>
+    <string name="prepare_passage_show">Bölümün tamamını göster</string>
+    <string name="prepare_passage_hide">Bölümü gizle</string>
+    <string name="prepare_guide_missing_title">Rehber yüklenemedi</string>
+    <string name="prepare_guide_missing">Rehber paketi bu telefonda yüklenemedi, bu yüzden liste boş. Yine de kendi maddelerinizi ekleyebilirsiniz.</string>
+
+    <!-- Bölge dışı bağlantı kişisine hazır "İyiyim" SMS'i -->
+    <string name="prepare_safe_title">Hazır \"İyiyim\" mesajı</string>
+    <string name="prepare_safe_intro">Deprem sonrası bölge dışı bağlantı kişinize tek SMS ile haber verin. Kod, düğmeye bastığınız anın saatiyle oluşturulur.</string>
+    <string name="prepare_safe_member">Hane üyesi</string>
+    <string name="prepare_safe_name">Mesajdaki ad</string>
+    <string name="prepare_safe_name_hint">Kodda ad Türkçe harfler olmadan, en fazla 12 karakterle yazılır.</string>
+    <string name="prepare_safe_people">Yanımdaki kişi sayısı</string>
+    <string name="prepare_safe_people_none">Belirtme</string>
+    <string name="prepare_safe_preview">Mesaj önizlemesi</string>
+    <string name="prepare_safe_to">Alıcı: %1$s</string>
+    <string name="prepare_safe_no_contact">Önce plan içinde bölge dışı bağlantı kişisinin telefonunu girin.</string>
+    <string name="prepare_safe_open">SMS uygulamasında aç</string>
+    <string name="prepare_safe_note">Konum eklenmez. Mesajı siz gönderirsiniz; Iris kendi kendine göndermez.</string>
+</resources>

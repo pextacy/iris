@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Aile panosu metinleri (Türkçe). -->
+<resources>
+    <string name="board_title">Aile panosu</string>
+    <string name="board_subtitle">Kim güvende, kimin yardıma ihtiyacı var. Yapıştırdığın veya paylaştığın mesajlarla internetsiz çalışır.</string>
+
+    <!-- Yapıştır -->
+    <string name="board_paste_title">Mesaj ekle</string>
+    <string name="board_paste_label">Iris kodu içeren bir SMS veya mesajı yapıştır</string>
+    <string name="board_paste_hint">Örnek: I1|S|P2|T2611181605|UAyse|C…</string>
+    <string name="board_paste_from_clipboard">Yapıştır</string>
+    <string name="board_paste_read">Kodları oku</string>
+    <string name="board_paste_share_tip">İpucu: SMS uygulamanda mesajı Iris ile paylaş, otomatik okunur.</string>
+    <string name="board_paste_shared_received">Paylaşılan mesaj okundu.</string>
+    <string name="board_paste_none">Bu metinde Iris durum kodu bulunamadı.</string>
+    <string name="board_paste_found">Okunan kod: %1$d. Güncellenen satır: %2$d.</string>
+    <string name="board_paste_invalid_title">Okunamayanlar:</string>
+
+    <!-- Benim durumum -->
+    <string name="board_my_title">Benim durumum</string>
+    <string name="board_my_empty">Durumunu Durum sekmesinde hazırla ve SMS ile gönder. Kendi kodunu buraya yapıştırarak panoya da ekleyebilirsin.</string>
+    <string name="board_my_label">Durum kodum</string>
+    <string name="board_my_publish">Panoya ekle</string>
+    <string name="board_my_publish_family">Aileyle paylaş</string>
+    <string name="board_publish_local">Bu telefona kaydedildi.</string>
+    <string name="board_publish_synced">Aile panosuna gönderildi.</string>
+    <string name="board_publish_queued">Kaydedildi. Bağlantı gelince aile panosuna ulaşacak.</string>
+    <string name="board_publish_kept_newer">Aile panosunda bu kişi için daha yeni bir durum var.</string>
+    <string name="board_publish_cloud_unavailable">Bu telefona kaydedildi. Bulut kullanılamıyor, aile panosu güncellenmedi.</string>
+    <string name="board_publish_failed">Bu telefona kaydedildi. Aile panosu güncellenemedi: %1$s</string>
+    <string name="board_publish_invalid">Bu geçerli bir durum kodu değil: %1$s</string>
+
+    <!-- Aile -->
+    <string name="board_family_title">Aile grubu</string>
+    <string name="board_family_none">Bir aile grubunda değilsin. Pano yalnızca bu telefonda.</string>
+    <string name="board_family_cloud_unavailable">Bu sürümde bulut kullanılamıyor. Pano yalnızca bu telefonda çalışır.</string>
+    <string name="board_family_offline_note">Grup kurmak veya katılmak için bir kez bağlantı gerekir. Sonra bağlantı geldikçe pano eşitlenir.</string>
+    <string name="board_family_name_label">Aile adı</string>
+    <string name="board_family_create">Grup kur</string>
+    <string name="board_family_join_label">Davet kodu</string>
+    <string name="board_family_join">Katıl</string>
+    <string name="board_family_joined">Aile: %1$s</string>
+    <string name="board_family_unnamed">Aile grubu</string>
+    <string name="board_family_code">Davet kodu: %1$s</string>
+    <string name="board_family_code_secret">Bu kodu bilen herkes katılıp panoyu görebilir. Yalnızca ailenle paylaş.</string>
+    <string name="board_family_share">Daveti paylaş</string>
+    <string name="board_family_invite_intro">Iris aile panomuza katıl. Iris\'te Aile sekmesini aç ve bu davet kodunu gir:</string>
+    <string name="board_family_share_received">Yapıştırdığım durumları aileyle de paylaş</string>
+    <string name="board_family_leave">Gruptan ayrıl</string>
+    <string name="board_family_leave_confirm">Bu aile grubundan ayrılmak istiyor musun? Panon bu telefonda kalır.</string>
+    <string name="board_family_left">Aile grubundan ayrıldın.</string>
+    <string name="board_family_left_offline">Bu telefonda ayrıldın. Bağlantı gelince grup güncellenecek.</string>
+    <string name="board_family_created">Aile grubu kuruldu.</string>
+    <string name="board_family_join_ok">Aile grubuna katıldın.</string>
+    <string name="board_family_bad_id">Bu bir davet kodu gibi görünmüyor.</string>
+    <string name="board_family_failed">Aile grubuna ulaşılamadı. Kodu ve bağlantıyı kontrol et.</string>
+    <string name="board_family_needs_connection">Bulut şu an kullanılamıyor. Bağlantı olunca tekrar dene.</string>
+
+    <!-- Liste -->
+    <string name="board_list_title">Durumlar</string>
+    <string name="board_list_empty">Henüz durum yok. Iris kodu içeren bir mesajı yapıştır veya paylaş.</string>
+    <string name="board_origin_sms">mesajdan</string>
+    <string name="board_origin_firestore">aile panosundan</string>
+    <string name="board_origin_qr">QR\'dan</string>
+    <string name="board_origin_manual">benim durumum</string>
+    <string name="board_pending_sync">Eşitlenmeyi bekliyor</string>
+    <string name="board_updates_count">%1$d güncelleme</string>
+    <string name="board_copy_code">Kodu kopyala</string>
+    <string name="board_remove">Kaldır</string>
+    <string name="board_remove_cd">Bu telefondan kaldır: %1$s</string>
+    <string name="board_copied">Kopyalandı.</string>
+    <string name="board_clear">Bu telefondaki panoyu temizle</string>
+    <string name="board_clear_confirm">Tüm durumlar bu telefondan silinsin mi? Aile panosu değişmez.</string>
+    <string name="board_cancel">Vazgeç</string>
+    <string name="board_confirm">Tamam</string>
+    <string name="board_card_cd">%1$s. %2$s. %3$s.</string>
+    <!-- Durumumun QR kodu -->
+    <string name="board_my_show_qr">QR olarak göster</string>
+    <string name="board_qr_title">Durumum QR olarak</string>
+    <string name="board_qr_hint">Iris yüklü başka bir telefon bunu kamerasıyla okutabilir. Bağlantı gerekmez.</string>
+    <string name="board_qr_cd">Durumunun QR kodu: %1$s</string>
+    <string name="board_qr_too_long">Bu durum QR kodu için çok uzun. Kodu metin olarak paylaş.</string>
+    <string name="board_close">Kapat</string>
+
+    <!-- iris:// bağlantıları -->
+    <string name="board_link_prefilled">Bağlantıdan veya QR kodundan gelen durum. Kontrol et, sonra Kodları oku\'ya dokun.</string>
+    <string name="board_link_family_prefilled">Bağlantıdan gelen davet kodu. Kontrol et, sonra Katıl\'a dokun.</string>
+    <string name="board_link_family_already">Davet bağlantısı geldi ama zaten bir aile grubundasın. Başka birine katılmak için önce bu gruptan ayrıl.</string>
+
+    <!-- Kişi geçmişi -->
+    <string name="board_history_open">Güncelleme geçmişini göster</string>
+    <string name="board_history_title">Geçmiş: %1$s</string>
+    <string name="board_history_intro">En yeni en üstte. Bu telefon her kişi için en fazla %1$d farklı durum saklar.</string>
+    <string name="board_history_current">Panoda gösterilen</string>
+    <string name="board_history_place">Konum (geohash): %1$s</string>
+    <string name="board_history_no_place">Konum paylaşılmadı</string>
+    <string name="board_history_undecodable">Kayıtlı bu kod okunamadı.</string>
+</resources>

@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Safe-status composer (English, default). -->
+<resources>
+    <string name="composer_title">Tell your family how you are</string>
+    <string name="composer_input_intro">Type or say a short message. Iris turns it into one SMS. You check it, then you send it.</string>
+    <string name="composer_input_label">Your message</string>
+    <string name="composer_input_placeholder">e.g. I\'m okay, my mother is with me, the building is damaged, we need water</string>
+
+    <string name="composer_voice_start">Speak</string>
+    <string name="composer_voice_stop">Stop</string>
+    <string name="composer_voice_listening">Listening…</string>
+    <string name="composer_voice_no_match">Didn\'t catch that. Try again or type.</string>
+    <string name="composer_voice_unavailable">Voice input isn\'t available on this phone. Please type.</string>
+    <string name="composer_voice_network">Voice input needs a connection on this phone. Please type, or download offline speech in system settings.</string>
+
+    <string name="composer_action_extract">Prepare my status</string>
+    <string name="composer_action_manual">Fill in the form myself</string>
+    <string name="composer_ai_hint_on_device">Read on this phone (works offline).</string>
+    <string name="composer_ai_hint_cloud">No on-device model: your message is read by the cloud model.</string>
+    <string name="composer_ai_hint_none_offline">No AI available offline on this phone. You\'ll get the form to fill in.</string>
+    <string name="composer_ai_hint_none">AI isn\'t available in this build. You\'ll get the form to fill in.</string>
+    <string name="composer_extracting">Reading your message…</string>
+    <string name="composer_action_cancel_to_form">Cancel</string>
+
+    <string name="composer_fallback_no_ai">Couldn\'t read the message automatically. Please fill in the form below.</string>
+    <string name="composer_fallback_invalid">The automatic reading wasn\'t reliable, so it was discarded. Please fill in the form below.</string>
+
+    <string name="composer_review_title">Check your status</string>
+    <string name="composer_review_check_ai">Filled in automatically. Check every field before you send.</string>
+    <string name="composer_review_check_manual">Choose what applies. Leave out anything you don\'t know.</string>
+    <string name="composer_your_message">Your message: %1$s</string>
+
+    <string name="composer_field_state">How are you?</string>
+    <string name="composer_state_s">Safe</string>
+    <string name="composer_state_s_hint">I\'m okay</string>
+    <string name="composer_state_h">Need help</string>
+    <string name="composer_state_h_hint">I\'m not trapped, but I need help</string>
+    <string name="composer_state_t">Trapped</string>
+    <string name="composer_state_t_hint">Under rubble or can\'t get out</string>
+    <string name="composer_state_i">Injured person with me</string>
+    <string name="composer_state_i_hint">Someone here is hurt</string>
+    <string name="composer_state_u">Unclear</string>
+    <string name="composer_state_u_hint">I can\'t say yet</string>
+
+    <string name="composer_field_people">People with me</string>
+    <string name="composer_field_injured">Injured with me</string>
+    <string name="composer_not_stated">Not stated</string>
+    <string name="composer_decrease">Decrease %1$s</string>
+    <string name="composer_increase">Increase %1$s</string>
+
+    <string name="composer_field_building">Building</string>
+    <string name="composer_building_0">OK</string>
+    <string name="composer_building_1">Damaged</string>
+    <string name="composer_building_2">Collapsed</string>
+    <string name="composer_building_3">We are outside</string>
+
+    <string name="composer_field_needs">Needs</string>
+    <string name="composer_need_w">Water</string>
+    <string name="composer_need_f">Food</string>
+    <string name="composer_need_m">Medicine</string>
+    <string name="composer_need_x">Shelter</string>
+    <string name="composer_need_c">Charging</string>
+    <string name="composer_need_e">Rescue team</string>
+
+    <string name="composer_field_name">Your name (optional)</string>
+    <string name="composer_field_name_help">Sent without Turkish letters, up to 12 characters.</string>
+
+    <string name="composer_field_location">Location (optional)</string>
+    <string name="composer_location_add">Add my location</string>
+    <string name="composer_location_finding">Finding location…</string>
+    <string name="composer_location_note">Only added if you tap. Sent as a short area code (about 150 m) inside this SMS only.</string>
+    <string name="composer_location_added">Location added: %1$s</string>
+    <string name="composer_location_added_acc">Location added: %1$s (±%2$d m)</string>
+    <string name="composer_location_remove">Remove</string>
+    <string name="composer_location_not_in_build">Location isn\'t available in this build.</string>
+    <string name="composer_location_denied">Location permission was not given. The status is sent without it.</string>
+    <string name="composer_location_off">Location is turned off on this phone.</string>
+    <string name="composer_location_timeout">Couldn\'t get a location fix. Try again outdoors, or send without it.</string>
+    <string name="composer_location_failed">Couldn\'t get your location.</string>
+
+    <string name="composer_preview_title">SMS preview</string>
+    <string name="composer_preview_invalid">Some fields aren\'t valid yet.</string>
+    <string name="composer_preview_counter">%1$d / %2$d characters</string>
+    <string name="composer_preview_too_long">Too long for one SMS: %1$s</string>
+    <string name="composer_line_lang">Language of the readable line</string>
+    <string name="composer_preview_time">Time: %1$s</string>
+    <string name="composer_preview_refresh_time">Update time</string>
+
+    <string name="composer_action_sms">Open SMS app</string>
+    <string name="composer_sms_note">Your SMS app opens with the text. You choose who gets it and press send.</string>
+    <string name="composer_action_share">Share</string>
+    <string name="composer_share_title">Send status with</string>
+    <string name="composer_copied">Copied. Paste it into any message.</string>
+    <string name="composer_no_sms_app">No SMS app found. The text was copied instead.</string>
+    <string name="composer_saved_for_board">Saved on this phone and added to your family board.</string>
+    <string name="composer_action_edit_message">Edit message</string>
+    <string name="composer_action_start_over">Start over</string>
+
+    <string name="composer_footer_privacy">Iris never sends anything by itself. In an emergency, call 112.</string>
+    <string name="composer_extra_title">Add a line in another language</string>
+    <string name="composer_extra_add">Add line in %1$s</string>
+    <string name="composer_extra_translating">Translating the line…</string>
+    <string name="composer_extra_added">Line in %1$s added. Check it before you send.</string>
+    <string name="composer_extra_shortened">Line in %1$s shortened to fit one SMS. Check it before you send.</string>
+    <string name="composer_extra_dropped">The line in %1$s doesn\'t fit in one SMS, so it was left out.</string>
+    <string name="composer_extra_failed_ai">Couldn\'t translate the line. The SMS stays as it is.</string>
+    <string name="composer_extra_failed_invalid">The translation wasn\'t reliable, so it was discarded.</string>
+    <string name="composer_extra_failed_not_sms">This translation can\'t be written in plain SMS letters, so it was left out.</string>
+    <string name="composer_extra_remove">Remove translated line</string>
+</resources>

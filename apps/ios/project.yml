@@ -1,0 +1,211 @@
+# XcodeGen spec for the Iris iOS app.
+#   brew install xcodegen
+#   cd apps/ios && xcodegen generate && open Iris.xcodeproj
+# The generated Iris.xcodeproj is gitignored.
+#
+# Firebase native config is optional: drop the owner-supplied GoogleService-Info.plist at
+# apps/ios/Iris/GoogleService-Info.plist (gitignored) and re-run `xcodegen generate`.
+# Without it the app builds and runs all offline features and shows "cloud unavailable".
+
+name: Iris
+
+options:
+  bundleIdPrefix: app.iris
+  developmentLanguage: en
+  # Apple Foundation Models (on-device model) requires iOS 26.
+  deploymentTarget:
+    iOS: "26.0"
+  xcodeVersion: "26.0"
+  createIntermediateGroups: true
+  groupSortPosition: top
+
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    SWIFT_STRICT_CONCURRENCY: minimal
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    LOCALIZATION_PREFERS_STRING_CATALOGS: NO
+    SWIFT_EMIT_LOC_STRINGS: NO
+
+packages:
+  IrisCore:
+    path: IrisCore
+  Firebase:
+    url: https://github.com/firebase/firebase-ios-sdk
+    from: "13.2.0"
+
+targets:
+  Iris:
+    type: application
+    platform: iOS
+    deploymentTarget: "26.0"
+    sources:
+      # Owner-supplied Firebase native config: if apps/ios/Iris/GoogleService-Info.plist exists
+      # (gitignored), XcodeGen adds it to Resources automatically; if not, nothing references it.
+      - path: Iris
+        excludes:
+          - "**/.DS_Store"
+          - "Info.plist"
+          - "Iris.entitlements"
+      # Shared offline data, bundled as folder references so the paths stay
+      # guides/<lang>/pack.json and spec/... inside the app bundle.
+      - path: ../../guides
+        type: folder
+        buildPhase: resources
+      - path: ../../spec
+        type: folder
+        buildPhase: resources
+    dependencies:
+      - package: IrisCore
+        product: IrisCore
+      # Share extension (F29): embedded in the app's PlugIns folder.
+      - target: IrisShare
+        embed: true
+      - package: Firebase
+        product: FirebaseAILogic
+      - package: Firebase
+        product: FirebaseAppCheck
+      - package: Firebase
+        product: FirebaseAuth
+      - package: Firebase
+        product: FirebaseFirestore
+      - package: Firebase
+        product: FirebaseRemoteConfig
+    info:
+      path: Iris/Info.plist
+      properties:
+        CFBundleDisplayName: Iris
+        CFBundleDevelopmentRegion: en
+        CFBundleLocalizations: [en, tr]
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        LSRequiresIPhoneOS: true
+        ITSAppUsesNonExemptEncryption: false
+        UILaunchScreen:
+          UIColorName: LaunchBackground
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        LSApplicationQueriesSchemes: [sms, tel]
+        # iris:// links (board statuses, family invites) handled by BoardStore.handle(url:).
+        CFBundleURLTypes:
+          - CFBundleURLName: app.iris.Iris
+            CFBundleURLSchemes: [iris]
+        # English defaults; Turkish (and English) overrides live in <lang>.lproj/InfoPlist.strings.
+        NSMicrophoneUsageDescription: Iris records your voice note only while you hold the record button, to turn it into a status message. Audio stays on your phone.
+        NSSpeechRecognitionUsageDescription: Iris turns your voice note into text on your phone so it can prepare your status message.
+        NSLocationWhenInUseUsageDescription: Iris adds your approximate location to a status only when you tap Add location. It is shared only in the message you send.
+        NSCameraUsageDescription: Iris uses the camera only while you scan a status or family invite QR code. Nothing is recorded or uploaded.
+        # Firebase: no method swizzling needed (no push / no URL-based auth flows).
+        FirebaseAppDelegateProxyEnabled: false
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.iris.Iris
+        PRODUCT_NAME: Iris
+        MARKETING_VERSION: "0.1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        GENERATE_INFOPLIST_FILE: NO
+        INFOPLIST_FILE: Iris/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        CODE_SIGN_STYLE: Automatic
+        ENABLE_PREVIEWS: YES
+        OTHER_LDFLAGS: ["$(inherited)", "-ObjC"]
+      configs:
+        Debug:
+          SWIFT_ACTIVE_COMPILATION_CONDITIONS: DEBUG
+        Release:
+          # App Attest + App Group entitlements only in Release so free/personal signing works for Debug
+          # builds. Without the App Group, SharedInbox reports .unavailable and the share extension offers
+          # copy-and-paste instead.
+          CODE_SIGN_ENTITLEMENTS: Iris/Iris.entitlements
+
+  # F29: share extension for incoming SMS / chat text. Decodes status codes with IrisCore for a preview
+  # and, after the user confirms, drops the text into the App Group SharedInbox. The app drains the inbox
+  # when it becomes active and hands each text to BoardStore.ingest(text:) as DATA (codec only, no model).
+  IrisShare:
+    type: app-extension
+    platform: iOS
+    deploymentTarget: "26.0"
+    sources:
+      - path: IrisShare
+        excludes:
+          - "**/.DS_Store"
+          - "Info.plist"
+          - "IrisShare.entitlements"
+      # SharedInbox + SharedTextPreview are compiled into both the app and the extension.
+      - path: Iris/Shared
+    dependencies:
+      - package: IrisCore
+        product: IrisCore
+    info:
+      path: IrisShare/Info.plist
+      properties:
+        CFBundleDisplayName: Iris
+        CFBundleDevelopmentRegion: en
+        CFBundleLocalizations: [en, tr]
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.share-services
+          NSExtensionPrincipalClass: "$(PRODUCT_MODULE_NAME).ShareViewController"
+          NSExtensionAttributes:
+            NSExtensionActivationRule:
+              NSExtensionActivationSupportsText: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.iris.Iris.IrisShare
+        PRODUCT_NAME: IrisShare
+        MARKETING_VERSION: "0.1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        GENERATE_INFOPLIST_FILE: NO
+        INFOPLIST_FILE: IrisShare/Info.plist
+        CODE_SIGN_STYLE: Automatic
+        APPLICATION_EXTENSION_API_ONLY: YES
+        SKIP_INSTALL: YES
+      configs:
+        Debug:
+          SWIFT_ACTIVE_COMPILATION_CONDITIONS: DEBUG
+        Release:
+          CODE_SIGN_ENTITLEMENTS: IrisShare/IrisShare.entitlements
+
+  # F30: app unit tests (XCTest), hosted by Iris. Offline only: no network, no Firebase.
+  IrisTests:
+    type: bundle.unit-test
+    platform: iOS
+    deploymentTarget: "26.0"
+    sources:
+      - path: IrisTests
+    dependencies:
+      - target: Iris
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.iris.IrisTests
+        GENERATE_INFOPLIST_FILE: YES
+        CODE_SIGN_STYLE: Automatic
+        TARGETED_DEVICE_FAMILY: "1,2"
+
+schemes:
+  Iris:
+    build:
+      targets:
+        Iris: all
+        IrisTests: [test]
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - IrisTests
+    archive:
+      config: Release

@@ -1,0 +1,5 @@
+"CFBundleDisplayName" = "Iris";
+"NSMicrophoneUsageDescription" = "Iris, sesli notunuzu yalnızca kayıt düğmesine basılı tuttuğunuz sürece kaydeder ve bir durum mesajına dönüştürür. Ses telefonunuzda kalır.";
+"NSSpeechRecognitionUsageDescription" = "Iris, durum mesajınızı hazırlamak için sesli notunuzu telefonunuzda metne dönüştürür.";
+"NSLocationWhenInUseUsageDescription" = "Iris, yaklaşık konumunuzu yalnızca Konum ekle'ye dokunduğunuzda duruma ekler. Konum yalnızca gönderdiğiniz mesajda paylaşılır.";
+"NSCameraUsageDescription" = "Iris, kamerayı yalnızca bir durum ya da aile daveti QR kodunu tararken kullanır. Hiçbir şey kaydedilmez veya yüklenmez.";

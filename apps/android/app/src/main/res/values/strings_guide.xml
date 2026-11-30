@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Guide feature strings (English, default). -->
+<resources>
+    <string name="guide_title">Guide</string>
+    <string name="guide_subtitle">Answers come only from the official guides stored on this phone. Works offline.</string>
+    <string name="guide_lang_label">Guide language</string>
+    <string name="guide_lang_tr" translatable="false">Türkçe</string>
+    <string name="guide_lang_en" translatable="false">English</string>
+    <string name="guide_mode_ask">Ask</string>
+    <string name="guide_mode_browse">Browse</string>
+
+    <string name="guide_question_label">Your question</string>
+    <string name="guide_question_hint">e.g. I smell gas, what should I do?</string>
+    <string name="guide_ask">Ask the guide</string>
+    <string name="guide_clear">Clear</string>
+    <string name="guide_examples">Try</string>
+
+    <string name="guide_loading">Loading the guide…</string>
+    <string name="guide_missing">The guide could not be loaded in this build.</string>
+    <string name="guide_generating">Preparing an answer from these passages…</string>
+
+    <string name="guide_answer_title">Answer from the guide</string>
+    <string name="guide_answer_note">Built only from sentences in the passages below. Check them before you act.</string>
+    <string name="guide_danger_note">If anyone is in danger, call 112.</string>
+    <string name="guide_passages_title">From the guide</string>
+    <string name="guide_quoted">Quoted</string>
+    <string name="guide_badge_guide_text">guide text</string>
+
+    <string name="guide_fallback_no_ai">Showing the guide passages directly. No AI model is available right now.</string>
+    <string name="guide_fallback_ai_failed">Showing the guide passages directly. The AI answer could not be prepared.</string>
+    <string name="guide_fallback_invalid">Showing the guide passages directly. The AI answer was not in the expected format.</string>
+    <string name="guide_fallback_not_quoted">Showing the guide passages directly. The AI answer did not quote the guide word for word.</string>
+    <string name="guide_fallback_model_not_in_guide">These passages may not answer your question exactly. If anyone is in danger, call 112.</string>
+    <string name="guide_not_in_guide_detail">No passage in the stored guide matches your question.</string>
+    <string name="guide_medical_title">We can\'t give a medical diagnosis — call 112</string>
+    <string name="guide_medical_body">This question needs a medical diagnosis, medicine or dose decision. Iris does not diagnose or recommend medicine. Please call 112. The first-aid sections below are only the guide\'s own text.</string>
+    <string name="guide_medical_browse">Browse the guide\'s first-aid sections</string>
+    <string name="guide_medical_hide">Hide the guide sections</string>
+
+    <string name="guide_licence">Licence: %1$s</string>
+    <string name="guide_open_source">Open source page</string>
+
+    <string name="guide_sections_title">Sections</string>
+    <plurals name="guide_passages_count">
+        <item quantity="one">%d passage</item>
+        <item quantity="other">%d passages</item>
+    </plurals>
+
+    <string name="guide_version">Guide pack %1$s · Remote Config guides_version %2$s</string>
+    <string name="guide_version_notice">Guide pack on this phone is %1$s; latest is %2$s.</string>
+    <string name="guide_version_notice_detail">Answers keep quoting the pack stored on this phone, with its source and date.</string>
+    <string name="guide_version_last_check">Last checked: %1$s</string>
+    <string name="guide_version_never_checked">Guide version not checked online yet.</string>
+
+    <string name="guide_explain_action">Longer explanation</string>
+    <string name="guide_explain_hint">Needs a connection. The cloud model uses only the same passages below.</string>
+    <string name="guide_explain_generating">Preparing a longer explanation from the same passages…</string>
+    <string name="guide_explain_title">Longer explanation from the guide</string>
+    <string name="guide_explain_note">Up to 8 sentences copied from the passages below. Check them before you act.</string>
+    <string name="guide_disclaimer">Quoted from public documents. Iris is not affiliated with AFAD, Kızılay or any authority. Not medical advice. In an emergency, call 112.</string>
+</resources>

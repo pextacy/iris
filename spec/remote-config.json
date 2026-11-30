@@ -1,0 +1,12 @@
+{
+  "guides_version": "2026.11.18",
+  "retrieval_threshold": 1.5,
+  "retrieval_top_k": 3,
+  "retrieval_min_matched_terms": 2,
+  "retrieval_min_coverage": 0.5,
+  "triage_cloud_batch_threshold": 200,
+  "cloud_model": "gemini-3.5-flash-lite",
+  "prompts_version": "1",
+  "feature_digest": true,
+  "feature_translate": true
+}

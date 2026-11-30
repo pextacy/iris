@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Durum yazıcı (Türkçe). -->
+<resources>
+    <string name="composer_title">Ailene nasıl olduğunu bildir</string>
+    <string name="composer_input_intro">Kısa bir mesaj yaz ya da söyle. Iris bunu tek bir SMS\'e dönüştürür. Sen kontrol eder, sen gönderirsin.</string>
+    <string name="composer_input_label">Mesajın</string>
+    <string name="composer_input_placeholder">ör. İyiyim, annem yanımda, bina hasarlı, su lazım</string>
+
+    <string name="composer_voice_start">Konuş</string>
+    <string name="composer_voice_stop">Durdur</string>
+    <string name="composer_voice_listening">Dinleniyor…</string>
+    <string name="composer_voice_no_match">Anlaşılamadı. Tekrar dene ya da yaz.</string>
+    <string name="composer_voice_unavailable">Bu telefonda sesle yazma yok. Lütfen yaz.</string>
+    <string name="composer_voice_network">Bu telefonda sesle yazma bağlantı istiyor. Lütfen yaz ya da sistem ayarlarından çevrimdışı konuşma paketini indir.</string>
+
+    <string name="composer_action_extract">Durumumu hazırla</string>
+    <string name="composer_action_manual">Formu kendim doldurayım</string>
+    <string name="composer_ai_hint_on_device">Bu telefonda okunur (çevrimdışı çalışır).</string>
+    <string name="composer_ai_hint_cloud">Cihaz üstü model yok: mesajın bulut modeliyle okunur.</string>
+    <string name="composer_ai_hint_none_offline">Bu telefonda çevrimdışı yapay zekâ yok. Doldurman için form açılır.</string>
+    <string name="composer_ai_hint_none">Bu sürümde yapay zekâ yok. Doldurman için form açılır.</string>
+    <string name="composer_extracting">Mesajın okunuyor…</string>
+    <string name="composer_action_cancel_to_form">Vazgeç</string>
+
+    <string name="composer_fallback_no_ai">Mesaj otomatik okunamadı. Lütfen aşağıdaki formu doldur.</string>
+    <string name="composer_fallback_invalid">Otomatik okuma güvenilir değildi, kullanılmadı. Lütfen aşağıdaki formu doldur.</string>
+
+    <string name="composer_review_title">Durumunu kontrol et</string>
+    <string name="composer_review_check_ai">Otomatik dolduruldu. Göndermeden önce her alanı kontrol et.</string>
+    <string name="composer_review_check_manual">Uyanları seç. Bilmediğin alanı boş bırak.</string>
+    <string name="composer_your_message">Mesajın: %1$s</string>
+
+    <string name="composer_field_state">Nasılsın?</string>
+    <string name="composer_state_s">Güvendeyim</string>
+    <string name="composer_state_s_hint">İyiyim</string>
+    <string name="composer_state_h">Yardım lazım</string>
+    <string name="composer_state_h_hint">Mahsur değilim ama yardıma ihtiyacım var</string>
+    <string name="composer_state_t">Mahsur kaldım</string>
+    <string name="composer_state_t_hint">Enkaz altındayım ya da çıkamıyorum</string>
+    <string name="composer_state_i">Yanımda yaralı var</string>
+    <string name="composer_state_i_hint">Burada biri yaralı</string>
+    <string name="composer_state_u">Belirsiz</string>
+    <string name="composer_state_u_hint">Henüz söyleyemiyorum</string>
+
+    <string name="composer_field_people">Yanımdaki kişi sayısı</string>
+    <string name="composer_field_injured">Yanımdaki yaralı sayısı</string>
+    <string name="composer_not_stated">Belirtilmedi</string>
+    <string name="composer_decrease">%1$s azalt</string>
+    <string name="composer_increase">%1$s artır</string>
+
+    <string name="composer_field_building">Bina</string>
+    <string name="composer_building_0">Sağlam</string>
+    <string name="composer_building_1">Hasarlı</string>
+    <string name="composer_building_2">Çöktü</string>
+    <string name="composer_building_3">Dışarıdayız</string>
+
+    <string name="composer_field_needs">İhtiyaçlar</string>
+    <string name="composer_need_w">Su</string>
+    <string name="composer_need_f">Yiyecek</string>
+    <string name="composer_need_m">İlaç</string>
+    <string name="composer_need_x">Barınak</string>
+    <string name="composer_need_c">Şarj</string>
+    <string name="composer_need_e">Kurtarma ekibi</string>
+
+    <string name="composer_field_name">Adın (isteğe bağlı)</string>
+    <string name="composer_field_name_help">Türkçe harfler olmadan, en çok 12 karakter gönderilir.</string>
+
+    <string name="composer_field_location">Konum (isteğe bağlı)</string>
+    <string name="composer_location_add">Konumumu ekle</string>
+    <string name="composer_location_finding">Konum bulunuyor…</string>
+    <string name="composer_location_note">Yalnızca dokunursan eklenir. Sadece bu SMS\'in içinde kısa bir bölge kodu (yaklaşık 150 m) olarak gider.</string>
+    <string name="composer_location_added">Konum eklendi: %1$s</string>
+    <string name="composer_location_added_acc">Konum eklendi: %1$s (±%2$d m)</string>
+    <string name="composer_location_remove">Kaldır</string>
+    <string name="composer_location_not_in_build">Bu sürümde konum kullanılamıyor.</string>
+    <string name="composer_location_denied">Konum izni verilmedi. Durum konumsuz gönderilir.</string>
+    <string name="composer_location_off">Bu telefonda konum kapalı.</string>
+    <string name="composer_location_timeout">Konum alınamadı. Açık havada tekrar dene ya da konumsuz gönder.</string>
+    <string name="composer_location_failed">Konumun alınamadı.</string>
+
+    <string name="composer_preview_title">SMS önizleme</string>
+    <string name="composer_preview_invalid">Bazı alanlar henüz geçerli değil.</string>
+    <string name="composer_preview_counter">%1$d / %2$d karakter</string>
+    <string name="composer_preview_too_long">Tek SMS için çok uzun: %1$s</string>
+    <string name="composer_line_lang">Okunur satırın dili</string>
+    <string name="composer_preview_time">Saat: %1$s</string>
+    <string name="composer_preview_refresh_time">Saati güncelle</string>
+
+    <string name="composer_action_sms">SMS uygulamasını aç</string>
+    <string name="composer_sms_note">SMS uygulaman metinle açılır. Kime gideceğini sen seçer, gönder\'e sen basarsın.</string>
+    <string name="composer_action_share">Paylaş</string>
+    <string name="composer_share_title">Durumu şununla gönder</string>
+    <string name="composer_copied">Kopyalandı. Herhangi bir mesaja yapıştırabilirsin.</string>
+    <string name="composer_no_sms_app">SMS uygulaması bulunamadı. Metin kopyalandı.</string>
+    <string name="composer_saved_for_board">Bu telefona kaydedildi ve aile panona eklendi.</string>
+    <string name="composer_action_edit_message">Mesajı düzenle</string>
+    <string name="composer_action_start_over">Baştan başla</string>
+
+    <string name="composer_footer_privacy">Iris hiçbir şeyi kendi kendine göndermez. Acil durumda 112\'yi ara.</string>
+    <string name="composer_extra_title">Başka bir dilde satır ekle</string>
+    <string name="composer_extra_add">Satır ekle: %1$s</string>
+    <string name="composer_extra_translating">Satır çevriliyor…</string>
+    <string name="composer_extra_added">%1$s satırı eklendi. Göndermeden önce kontrol et.</string>
+    <string name="composer_extra_shortened">%1$s satırı tek SMS\'e sığması için kısaltıldı. Göndermeden önce kontrol et.</string>
+    <string name="composer_extra_dropped">%1$s satırı tek SMS\'e sığmadığı için eklenmedi.</string>
+    <string name="composer_extra_failed_ai">Satır çevrilemedi. SMS olduğu gibi kalır.</string>
+    <string name="composer_extra_failed_invalid">Çeviri güvenilir değildi, bu yüzden atıldı.</string>
+    <string name="composer_extra_failed_not_sms">Bu çeviri düz SMS harfleriyle yazılamıyor, bu yüzden eklenmedi.</string>
+    <string name="composer_extra_remove">Çevrilen satırı kaldır</string>
+</resources>

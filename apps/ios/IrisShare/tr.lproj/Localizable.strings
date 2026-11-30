@@ -1,0 +1,16 @@
+/* IrisShare uzantısı (Türkçe). */
+"share.title" = "Iris panosuna ekle";
+"share.cancel" = "Vazgeç";
+"share.add" = "Panoya ekle";
+"share.section.statuses" = "Bulunan durumlar";
+"share.section.invalid" = "Okunamayan kodlar";
+"share.section.invalid.footer" = "Bu kodlar bozuk ya da yarım. Gönderene tekrar sorabilmeniz için panoda listelenir.";
+"share.none" = "Bu metinde Iris durum kodu bulunamadı.";
+"share.empty" = "Eklenecek metin yok.";
+"share.saved.title" = "Eklendi";
+"share.saved.body" = "Aile panosunda görmek için Iris'i açın.";
+"share.error.unavailable" = "Iris'in bu sürümü paylaşılan metni alamıyor. Metni kopyalayıp Iris panosuna yapıştırın.";
+"share.error.write" = "Metin kaydedilemedi. Kopyalayıp Iris panosuna yapıştırın.";
+"share.copy" = "Metni kopyala";
+"share.copied" = "Kopyalandı";
+"share.privacy" = "Iris bu metindeki durum kodlarını yalnızca telefonunuzda okur. Hiçbir yere gönderilmez.";

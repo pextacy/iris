@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Announcement digest and translation (English, default). -->
+<resources>
+    <string name="digest_nav">Announcement digest</string>
+    <string name="digest_nav_cd">Open announcement digest</string>
+    <string name="digest_back_cd">Back</string>
+    <string name="digest_title">Shorten an announcement</string>
+    <string name="digest_intro">Paste a long public announcement. When you are online, Iris shortens it to 3 lines with the links that appear in it. Always check the original.</string>
+    <string name="digest_unavailable_offline">You are offline. Summary and translation need a connection. The original text and its links stay below.</string>
+    <string name="digest_unavailable_no_firebase">AI isn\'t available in this build. Summary and translation are off. The original text and its links stay below.</string>
+    <string name="digest_input_label">Announcement text</string>
+    <string name="digest_input_placeholder">Paste the full announcement here</string>
+    <string name="digest_source_label">Where it came from (optional)</string>
+    <string name="digest_source_help">For example the website or channel you copied it from.</string>
+    <string name="digest_out_lang">Summary language</string>
+    <string name="digest_action_summarise">Summarise in 3 lines</string>
+    <string name="digest_action_cancel">Cancel</string>
+    <string name="digest_running">Summarising…</string>
+    <string name="digest_result_title">Summary</string>
+    <string name="digest_unknown_numbers">Not found in the original: %1$s. Check the original.</string>
+    <string name="digest_links">Links from the announcement</string>
+    <string name="digest_links_in_text">Links in the text</string>
+    <string name="digest_dropped_links">%1$d link(s) were left out because they are not in the original text.</string>
+    <string name="digest_check_original">Automatic summary. It may leave things out. The original announcement is what counts.</string>
+    <string name="digest_original">Original text</string>
+    <string name="digest_failed_prompt">The summary template is missing in this build.</string>
+    <string name="digest_failed_ai">Couldn\'t reach the AI. Try again, or read the original text.</string>
+    <string name="digest_failed_invalid">The answer wasn\'t reliable, so it was discarded. Read the original text.</string>
+    <string name="digest_translate_title">Translate</string>
+    <string name="digest_translate_what_digest">Translates the summary above.</string>
+    <string name="digest_translate_what_text">Translates the pasted text (first 2000 characters).</string>
+    <string name="digest_action_translate">Translate to %1$s</string>
+    <string name="digest_translate_offline">Translation needs a connection.</string>
+    <string name="digest_translating">Translating…</string>
+    <string name="digest_translation_title">Translation: %1$s</string>
+    <string name="digest_missing_codes">These status codes changed in the translation; use the original: %1$s</string>
+    <string name="digest_translation_note">Automatic translation. Names, numbers and places should match the original.</string>
+    <string name="digest_footer">Iris is not affiliated with any authority. Announcements are shown as given.</string>
+</resources>

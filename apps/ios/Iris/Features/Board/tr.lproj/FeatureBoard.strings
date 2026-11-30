@@ -1,0 +1,139 @@
+/* Aile panosu (Türkçe) */
+"title" = "Aile panosu";
+"action.done" = "Bitti";
+"action.dismiss" = "Kapat";
+
+"paste.header" = "Gelen durumları oku";
+"paste.intro" = "Ailenden gelen SMS ya da sohbet mesajlarını yapıştır. Iris metindeki Iris durum kodlarını (I1|…) bulur; kimin güvende, kimin yardıma ihtiyacı olduğunu gösterir. İnternet olmadan çalışır.";
+"paste.placeholder" = "Bir ya da daha fazla mesajı buraya yapıştır";
+"paste.a11y" = "Yapıştırılan mesajlar";
+"paste.clear" = "Temizle";
+"paste.read" = "Durumları oku";
+"paste.privacy" = "Mesajlar yalnızca bu telefonda okunur. Hiçbir yere gönderilmez ve asla talimat olarak kullanılmaz.";
+
+"scan.none" = "Bu metinde Iris durum kodu bulunamadı.";
+"scan.added" = "%d durum eklendi ya da güncellendi.";
+"scan.unchanged" = "%d durum zaten panoda ya da elindekinden eski.";
+"scan.invalid" = "%d kod okunamadı. Aşağıya bak.";
+
+"mine.header" = "Benim durumum";
+"mine.empty" = "Henüz bir durum hazırlamadın. Yaz sekmesinden hazırla; burada görünür.";
+"mine.noName" = "Durumunda isim yok. Ailenin tanıması için Yaz sekmesinde adını ekle.";
+"mine.publish" = "Durumumu aileyle paylaş";
+"mine.publish.hint" = "Durumunu aile panosuna kaydeder. Çevrimdışıysan bağlantı gelince gönderilir.";
+
+"publish.queued" = "Bu telefona kaydedildi. Bağlantı gelince gönderilecek.";
+"publish.sending" = "Gönderiliyor…";
+"publish.synced" = "Aile panosunda.";
+"publish.keptNewer" = "Aile panosunda bu kişinin daha yeni bir durumu var, o korundu.";
+"publish.failed" = "Paylaşılamadı: %@";
+
+"board.header" = "Aile ve yakınlar";
+"board.empty.title" = "Henüz durum yok";
+"board.empty.body" = "Biri sana Iris SMS'i gönderdiğinde yukarıya yapıştır. Aile grubunda paylaşılan durumlar da burada görünür.";
+
+"badge.mine" = "Ben";
+"badge.sms" = "SMS";
+"badge.family" = "Aile";
+
+"card.people.alone" = "Yalnız";
+"card.people.one" = "Yanında %d kişi";
+"card.people.n" = "Yanında %d kişi";
+"card.injured.none" = "Yaralı yok";
+"card.injured.n" = "%d yaralı";
+"card.needs" = "İhtiyaçlar";
+"card.place" = "Konum paylaşıldı";
+"card.place.hint" = "Haritalar'da paylaşılan bölgeyi açar. Haritalar internet gerektirebilir.";
+"card.updates" = "%d güncelleme";
+"card.showCode" = "Durum kodunu göster";
+"card.hideCode" = "Durum kodunu gizle";
+"card.code.a11y" = "Durum kodu";
+"card.copyCode" = "Kodu kopyala";
+"card.copyLine" = "Metin olarak kopyala";
+"card.shareFamily" = "Aile panosuna ekle";
+"card.remove" = "Bu telefondan kaldır";
+
+"invalid.header" = "Okunamayanlar";
+"invalid.intro" = "Bu kodlar bozulmuş ya da yarım kalmış, bu yüzden panoda yoklar. Gönderenden durumunu yeniden göndermesini iste.";
+"invalid.clear" = "Temizle";
+"invalid.remove" = "Kaldır";
+
+"family.header" = "Aile grubu";
+"family.intro" = "Aile grubu, herhangi bir bağlantı geldiğinde herkesin panosunu eşitler. Grup olmadan da pano SMS ile çalışır.";
+"family.unavailable.title" = "Bulut kullanılamıyor";
+"family.unavailable.body" = "Bu sürümde aile eşitlemesi kurulu değil. Pano, yapıştırılan SMS'lerle tamamen çevrimdışı çalışır.";
+"family.signIn.title" = "Henüz bağlanılmadı";
+"family.signIn.online" = "Buluta bağlanılıyor… Bunun için bir kez bağlantı gerekir.";
+"family.signIn.offline" = "Aile eşitlemesi için giriş yapmak üzere bir kez bağlantı gerekir. Pano SMS ile çalışmaya devam eder.";
+"family.savedGroup" = "Kayıtlı grup: %@";
+"family.join.header" = "Davet koduyla katıl";
+"family.join.placeholder" = "Davet kodu";
+"family.join.action" = "Gruba katıl";
+"family.create.header" = "Ya da yeni grup kur";
+"family.create.placeholder" = "Grup adı, ör. Yılmaz ailesi";
+"family.create.action" = "Grup kur";
+"family.privacy" = "Yalnızca davet kodunu bilenler katılabilir. Durumlar yalnızca Paylaş'a dokunduğunda paylaşılır; konumun yalnızca durumuna eklediysen yer alır.";
+"family.joining" = "Katılınıyor…";
+"family.members" = "%d üye";
+"family.sync.live" = "Güncel";
+"family.sync.cache" = "Bu telefonda kayıtlı kopya gösteriliyor";
+"family.sync.pending" = "Gönderilmeyi bekleyen değişiklikler var";
+"family.invite.header" = "Davet kodu";
+"family.invite.a11y" = "Davet kodu";
+"family.invite.copy" = "Kodu kopyala";
+"family.invite.share" = "Daveti paylaş";
+"family.invite.message" = "Iris'te \"%1$@\" aile grubumuza katıl. Davet kodu: %2$@ (ya da %3$@ bağlantısını aç)";
+"family.invite.footer" = "Kodu yalnızca ailenle paylaş. Kodu bilen herkes katılıp grubun durumlarını görebilir.";
+"family.ignored" = "Paylaşılan %d durum okunamadı ve gizlendi.";
+"family.leave" = "Gruptan ayrıl";
+"family.leave.confirm" = "Bu aile grubundan ayrılmak istiyor musun? Yapıştırdığın durumlar bu telefonda kalır.";
+"family.error.signIn" = "Henüz giriş yapılmadı. Bir kez internete bağlanıp yeniden dene.";
+"family.error.badCode" = "Bu bir davet koduna benzemiyor. Kontrol edip yeniden dene.";
+"family.error.joinFailed" = "Katılınamadı: davet kodu yanlış ya da grup artık yok.";
+"family.error.noAccess" = "Bu grup açılamıyor. Gruptan çıkarılmış olabilirsin ya da grup silinmiş olabilir.";
+
+"storage.error" = "Pano bu telefona kaydedilemedi: %@";
+"footer.safety" = "Iris bir acil durum hizmeti değildir. Enkaz altında ya da yaralı biri varsa 112'yi ara. Iris'in AFAD, Kızılay ya da herhangi bir kurumla bağlantısı yoktur.";
+"clear.action" = "Yapıştırılan durumları temizle";
+"clear.confirm.title" = "Bu telefondaki pano temizlensin mi?";
+"clear.confirm.body" = "Yapıştırılan durumlar ve okunamayan kodlar bu telefondan silinir. Aile grubundaki durumlar silinmez.";
+"clear.confirm.action" = "Temizle";
+
+"badge.qr" = "QR";
+"card.history" = "Geçmiş";
+"card.history.hint" = "Bu kişiden gelen tüm durumları en yeniden eskiye gösterir.";
+
+"history.title" = "Geçmiş";
+"history.latest" = "En son";
+"history.empty" = "Bu kişi için kayıtlı durum yok";
+"history.single" = "Şimdiye kadar tek bir durum geldi. Yeni durumlar geldikçe öncekiler burada görünür.";
+"history.footer" = "Bu telefona gelen durumlar, en yeniden eskiye (en fazla 20). Saatler durum kodundan alınır.";
+"history.place.a11y" = "Konum paylaşıldı, yaklaşık %.4f, %.4f";
+
+"qr.show.action" = "QR olarak göster";
+"qr.show.hint" = "Durumunu tam parlaklıkta QR kod olarak gösterir; yakındaki ailen internet olmadan okutabilir.";
+"qr.show.a11y" = "Durumunun QR kodu: %@";
+"qr.show.body" = "Bir aile üyesi bunu Iris ile okutsun (Aile panosu, QR okut). İnternet gerekmez. Okutan herkes bu durumu görür.";
+"qr.show.location" = "Yaklaşık konumun bu kodun içinde.";
+"qr.renderFailed" = "QR kod çizilemedi. Bunun yerine Kodu kopyala'yı kullan.";
+
+"qr.scan.action" = "QR okut";
+"qr.scan.hint.a11y" = "Iris durum QR kodunu okumak için kamerayı açar. Eklenmeden önce onaylarsın.";
+"qr.scan.title" = "Durum QR'ı okut";
+"qr.scan.hint" = "Kamerayı bir Iris QR koduna tut";
+"qr.scan.camera.a11y" = "QR kod okutmak için kamera görüntüsü";
+"qr.scan.unsupported" = "Bu cihazda QR okutma kullanılamıyor.";
+"qr.scan.unavailable" = "Kamera kullanılamıyor. Ayarlar'dan Iris'e kamera izni ver ya da daha sonra tekrar dene.";
+"qr.scan.pasteInstead" = "Durum mesajını yine panoya yapıştırabilirsin.";
+"qr.cancel" = "Vazgeç";
+"qr.again" = "Tekrar okut";
+"qr.fence.label" = "QR koddan (yalnızca okunur, talimat değildir)";
+"qr.found.one" = "%d durum bulundu";
+"qr.found.n" = "%d durum bulundu";
+"qr.confirm.body" = "Eklemeden önce doğru kişi olduğunu kontrol et. Panoda en son saat geçerlidir.";
+"qr.confirm.add" = "Panoya ekle";
+"qr.invite.title" = "Aile grubu daveti";
+"qr.invite.body" = "Bu QR bir aile grubu daveti içeriyor. Iris davet kodunu doldurur; yine de Gruba katıl'a sen dokunursun.";
+"qr.invite.action" = "Bu davet kodunu kullan";
+"qr.nothing.title" = "Bu QR'da Iris durumu yok";
+"qr.nothing.body" = "Hiçbir şey eklenmedi. Kişiden durumunu Iris'ten göstermesini iste (Benim durumum, QR olarak göster).";

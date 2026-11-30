@@ -1,0 +1,98 @@
+/* Iris app shell (en). Feature strings live in their own tables: Feature<Name>.strings. */
+
+"tab.compose" = "Compose";
+"tab.board" = "Family";
+"tab.guide" = "Guide";
+"tab.prepare" = "Prepare";
+"tab.settings" = "Settings";
+
+
+"common.yes" = "Yes";
+"common.no" = "No";
+
+"badge.onDevice" = "On-device";
+"badge.onDevice.a11y" = "Answered on this device";
+"badge.cloud" = "Cloud";
+"badge.cloud.a11y" = "Answered in the cloud";
+
+"offline.title" = "Offline";
+"offline.body" = "Iris still works: compose, family board and guide run on this phone.";
+
+"cloud.available" = "Cloud available";
+"cloud.unavailable.title" = "Cloud unavailable";
+"cloud.reason.notConfigured" = "Firebase is not set up in this build. Offline features still work.";
+"cloud.reason.offline" = "No connection. Offline features still work.";
+"cloud.reason.disabled" = "Cloud fallback is turned off in Settings.";
+
+"call112.short" = "112";
+"call112.long" = "Call 112";
+"call112.a11y" = "Call 112 emergency";
+"call112.hint" = "Opens the phone app to call 112.";
+
+"settings.ai.header" = "AI";
+"settings.ai.onDevice" = "On-device model";
+"settings.ai.cloud" = "Cloud model";
+"settings.ai.turkish" = "Turkish on-device";
+"settings.ai.allowCloud" = "Allow cloud fallback";
+"settings.ai.openSettings" = "Turn on Apple Intelligence";
+"settings.ai.footer" = "Iris prefers the on-device model (Apple Foundation Models) for status, guide and triage, so they work offline and stay private. With cloud fallback on, Gemini through Firebase AI Logic is used when the on-device model is unavailable, and first for long digests and translation. Every answer shows an On-device or Cloud badge.";
+"settings.ai.od.available" = "Ready";
+"settings.ai.od.notEligible" = "Not supported on this device";
+"settings.ai.od.notEnabled" = "Apple Intelligence is off";
+"settings.ai.od.notReady" = "Downloading model";
+"settings.ai.od.unsupported" = "Not available";
+"settings.ai.od.unavailable" = "Unavailable";
+
+"settings.firebase.header" = "Cloud (Firebase)";
+"settings.firebase.config" = "Firebase";
+"settings.firebase.configured" = "Configured";
+"settings.firebase.notConfigured" = "Cloud unavailable";
+"settings.firebase.notConfiguredFooter" = "This build has no GoogleService-Info.plist. Everything that matters offline still works: composing a status, the family board from SMS, and guide answers.";
+"settings.firebase.auth" = "Account";
+"settings.firebase.anonymous" = "Anonymous";
+"settings.firebase.signingIn" = "Signing in…";
+"settings.firebase.notSignedIn" = "Not signed in (offline)";
+"settings.firebase.remoteConfig" = "Remote Config";
+"settings.firebase.cloudModel" = "Cloud model";
+"settings.rc.defaults" = "Built-in defaults";
+"settings.rc.fetching" = "Updating…";
+"settings.rc.failed" = "Using saved values";
+
+"settings.appcheck.header" = "App Check";
+"settings.appcheck.mode" = "Mode";
+"settings.appcheck.mode.none" = "Off";
+"settings.appcheck.mode.debug" = "Debug provider";
+"settings.appcheck.mode.attest" = "App Attest";
+"settings.appcheck.placeholder" = "Debug token";
+"settings.appcheck.show" = "Show token";
+"settings.appcheck.hide" = "Hide token";
+"settings.appcheck.save" = "Save debug token";
+"settings.appcheck.clear" = "Remove debug token";
+"settings.appcheck.restart" = "Restart Iris to apply the change.";
+"settings.appcheck.footer" = "For testers: paste an App Check debug token registered in the Firebase console. It is stored only on this device and is never part of the app.";
+
+"settings.guides.header" = "Guide packs";
+"settings.guides.lang.tr" = "Turkish";
+"settings.guides.lang.en" = "English";
+"settings.guides.missing" = "Missing";
+"settings.guides.remoteVersion" = "Latest version";
+"settings.guides.sources" = "Sources";
+"settings.guides.footer" = "Guide answers only quote these stored public documents. If the guide does not cover a question, Iris says so and tells you to call 112.";
+"settings.guides.noAffiliation" = "Iris is not affiliated with AFAD, Kızılay or any authority. These public documents are quoted with their source.";
+"settings.prompts.title" = "Prompt templates";
+"settings.prompts.bundled" = "bundled";
+"settings.prompts.remote" = "Remote Config";
+"settings.guides.differs" = "Announced guide version %2$@ differs from the pack on this phone (%1$@). Answers still quote the stored pack, with its source and date.";
+
+"settings.language.header" = "Language";
+"settings.language.current" = "App language";
+"settings.language.name" = "English";
+"settings.language.change" = "Change in iOS Settings";
+"settings.language.footer" = "Iris is available in Turkish and English. The app follows the language chosen for Iris in iOS Settings.";
+
+"settings.safety.header" = "Safety";
+"settings.safety.body" = "Iris is not an emergency or medical service and does not diagnose. In an emergency call 112. Iris never sends messages by itself: you always send from the Messages app, and your location is included only when you add it.";
+
+"settings.about.header" = "About";
+"settings.about.version" = "Version";
+"settings.about.privacy" = "Statuses and messages are processed on your phone when possible. Nothing is uploaded unless you use a cloud feature or join a family group.";

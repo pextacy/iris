@@ -1,0 +1,64 @@
+/* Rehber özelliği (Türkçe) */
+"title" = "Rehber";
+"intro" = "Ne yapmanız gerektiğini sorun. Yanıtlar yalnızca bu telefonda saklanan resmi hazırlık rehberlerinden, kelimesi kelimesine alıntılanarak gelir. İnternetsiz çalışır.";
+"lang.label" = "Rehber dili";
+"question.placeholder" = "ör. Gaz kokusu var, ne yapmalıyım?";
+"question.a11y" = "Sorunuz";
+"ask" = "Rehberde ara";
+"examples.a11y" = "Örnek sorular";
+"ai.none" = "Kullanılabilir yapay zekâ modeli yok: eşleşen rehber bölümleri doğrudan gösterilir.";
+
+"generating" = "Bölümlerden yanıt hazırlanıyor…";
+"generating.note" = "Aşağıdaki bölümler zaten rehberden. Yanıt yalnızca bunlardan kopyalanan cümleleri kullanacak.";
+
+"answer.title" = "Rehberden";
+"answer.legend" = "Vurgulu metin rehberden kelimesi kelimesine alıntıdır. Gri metin rehberden değildir.";
+"answer.hint.a11y" = "Rehber cümlelerinden alıntılarla oluşturulan yanıt. Alıntılanan bölümler ardından gelir.";
+"badge.verified" = "Alıntı doğrulandı";
+"badge.passagesOnly" = "Yalnızca bölümler";
+"badge.quoted" = "Alıntılandı";
+
+"passages.found" = "Eşleşen rehber bölümleri";
+"passages.cited" = "Alıntılanan bölümler";
+"passages.other" = "Diğer eşleşen bölümler";
+"passages.related" = "En yakın bölümler (sorunuzu yanıtlamayabilir)";
+
+"passagesOnly.title" = "Rehberden";
+"passagesOnly.noAI" = "Bu cihazda veya çevrimiçi kullanılabilir yapay zekâ modeli yok; eşleşen bölümler olduğu gibi gösteriliyor.";
+"passagesOnly.unverified" = "Yapay zekâ yanıtı rehber metniyle doğrulanamadı; bunun yerine özgün bölümler gösteriliyor.";
+"passagesOnly.invalid" = "Yapay zekâ yanıtı beklenen biçimde değildi; bunun yerine özgün bölümler gösteriliyor.";
+"passagesOnly.failed" = "Yapay zekâ yanıtı hazırlanamadı; bunun yerine özgün bölümler gösteriliyor.";
+
+"medical.title" = "Tıbbi tanı veremeyiz — 112'yi arayın";
+"medical.body" = "Bu soru bir tıbbi tanı, ilaç ya da doz kararı gerektiriyor. Iris tanı koymaz ve ilaç önermez. Lütfen 112'yi arayın. Aşağıdaki ilk yardım bölümleri yalnızca rehberin kendi metnidir.";
+"medical.browse" = "Rehberdeki ilk yardım bölümlerine göz at";
+
+"notInGuide.note" = "Iris yalnızca saklanan rehberlerden yanıt verir. Yaralı ya da tehlikede olan biri varsa 112'yi arayın.";
+
+"browse.title" = "Rehbere göz at";
+"browse.sections" = "Bölümler";
+"browse.sections.count" = "%d";
+"browse.sources" = "Kaynaklar";
+"browse.sources.count" = "%d";
+"browse.version" = "Rehber paketi sürümü %@";
+"pack.missing" = "Bu dil için rehber paketi uygulamada yüklü değil.";
+"sections.filter" = "Bölümleri süz";
+"section.passages.count" = "%d bölüm";
+
+"source.open" = "Kaynak belgeyi aç";
+"source.open.hint" = "Kamuya açık belgeyi web'de açar. İnternet gerekir.";
+"sources.note" = "Bunlar yayıncısı, tarihi ve lisansıyla belirtilen kamuya açık belgelerdir. Iris'in AFAD, Kızılay veya herhangi bir kurumla bağlantısı yoktur.";
+
+"disclaimer" = "Iris bir acil durum ya da sağlık hizmeti değildir ve teşhis koymaz. Acil durumda 112'yi arayın.";
+
+"version.differs" = "Farklı bir rehber paketi sürümü duyuruldu (%2$@). Bu telefonda %1$@ sürümü var: yanıtlar kayıtlı paketten, kaynağı ve tarihiyle alıntılanmaya devam eder.";
+
+"explain.button" = "Daha uzun açıklama";
+"explain.note" = "Yalnızca çevrimiçi. Bulut modeline yalnızca yukarıdaki bölümler gönderilir; model bunlardan kelimesi kelimesine alınmış en fazla 8 cümleyi birleştirebilir.";
+"explain.generating" = "Bölümlerden daha uzun bir açıklama hazırlanıyor…";
+"explain.title" = "Daha uzun açıklama";
+"explain.sources" = "Açıklamada alıntılanan bölümler";
+"explain.fallback.notInGuide" = "Bölümler bu soru hakkında daha fazlasını içermiyor; yanıt yukarıdaki rehber bölümleri olarak kalıyor.";
+"explain.fallback.invalid" = "Uzun açıklama beklenen biçimde değildi; bunun yerine yukarıdaki rehber bölümleri gösteriliyor.";
+"explain.fallback.unverified" = "Uzun açıklama rehber metniyle kelimesi kelimesine doğrulanamadı; bunun yerine yukarıdaki rehber bölümleri gösteriliyor.";
+"explain.fallback.failed" = "Uzun açıklama hazırlanamadı; bunun yerine yukarıdaki rehber bölümleri gösteriliyor.";

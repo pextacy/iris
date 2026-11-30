@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shell strings (English, default). Features add their own res/values/strings_<feature>.xml files. -->
+<resources>
+    <string name="app_name" translatable="false">Iris</string>
+
+    <!-- Navigation -->
+    <string name="nav_compose">Status</string>
+    <string name="nav_board">Family</string>
+    <string name="nav_guide">Guide</string>
+    <string name="nav_prepare">Prepare</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Emergency -->
+    <string name="call_112">Call 112</string>
+
+    <!-- Banners -->
+    <string name="banner_offline">Offline. Status, family board and guide still work on this phone.</string>
+    <string name="banner_cloud_unavailable">Cloud unavailable. Iris works on this phone only.</string>
+
+    <!-- AI source badge -->
+    <string name="badge_on_device">on-device</string>
+    <string name="badge_cloud">cloud</string>
+    <string name="badge_unknown_source">AI</string>
+    <string name="badge_source_cd">Answer source: %1$s</string>
+
+    <!-- Common actions -->
+    <string name="action_save">Save</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_show">Show</string>
+    <string name="action_hide">Hide</string>
+
+    <!-- AI state -->
+    <string name="ai_state_checking">Checking…</string>
+    <string name="ai_state_available">Ready (works offline)</string>
+    <string name="ai_state_downloadable">Not downloaded</string>
+    <string name="ai_state_downloading">Downloading…</string>
+    <string name="ai_state_downloading_pct">Downloading… %1$d%%</string>
+    <string name="ai_state_unavailable">Not supported on this phone</string>
+    <string name="ai_state_not_configured">Not available in this build</string>
+    <string name="ai_state_failed">Could not check</string>
+    <string name="cloud_unavailable">Cloud unavailable</string>
+    <string name="cloud_offline">Offline</string>
+    <string name="cloud_ready">Available</string>
+    <string name="cloud_failed">Last request failed</string>
+
+    <!-- Settings -->
+    <string name="settings_language">Language</string>
+    <string name="settings_language_system">Phone language</string>
+    <string name="settings_language_tr">Türkçe</string>
+    <string name="settings_language_en">English</string>
+
+    <string name="settings_ai_title">AI status</string>
+    <string name="settings_firebase">Firebase</string>
+    <string name="settings_configured">Configured</string>
+    <string name="settings_not_configured">Not configured</string>
+    <string name="settings_network">Network</string>
+    <string name="settings_online">Online</string>
+    <string name="settings_offline">Offline</string>
+    <string name="settings_on_device">On-device model</string>
+    <string name="settings_cloud">Cloud model</string>
+    <string name="settings_cloud_model">Cloud model name</string>
+    <string name="settings_ai_check">Check again</string>
+    <string name="settings_ai_download">Download on-device model</string>
+    <string name="settings_ai_download_needs_network">Downloading needs a connection once. After that it works offline.</string>
+    <string name="settings_ai_fallback_note">No AI in this build. Status uses the manual form, the guide shows stored passages, and messages are sorted by keywords.</string>
+
+    <string name="settings_appcheck_title">App Check</string>
+    <string name="settings_appcheck_provider">Provider</string>
+    <string name="settings_appcheck_debug">Debug (test build)</string>
+    <string name="settings_appcheck_play_integrity">Play Integrity</string>
+    <string name="settings_appcheck_no_firebase">Firebase is not configured in this build, so App Check is off and cloud AI is unavailable.</string>
+    <string name="settings_appcheck_active_secret">Debug token in use</string>
+    <string name="settings_appcheck_secret_pending">Not created yet. Tap \"Test App Check\" and the token is generated (it also appears in logcat).</string>
+    <string name="settings_appcheck_enter_token">Enter a registered debug token</string>
+    <string name="settings_appcheck_restart_note">Saved on this phone only. Restart Iris to use it.</string>
+    <string name="settings_appcheck_help">Register the token in the Firebase console under App Check → Manage debug tokens. Never share it publicly.</string>
+    <string name="settings_appcheck_test">Test App Check</string>
+    <string name="settings_appcheck_ok">Token OK</string>
+    <string name="settings_appcheck_failed">No valid token (offline or not registered)</string>
+
+    <string name="settings_appcheck_state">App Check</string>
+    <string name="settings_appcheck_state_off">Off (no Firebase)</string>
+    <string name="settings_appcheck_state_not_checked">Not checked yet</string>
+    <string name="settings_appcheck_state_token_failed">No token (offline or not registered)</string>
+    <string name="settings_appcheck_state_rejected">Rejected by Firebase</string>
+    <string name="settings_cloud_appcheck_rejected">Cloud AI is unavailable: Firebase rejected this app\'s App Check token. In a test build, register the debug token in the Firebase console (App Check section below), then restart Iris. Offline features keep working.</string>
+
+    <string name="settings_versions_title">Guide pack and prompts</string>
+    <string name="settings_guides_bundled">Guide pack on this phone</string>
+    <string name="settings_guides_latest">Latest (Remote Config)</string>
+    <string name="settings_prompts_version">Prompt templates</string>
+    <string name="settings_prompts_bundled">v%1$s (stored in the app)</string>
+    <string name="settings_prompts_remote">v%1$s (Remote Config)</string>
+    <string name="settings_prompts_note">Newer prompt templates from Remote Config are used only if they keep the same output format and fenced data; otherwise the templates stored in the app are used.</string>
+
+    <string name="settings_account_title">Account</string>
+    <string name="settings_account_anonymous">Anonymous ID</string>
+    <string name="settings_account_signed_out">Not signed in</string>
+    <string name="settings_account_note">Iris signs in anonymously only to sync your family board when a connection appears.</string>
+
+    <string name="settings_about_title">About</string>
+    <string name="disclaimer_not_official">Iris is not an official emergency service and is not affiliated with AFAD, Kızılay or any authority. Guides are quoted from public documents. In an emergency, call 112.</string>
+    <string name="disclaimer_privacy">Iris never sends anything by itself: you send every SMS. Location is added only when you choose to.</string>
+</resources>

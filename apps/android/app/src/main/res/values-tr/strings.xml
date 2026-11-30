@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Kabuk metinleri (Türkçe). Özellikler kendi res/values-tr/strings_<feature>.xml dosyalarını ekler. -->
+<resources>
+    <!-- Gezinme -->
+    <string name="nav_compose">Durum</string>
+    <string name="nav_board">Aile</string>
+    <string name="nav_guide">Rehber</string>
+    <string name="nav_prepare">Hazırlık</string>
+    <string name="nav_settings">Ayarlar</string>
+
+    <!-- Acil -->
+    <string name="call_112">112\'yi ara</string>
+
+    <!-- Bildirim şeritleri -->
+    <string name="banner_offline">Çevrimdışı. Durum, aile panosu ve rehber bu telefonda çalışmaya devam ediyor.</string>
+    <string name="banner_cloud_unavailable">Bulut kullanılamıyor. Iris yalnızca bu telefonda çalışıyor.</string>
+
+    <!-- Yapay zekâ kaynak rozeti -->
+    <string name="badge_on_device">cihazda</string>
+    <string name="badge_cloud">bulut</string>
+    <string name="badge_unknown_source">YZ</string>
+    <string name="badge_source_cd">Yanıt kaynağı: %1$s</string>
+
+    <!-- Ortak eylemler -->
+    <string name="action_save">Kaydet</string>
+    <string name="action_clear">Temizle</string>
+    <string name="action_copy">Kopyala</string>
+    <string name="action_show">Göster</string>
+    <string name="action_hide">Gizle</string>
+
+    <!-- Yapay zekâ durumu -->
+    <string name="ai_state_checking">Kontrol ediliyor…</string>
+    <string name="ai_state_available">Hazır (çevrimdışı çalışır)</string>
+    <string name="ai_state_downloadable">İndirilmedi</string>
+    <string name="ai_state_downloading">İndiriliyor…</string>
+    <string name="ai_state_downloading_pct">İndiriliyor… %%%1$d</string>
+    <string name="ai_state_unavailable">Bu telefonda desteklenmiyor</string>
+    <string name="ai_state_not_configured">Bu sürümde yok</string>
+    <string name="ai_state_failed">Kontrol edilemedi</string>
+    <string name="cloud_unavailable">Bulut kullanılamıyor</string>
+    <string name="cloud_offline">Çevrimdışı</string>
+    <string name="cloud_ready">Kullanılabilir</string>
+    <string name="cloud_failed">Son istek başarısız oldu</string>
+
+    <!-- Ayarlar -->
+    <string name="settings_language">Dil</string>
+    <string name="settings_language_system">Telefonun dili</string>
+    <string name="settings_language_tr">Türkçe</string>
+    <string name="settings_language_en">English</string>
+
+    <string name="settings_ai_title">Yapay zekâ durumu</string>
+    <string name="settings_firebase">Firebase</string>
+    <string name="settings_configured">Yapılandırıldı</string>
+    <string name="settings_not_configured">Yapılandırılmadı</string>
+    <string name="settings_network">Ağ</string>
+    <string name="settings_online">Çevrimiçi</string>
+    <string name="settings_offline">Çevrimdışı</string>
+    <string name="settings_on_device">Cihaz içi model</string>
+    <string name="settings_cloud">Bulut modeli</string>
+    <string name="settings_cloud_model">Bulut model adı</string>
+    <string name="settings_ai_check">Yeniden kontrol et</string>
+    <string name="settings_ai_download">Cihaz içi modeli indir</string>
+    <string name="settings_ai_download_needs_network">İndirmek için bir kez bağlantı gerekir. Sonrasında çevrimdışı çalışır.</string>
+    <string name="settings_ai_fallback_note">Bu sürümde yapay zekâ yok. Durum elle doldurulan formla yazılır, rehber kayıtlı metinleri gösterir, mesajlar anahtar kelimelerle sıralanır.</string>
+
+    <string name="settings_appcheck_title">App Check</string>
+    <string name="settings_appcheck_provider">Sağlayıcı</string>
+    <string name="settings_appcheck_debug">Hata ayıklama (test sürümü)</string>
+    <string name="settings_appcheck_play_integrity">Play Integrity</string>
+    <string name="settings_appcheck_no_firebase">Bu sürümde Firebase yapılandırılmadığı için App Check kapalı ve bulut yapay zekâsı kullanılamıyor.</string>
+    <string name="settings_appcheck_active_secret">Kullanılan hata ayıklama jetonu</string>
+    <string name="settings_appcheck_secret_pending">Henüz oluşturulmadı. \"App Check\'i test et\"e dokunun; jeton oluşturulur (logcat\'te de görünür).</string>
+    <string name="settings_appcheck_enter_token">Kayıtlı bir hata ayıklama jetonu girin</string>
+    <string name="settings_appcheck_restart_note">Yalnızca bu telefonda kaydedildi. Kullanmak için Iris\'i yeniden başlatın.</string>
+    <string name="settings_appcheck_help">Jetonu Firebase konsolunda App Check → Hata ayıklama jetonlarını yönet bölümüne kaydedin. Herkese açık paylaşmayın.</string>
+    <string name="settings_appcheck_test">App Check\'i test et</string>
+    <string name="settings_appcheck_ok">Jeton geçerli</string>
+    <string name="settings_appcheck_failed">Geçerli jeton yok (çevrimdışı ya da kayıtlı değil)</string>
+
+    <string name="settings_appcheck_state">App Check</string>
+    <string name="settings_appcheck_state_off">Kapalı (Firebase yok)</string>
+    <string name="settings_appcheck_state_not_checked">Henüz kontrol edilmedi</string>
+    <string name="settings_appcheck_state_token_failed">Jeton yok (çevrimdışı ya da kayıtlı değil)</string>
+    <string name="settings_appcheck_state_rejected">Firebase tarafından reddedildi</string>
+    <string name="settings_cloud_appcheck_rejected">Bulut yapay zekâsı kullanılamıyor: Firebase bu uygulamanın App Check jetonunu reddetti. Test sürümündeyseniz hata ayıklama jetonunu Firebase konsolunda kaydedin (aşağıdaki App Check bölümü), sonra Iris\'i yeniden başlatın. Çevrimdışı özellikler çalışmaya devam eder.</string>
+
+    <string name="settings_versions_title">Rehber paketi ve istemler</string>
+    <string name="settings_guides_bundled">Bu telefondaki rehber paketi</string>
+    <string name="settings_guides_latest">En güncel (Remote Config)</string>
+    <string name="settings_prompts_version">İstem şablonları</string>
+    <string name="settings_prompts_bundled">sürüm %1$s (uygulamada kayıtlı)</string>
+    <string name="settings_prompts_remote">sürüm %1$s (Remote Config)</string>
+    <string name="settings_prompts_note">Remote Config\'ten gelen daha yeni istem şablonları yalnızca aynı çıktı biçimini ve çitlenmiş veriyi koruyorsa kullanılır; aksi hâlde uygulamada kayıtlı şablonlar kullanılır.</string>
+
+    <string name="settings_account_title">Hesap</string>
+    <string name="settings_account_anonymous">Anonim kimlik</string>
+    <string name="settings_account_signed_out">Oturum açılmadı</string>
+    <string name="settings_account_note">Iris, bağlantı geldiğinde aile panonuzu eşitlemek için yalnızca anonim oturum açar.</string>
+
+    <string name="settings_about_title">Hakkında</string>
+    <string name="disclaimer_not_official">Iris resmî bir acil durum hizmeti değildir; AFAD, Kızılay veya herhangi bir kurumla bağlantısı yoktur. Rehberler kamuya açık belgelerden alıntılanır. Acil durumda 112\'yi arayın.</string>
+    <string name="disclaimer_privacy">Iris kendiliğinden hiçbir şey göndermez: her SMS\'i siz gönderirsiniz. Konum yalnızca siz eklerseniz paylaşılır.</string>
+</resources>

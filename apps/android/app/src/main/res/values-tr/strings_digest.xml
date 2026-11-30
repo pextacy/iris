@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Duyuru özeti ve çeviri (Türkçe). -->
+<resources>
+    <string name="digest_nav">Duyuru özeti</string>
+    <string name="digest_nav_cd">Duyuru özetini aç</string>
+    <string name="digest_back_cd">Geri</string>
+    <string name="digest_title">Duyuruyu kısalt</string>
+    <string name="digest_intro">Uzun bir resmi duyuruyu yapıştır. İnternet varken Iris onu içindeki bağlantılarla birlikte 3 satıra indirir. Her zaman asıl metni kontrol et.</string>
+    <string name="digest_unavailable_offline">Çevrimdışısın. Özet ve çeviri için bağlantı gerekir. Asıl metin ve içindeki bağlantılar aşağıda kalır.</string>
+    <string name="digest_unavailable_no_firebase">Bu sürümde yapay zekâ yok. Özet ve çeviri kapalı. Asıl metin ve içindeki bağlantılar aşağıda kalır.</string>
+    <string name="digest_input_label">Duyuru metni</string>
+    <string name="digest_input_placeholder">Duyurunun tamamını buraya yapıştır</string>
+    <string name="digest_source_label">Nereden geldi (isteğe bağlı)</string>
+    <string name="digest_source_help">Örneğin kopyaladığın web sitesi ya da kanal.</string>
+    <string name="digest_out_lang">Özet dili</string>
+    <string name="digest_action_summarise">3 satırda özetle</string>
+    <string name="digest_action_cancel">Vazgeç</string>
+    <string name="digest_running">Özetleniyor…</string>
+    <string name="digest_result_title">Özet</string>
+    <string name="digest_unknown_numbers">Asıl metinde yok: %1$s. Asıl metni kontrol et.</string>
+    <string name="digest_links">Duyurudaki bağlantılar</string>
+    <string name="digest_links_in_text">Metindeki bağlantılar</string>
+    <string name="digest_dropped_links">Asıl metinde olmadığı için %1$d bağlantı çıkarıldı.</string>
+    <string name="digest_check_original">Otomatik özet. Bazı şeyleri atlayabilir. Geçerli olan asıl duyurudur.</string>
+    <string name="digest_original">Asıl metin</string>
+    <string name="digest_failed_prompt">Bu sürümde özet şablonu eksik.</string>
+    <string name="digest_failed_ai">Yapay zekâya ulaşılamadı. Tekrar dene ya da asıl metni oku.</string>
+    <string name="digest_failed_invalid">Yanıt güvenilir değildi, bu yüzden atıldı. Asıl metni oku.</string>
+    <string name="digest_translate_title">Çevir</string>
+    <string name="digest_translate_what_digest">Yukarıdaki özeti çevirir.</string>
+    <string name="digest_translate_what_text">Yapıştırılan metni çevirir (ilk 2000 karakter).</string>
+    <string name="digest_action_translate">Çevir: %1$s</string>
+    <string name="digest_translate_offline">Çeviri için bağlantı gerekir.</string>
+    <string name="digest_translating">Çevriliyor…</string>
+    <string name="digest_translation_title">Çeviri: %1$s</string>
+    <string name="digest_missing_codes">Bu durum kodları çeviride değişti; asıl metni kullan: %1$s</string>
+    <string name="digest_translation_note">Otomatik çeviri. İsimler, numaralar ve yerler asıl metinle aynı olmalı.</string>
+    <string name="digest_footer">Iris hiçbir kurumla bağlantılı değildir. Duyurular verildiği gibi gösterilir.</string>
+</resources>

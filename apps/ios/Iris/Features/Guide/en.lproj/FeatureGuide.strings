@@ -1,0 +1,64 @@
+/* Guide feature (English) */
+"title" = "Guide";
+"intro" = "Ask what to do. Answers come only from the official preparedness guides stored on this phone, quoted word for word. Works without internet.";
+"lang.label" = "Guide language";
+"question.placeholder" = "e.g. I smell gas, what should I do?";
+"question.a11y" = "Your question";
+"ask" = "Search the guide";
+"examples.a11y" = "Example questions";
+"ai.none" = "No AI model available: matching guide passages are shown directly.";
+
+"generating" = "Preparing an answer from the passages…";
+"generating.note" = "The passages below are already from the guide. The answer will only use sentences copied from them.";
+
+"answer.title" = "From the guide";
+"answer.legend" = "Highlighted text is quoted word for word from the guide. Grey text is not from the guide.";
+"answer.hint.a11y" = "Answer built from quoted guide sentences. The cited passages follow.";
+"badge.verified" = "Quote checked";
+"badge.passagesOnly" = "Passages only";
+"badge.quoted" = "Quoted";
+
+"passages.found" = "Matching guide passages";
+"passages.cited" = "Quoted passages";
+"passages.other" = "Other matching passages";
+"passages.related" = "Closest passages (they may not answer your question)";
+
+"passagesOnly.title" = "From the guide";
+"passagesOnly.noAI" = "No AI model is available on this device or online, so the matching passages are shown as they are.";
+"passagesOnly.unverified" = "The AI answer could not be checked against the guide text, so the original passages are shown instead.";
+"passagesOnly.invalid" = "The AI answer was not in the expected format, so the original passages are shown instead.";
+"passagesOnly.failed" = "The AI answer could not be prepared, so the original passages are shown instead.";
+
+"medical.title" = "We can't give a medical diagnosis — call 112";
+"medical.body" = "This question needs a medical diagnosis, medicine or dose decision. Iris does not diagnose or recommend medicine. Please call 112. The first-aid sections below are only the guide's own text.";
+"medical.browse" = "Browse the guide's first-aid sections";
+
+"notInGuide.note" = "Iris answers only from the stored guides. If someone is hurt or in danger, call 112.";
+
+"browse.title" = "Browse the guide";
+"browse.sections" = "Sections";
+"browse.sections.count" = "%d";
+"browse.sources" = "Sources";
+"browse.sources.count" = "%d";
+"browse.version" = "Guide pack version %@";
+"pack.missing" = "The guide pack for this language is not installed in the app.";
+"sections.filter" = "Filter sections";
+"section.passages.count" = "%d passages";
+
+"source.open" = "Open source document";
+"source.open.hint" = "Opens the public document on the web. Needs internet.";
+"sources.note" = "These are public documents, cited with their publisher, date and licence. Iris is not affiliated with AFAD, Kızılay or any authority.";
+
+"disclaimer" = "Iris is not an emergency or medical service and gives no diagnosis. In an emergency call 112.";
+
+"version.differs" = "A different guide pack version is announced (%2$@). This phone has version %1$@: answers still quote the stored pack, with its source and date.";
+
+"explain.button" = "Longer explanation";
+"explain.note" = "Online only. Sends only the passages above to the cloud model, which may join up to 8 sentences copied from them.";
+"explain.generating" = "Preparing a longer explanation from the passages…";
+"explain.title" = "Longer explanation";
+"explain.sources" = "Passages quoted in the explanation";
+"explain.fallback.notInGuide" = "The passages do not cover more on this question, so the guide passages above remain the answer.";
+"explain.fallback.invalid" = "The longer explanation was not in the expected format, so the guide passages above are shown instead.";
+"explain.fallback.unverified" = "The longer explanation could not be checked word for word against the guide, so the guide passages above are shown instead.";
+"explain.fallback.failed" = "The longer explanation could not be prepared, so the guide passages above are shown instead.";

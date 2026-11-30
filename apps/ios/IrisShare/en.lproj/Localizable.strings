@@ -1,0 +1,16 @@
+/* IrisShare extension (English). */
+"share.title" = "Add to Iris board";
+"share.cancel" = "Cancel";
+"share.add" = "Add to board";
+"share.section.statuses" = "Statuses found";
+"share.section.invalid" = "Unreadable codes";
+"share.section.invalid.footer" = "These codes are garbled or cut off. The board lists them so you can ask the sender again.";
+"share.none" = "No Iris status codes were found in this text.";
+"share.empty" = "There is no text to add.";
+"share.saved.title" = "Added";
+"share.saved.body" = "Open Iris to see it on the family board.";
+"share.error.unavailable" = "This build of Iris cannot receive shared text. Copy the text, then paste it on the Iris board.";
+"share.error.write" = "The text could not be saved. Copy it and paste it on the Iris board.";
+"share.copy" = "Copy text";
+"share.copied" = "Copied";
+"share.privacy" = "Iris only reads status codes in this text on your phone. Nothing is sent anywhere.";

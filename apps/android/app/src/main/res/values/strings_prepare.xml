@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Prepare mode (English, default). Guide content itself comes from guides/<lang>/pack.json, never from here. -->
+<resources>
+    <string name="prepare_tab_plan">Household plan</string>
+    <string name="prepare_tab_bag">Go-bag</string>
+
+    <!-- Plan -->
+    <string name="prepare_plan_title">Household plan</string>
+    <string name="prepare_plan_intro">Agree on this together before anything happens: who is in the household, where you meet, and who everyone reports to. It stays on this phone and works offline.</string>
+    <string name="prepare_plan_updated">Plan last changed: %1$s</string>
+    <string name="prepare_stored_locally">Stored on this phone only, unless you sync it with your family below.</string>
+
+    <string name="prepare_members_title">Household members</string>
+    <string name="prepare_members_empty">No one added yet.</string>
+    <string name="prepare_members_add">Add member</string>
+    <string name="prepare_members_edit">Edit member</string>
+    <string name="prepare_members_edit_cd">Edit %1$s</string>
+
+    <string name="prepare_meeting_title">Meeting points</string>
+    <string name="prepare_meeting_intro">Pick places everyone knows and can reach on foot. Add a second one in case the first is unsafe.</string>
+    <string name="prepare_meeting_near_home">Near home</string>
+    <string name="prepare_meeting_near_home_hint">An open space close to your home</string>
+    <string name="prepare_meeting_outside">Outside the neighbourhood</string>
+    <string name="prepare_meeting_outside_hint">An alternative if you cannot get home</string>
+    <string name="prepare_meeting_assembly">Official assembly area</string>
+    <string name="prepare_meeting_assembly_hint">The assembly area nearest to your home, if your area has one</string>
+
+    <string name="prepare_out_of_area_title">Out-of-area contact</string>
+    <string name="prepare_out_of_area_intro">Someone in another city. Everyone in the household texts this person after a disaster, so they know who is safe.</string>
+    <string name="prepare_in_city_title">In-city support person</string>
+    <string name="prepare_in_city_intro">A relative or neighbour in your city you can turn to for help.</string>
+
+    <string name="prepare_field_name">Name</string>
+    <string name="prepare_field_phone">Phone</string>
+    <string name="prepare_field_city">City</string>
+    <string name="prepare_field_place">Place</string>
+    <string name="prepare_field_place_notes">How to get there / notes</string>
+    <string name="prepare_field_member_notes">Needs and notes</string>
+    <string name="prepare_field_member_notes_hint">For example medication, mobility aid, a pet</string>
+
+    <string name="prepare_action_remove">Remove</string>
+    <string name="prepare_action_cancel">Cancel</string>
+
+    <!-- Share -->
+    <string name="prepare_share_title">Share the plan</string>
+    <string name="prepare_share_intro">Send the plan to your household and your out-of-area contact so everyone has a copy.</string>
+    <string name="prepare_share_sms">Send by SMS</string>
+    <string name="prepare_share_sms_contact">SMS to out-of-area contact</string>
+    <string name="prepare_share_other">Share…</string>
+    <string name="prepare_share_you_send">Iris only prepares the text. You check it and send it from your messaging app.</string>
+    <string name="prepare_share_no_app">No app found to send this.</string>
+    <string name="prepare_text_header">Iris household plan</string>
+    <string name="prepare_text_footer">In an emergency, call 112.</string>
+
+    <!-- Sync -->
+    <string name="prepare_sync_title">Sync with family (optional)</string>
+    <string name="prepare_sync_no_firebase">This build has no cloud connection, so the plan stays on this phone. Share it by SMS instead.</string>
+    <string name="prepare_sync_intro">Keep one shared plan for your family group. The most recent version wins.</string>
+    <string name="prepare_sync_family_id">Family ID</string>
+    <string name="prepare_sync_family_id_hint">Copy it from the Family tab. Only members of that family can see the plan.</string>
+    <string name="prepare_sync_offline">Offline. Uploads wait on this phone and are sent when a connection appears.</string>
+    <string name="prepare_sync_push">Upload my plan</string>
+    <string name="prepare_sync_pull">Get family plan</string>
+    <string name="prepare_sync_pushed">Plan shared with your family.</string>
+    <string name="prepare_sync_queued">Saved. It will be uploaded when a connection appears.</string>
+    <string name="prepare_sync_pulled_found">A newer family plan was found.</string>
+    <string name="prepare_sync_local_newer">The plan on this phone is already the latest.</string>
+    <string name="prepare_sync_remote_newer">The family has a newer plan. Get it first, then make your changes.</string>
+    <string name="prepare_sync_nothing_remote">No family plan yet. Upload yours to start one.</string>
+    <string name="prepare_sync_denied">Not allowed. Check that you have joined this family on the Family tab.</string>
+    <string name="prepare_sync_failed">Sync failed (%1$s). Your plan is still on this phone.</string>
+    <string name="prepare_sync_last">Last synced: %1$s</string>
+    <string name="prepare_sync_privacy">Names and phone numbers are shared only with members of this family. Nothing is shared until you tap upload.</string>
+    <string name="prepare_sync_replace_title">Use the family plan?</string>
+    <string name="prepare_sync_replace_body">The family plan was changed on %1$s and lists %2$d members. It will replace the plan on this phone.</string>
+    <string name="prepare_sync_replace_confirm">Replace</string>
+
+    <!-- Go-bag -->
+    <string name="prepare_bag_title">Emergency go-bag</string>
+    <string name="prepare_bag_intro">Every item below is quoted from the stored guide, with its source. Tick what is already in your bag.</string>
+    <string name="prepare_bag_progress">%1$d of %2$d packed</string>
+    <string name="prepare_bag_custom_title">Your own items</string>
+    <string name="prepare_bag_custom_note">Added by you. These are not from the guide.</string>
+    <string name="prepare_bag_custom_add_label">Add an item</string>
+    <string name="prepare_bag_custom_add">Add item</string>
+    <string name="prepare_bag_custom_remove_cd">Remove %1$s</string>
+    <string name="prepare_bag_reset">Untick everything</string>
+    <string name="prepare_bag_reset_body">Use this when you check your bag again. Your own items stay in the list.</string>
+    <string name="prepare_bag_reset_confirm">Untick</string>
+
+    <!-- Guide citations -->
+    <string name="prepare_from_guide">From the guide · %1$s</string>
+    <string name="prepare_citation">Source: %1$s · passage %2$s</string>
+    <string name="prepare_passage_show">Show the full passage</string>
+    <string name="prepare_passage_hide">Hide the passage</string>
+    <string name="prepare_guide_missing_title">Guide not available</string>
+    <string name="prepare_guide_missing">The guide pack could not be loaded on this phone, so the checklist is empty. You can still add your own items.</string>
+
+    <!-- Ready-made "I'm safe" SMS to the out-of-area contact -->
+    <string name="prepare_safe_title">Ready-made \"I\'m safe\" message</string>
+    <string name="prepare_safe_intro">After an earthquake, tell your out-of-area contact with one SMS. The code uses the time at the moment you tap.</string>
+    <string name="prepare_safe_member">Household member</string>
+    <string name="prepare_safe_name">Name in the message</string>
+    <string name="prepare_safe_name_hint">In the code the name is written without Turkish letters, up to 12 characters.</string>
+    <string name="prepare_safe_people">People with me</string>
+    <string name="prepare_safe_people_none">Leave out</string>
+    <string name="prepare_safe_preview">Message preview</string>
+    <string name="prepare_safe_to">To: %1$s</string>
+    <string name="prepare_safe_no_contact">First enter the out-of-area contact\'s phone in the plan.</string>
+    <string name="prepare_safe_open">Open in SMS app</string>
+    <string name="prepare_safe_note">No location is added. You send the message yourself; Iris never sends on its own.</string>
+</resources>

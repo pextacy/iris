@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="iris_background">#FF0D1117</color>
+    <color name="iris_surface">#FF161B22</color>
+    <color name="iris_primary">#FF8FD3FF</color>
+    <color name="iris_launcher_bg">#FF0D1117</color>
+</resources>

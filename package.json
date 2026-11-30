@@ -1,0 +1,25 @@
+{
+  "name": "iris",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Iris - offline-first earthquake messenger (Firebase AI Logic hybrid inference)",
+  "packageManager": "pnpm@9.15.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "pnpm --filter web dev",
+    "build": "pnpm --filter @iris/core --if-present build && pnpm --filter web build",
+    "typecheck": "pnpm -r --if-present typecheck",
+    "test": "vitest run && pnpm --filter web test",
+    "test:watch": "vitest",
+    "lint": "pnpm -r --if-present lint",
+    "deploy:hosting": "pnpm build && firebase deploy --only hosting",
+    "deploy:rules": "firebase deploy --only firestore:rules,firestore:indexes"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.4"
+  }
+}

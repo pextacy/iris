@@ -1,0 +1,48 @@
+# dependencies
+node_modules/
+.pnpm-store/
+
+# build output
+dist/
+build/
+coverage/
+*.tsbuildinfo
+.vite/
+
+# Android
+.gradle/
+local.properties
+.idea/
+*.iml
+.cxx/
+.externalNativeBuild/
+captures/
+*.keystore
+*.jks
+
+# iOS / Xcode
+DerivedData/
+apps/ios/*.xcodeproj
+xcuserdata/
+*.xcuserstate
+.build/
+.swiftpm/
+
+# Firebase native config (supplied by the owner, never committed)
+google-services.json
+GoogleService-Info.plist
+.firebase/
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+*-debug.log
+
+# secrets / env (never use .env files)
+.env*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+.vscode/*
+!.vscode/extensions.json

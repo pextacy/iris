@@ -1,0 +1,59 @@
+/* Guide feature styles. Uses the shared tokens from src/ui/theme.css only. */
+
+.guide-ask textarea { min-height: 88px; }
+
+.guide-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.guide-chip {
+  min-height: 40px; padding: 6px 14px; border-radius: 999px;
+  border: 1px solid var(--border); background: var(--surface-2); color: var(--text);
+  font: inherit; font-size: 0.92rem; cursor: pointer; text-align: left;
+}
+.guide-chip:hover { border-color: var(--text-muted); }
+.guide-chip:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+
+.guide-quote {
+  background: var(--safe-bg); color: inherit;
+  border-bottom: 2px solid var(--safe);
+  padding: 0 2px; border-radius: 3px;
+  -webkit-box-decoration-break: clone; box-decoration-break: clone;
+}
+
+.guide-answer { font-size: 1.08rem; line-height: 1.6; margin: 0; }
+.guide-answer .unquoted { color: var(--text-muted); }
+
+.guide-alert { border-left: 6px solid var(--danger); }
+.guide-alert h2 { color: var(--danger); }
+.guide-note { border-left: 6px solid var(--help); }
+
+.guide-passage {
+  border: 1px solid var(--border); border-radius: var(--radius-sm);
+  padding: 12px 14px; background: var(--surface);
+}
+.guide-passage.is-quoted { border-color: var(--safe); box-shadow: inset 4px 0 0 var(--safe); }
+.guide-passage-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; justify-content: space-between; }
+.guide-passage-section { font-weight: 700; margin: 0; }
+.guide-passage-text { margin: 8px 0; line-height: 1.55; white-space: pre-line; }
+
+.guide-cite { margin: 0; font-size: 0.86rem; color: var(--text-muted); line-height: 1.45; }
+.guide-cite a { word-break: break-word; }
+.guide-cite-licence { display: block; margin-top: 2px; }
+
+.guide-sections { display: flex; flex-direction: column; gap: 8px; }
+.guide-section { border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--surface); }
+.guide-section > summary {
+  min-height: var(--touch); display: flex; align-items: center; gap: 8px;
+  padding: 8px 14px; cursor: pointer; font-weight: 600; list-style: none;
+}
+.guide-section > summary::-webkit-details-marker { display: none; }
+.guide-section > summary::before { content: "▸"; color: var(--text-muted); transition: transform 0.15s; }
+.guide-section[open] > summary::before { transform: rotate(90deg); }
+.guide-section > summary:focus-visible { outline: 3px solid var(--focus); outline-offset: -3px; }
+.guide-section-body { padding: 0 14px 14px; display: flex; flex-direction: column; gap: 10px; }
+.guide-section-count { margin-left: auto; font-weight: 400; color: var(--text-muted); font-size: 0.86rem; }
+
+.guide-sources { margin: 0; padding-left: 18px; }
+.guide-sources li { margin-bottom: 6px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .guide-section > summary::before { transition: none; }
+}

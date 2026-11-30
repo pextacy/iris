@@ -1,0 +1,538 @@
+{
+  "lang": "en",
+  "version": "2026.11.18",
+  "sources": [
+    {
+      "id": "ready-earthquakes",
+      "publisher": "Ready.gov (FEMA, U.S. Department of Homeland Security)",
+      "title": "Earthquakes",
+      "url": "https://www.ready.gov/earthquakes",
+      "date": "2026-11-18",
+      "licence": "Public domain, U.S. Government work (17 U.S.C. 105). Quoted verbatim; no endorsement implied."
+    },
+    {
+      "id": "ready-kit",
+      "publisher": "Ready.gov (FEMA, U.S. Department of Homeland Security)",
+      "title": "Build A Kit",
+      "url": "https://www.ready.gov/kit",
+      "date": "2026-11-18",
+      "licence": "Public domain, U.S. Government work (17 U.S.C. 105). Quoted verbatim; no endorsement implied."
+    },
+    {
+      "id": "ready-plan",
+      "publisher": "Ready.gov (FEMA, U.S. Department of Homeland Security)",
+      "title": "Make A Plan",
+      "url": "https://www.ready.gov/plan",
+      "date": "2026-11-18",
+      "licence": "Public domain, U.S. Government work (17 U.S.C. 105). Quoted verbatim; no endorsement implied."
+    },
+    {
+      "id": "ready-safety-skills",
+      "publisher": "Ready.gov (FEMA, U.S. Department of Homeland Security)",
+      "title": "Safety Skills",
+      "url": "https://www.ready.gov/safety-skills",
+      "date": "2026-11-18",
+      "licence": "Public domain, U.S. Government work (17 U.S.C. 105). Quoted verbatim; no endorsement implied."
+    },
+    {
+      "id": "ready-home-fires",
+      "publisher": "Ready.gov (FEMA, U.S. Department of Homeland Security)",
+      "title": "Home Fires",
+      "url": "https://www.ready.gov/home-fires",
+      "date": "2026-11-18",
+      "licence": "Public domain, U.S. Government work (17 U.S.C. 105). Quoted verbatim; no endorsement implied."
+    },
+    {
+      "id": "ready-tech",
+      "publisher": "Ready.gov (FEMA, U.S. Department of Homeland Security)",
+      "title": "Get Tech Ready",
+      "url": "https://www.ready.gov/get-tech-ready",
+      "date": "2026-11-18",
+      "licence": "Public domain, U.S. Government work (17 U.S.C. 105). Quoted verbatim; no endorsement implied."
+    },
+    {
+      "id": "ready-power",
+      "publisher": "Ready.gov (FEMA, U.S. Department of Homeland Security)",
+      "title": "Power Outages",
+      "url": "https://www.ready.gov/power-outages",
+      "date": "2026-11-18",
+      "licence": "Public domain, U.S. Government work (17 U.S.C. 105). Quoted verbatim; no endorsement implied."
+    },
+    {
+      "id": "ready-home-safety",
+      "publisher": "Ready.gov (FEMA, U.S. Department of Homeland Security)",
+      "title": "Home Safety",
+      "url": "https://www.ready.gov/home-safety",
+      "date": "2026-11-18",
+      "licence": "Public domain, U.S. Government work (17 U.S.C. 105). Quoted verbatim; no endorsement implied. Kit list is attributed on the page to the American Red Cross."
+    },
+    {
+      "id": "cdc-after-earthquake",
+      "publisher": "U.S. Centers for Disease Control and Prevention (CDC)",
+      "title": "Safety Guidelines: After an Earthquake",
+      "url": "https://www.cdc.gov/earthquakes/safety/stay-safe-after-an-earthquake.html",
+      "date": "2026-11-18",
+      "licence": "Public domain, U.S. Government work (17 U.S.C. 105). Quoted verbatim; no endorsement implied."
+    },
+    {
+      "id": "cdc-wound-care",
+      "publisher": "U.S. Centers for Disease Control and Prevention (CDC)",
+      "title": "Emergency Wound Care After a Natural Disaster (fact sheet, 2017)",
+      "url": "https://www.cdc.gov/disasters/hurricanes/pdf/woundcare.pdf",
+      "date": "2026-11-18",
+      "licence": "Public domain, U.S. Government work (17 U.S.C. 105). Quoted verbatim; no endorsement implied."
+    }
+  ],
+  "passages": [
+    {
+      "id": "en-ready-001",
+      "sourceId": "ready-earthquakes",
+      "section": "During an earthquake",
+      "text": "If an earthquake happens, protect yourself right away. If you are inside, stay and do not run outside; avoid doorways. If you are in bed, turn face down and cover your head and neck with a pillow."
+    },
+    {
+      "id": "en-ready-002",
+      "sourceId": "ready-earthquakes",
+      "section": "During an earthquake",
+      "text": "If you are in a car, pull over and stop. Set your parking brake. If you're outside, stay there. Move to an open area away from buildings, trees, streetlights and power lines."
+    },
+    {
+      "id": "en-ready-003",
+      "sourceId": "ready-earthquakes",
+      "section": "Drop, cover, hold on: 1. Drop",
+      "text": "Drop where you are onto hands and knees."
+    },
+    {
+      "id": "en-ready-004",
+      "sourceId": "ready-earthquakes",
+      "section": "Drop, cover, hold on: 2. Cover",
+      "text": "Cover your head and neck with one arm and hand. If a sturdy table or desk is nearby, crawl underneath it for shelter. If no shelter is nearby, crawl next to an interior wall (away from windows). Stay on your knees; bend over to protect vital organs."
+    },
+    {
+      "id": "en-ready-005",
+      "sourceId": "ready-earthquakes",
+      "section": "Drop, cover, hold on: 3. Hold on",
+      "text": "Hold until the shaking stops. If under shelter, hold on with one hand and be ready to move with it when the shelter moves. If not under shelter, hold on to your head and neck with both arms and hands."
+    },
+    {
+      "id": "en-ready-006",
+      "sourceId": "ready-earthquakes",
+      "section": "Using a cane",
+      "text": "If you use a cane: DROP, COVER, and HOLD ON or sit on a chair, bed, etc. and cover your head and neck with both hands. Keep your cane near you so it can be used when the shaking stops."
+    },
+    {
+      "id": "en-ready-007",
+      "sourceId": "ready-earthquakes",
+      "section": "Using a walker or wheelchair",
+      "text": "If you use a walker or wheelchair: LOCK your wheels (if applicable). If using a walker carefully get as low as possible. Bend over and COVER your head/neck with your arms, a book, or a pillow. Then HOLD ON until the shaking stops."
+    },
+    {
+      "id": "en-ready-008",
+      "sourceId": "ready-earthquakes",
+      "section": "After an earthquake",
+      "text": "There can be serious hazards after an earthquake, such as damage to the building, leaking gas and water lines or downed power lines. If you are in a damaged building, go outside and quickly move away from the building. Do not enter damaged buildings."
+    },
+    {
+      "id": "en-ready-009",
+      "sourceId": "ready-earthquakes",
+      "section": "After an earthquake: aftershocks",
+      "text": "Expect aftershocks to follow the main shock of an earthquake. Be ready to Drop, Cover and Hold On if you feel an aftershock."
+    },
+    {
+      "id": "en-ready-010",
+      "sourceId": "ready-earthquakes",
+      "section": "After an earthquake: trapped",
+      "text": "If you are trapped, send a text or bang on a pipe or wall. Cover your mouth with your shirt for protection and instead of shouting, use a whistle."
+    },
+    {
+      "id": "en-ready-011",
+      "sourceId": "ready-earthquakes",
+      "section": "After an earthquake: tsunami",
+      "text": "If you are in an area that may experience tsunamis, go inland or to higher ground immediately after the shaking stops. Avoid contact with floodwaters as they can contain chemicals, sewage and debris."
+    },
+    {
+      "id": "en-ready-012",
+      "sourceId": "ready-earthquakes",
+      "section": "After an earthquake: injuries",
+      "text": "Check yourself to see if you are hurt and help others if you have training. Be the help until help arrives. If you are sick or injured and need medical attention, contact your healthcare provider for instructions. If you are experiencing a medical emergency, call 9-1-1."
+    },
+    {
+      "id": "en-ready-013",
+      "sourceId": "ready-earthquakes",
+      "section": "After an earthquake: communication",
+      "text": "Once you are safe, pay attention to local news reports for emergency information and instructions via battery-operated radio, TV, social media or from cell phone text alerts. Use social media to let people know you’re okay. Use text messages to communicate. This may be more reliable than phone calls and can save batter power."
+    },
+    {
+      "id": "en-ready-014",
+      "sourceId": "ready-earthquakes",
+      "section": "After an earthquake: cleanup",
+      "text": "Be careful when cleaning up. Wear protective clothing, including a long-sleeved shirt, long pants, work gloves and sturdy thick-soled shoes. Do not try to remove heavy debris by yourself. Use an appropriate mask if cleaning mold or other debris. Children should not take part in disaster cleanup work."
+    },
+    {
+      "id": "en-ready-015",
+      "sourceId": "ready-earthquakes",
+      "section": "Prepare before an earthquake",
+      "text": "The best time to prepare for any disaster is before it happens. Practice how to protect yourself during earthquakes, with family and coworkers. Sign up for earthquake alerts and get notified before an earthquake happens."
+    },
+    {
+      "id": "en-ready-016",
+      "sourceId": "ready-earthquakes",
+      "section": "Prepare before an earthquake: plan",
+      "text": "Make an Emergency Plan: Create a family emergency communications plan that has an out-of-state contact. Plan where to meet if you get separated. Make a supply kit that includes enough food and water for several days, a flashlight, a fire extinguisher and a whistle."
+    },
+    {
+      "id": "en-ready-017",
+      "sourceId": "ready-earthquakes",
+      "section": "Prepare before an earthquake: protect your home",
+      "text": "Protect Your Home: Secure heavy items in your home like bookcases, refrigerators, water heaters, televisions and objects that hang on walls. Store heavy and breakable objects on low shelves. Consider making improvements to your building to fix structural issues that could cause your building to collapse during an earthquake."
+    },
+    {
+      "id": "en-cdc-001",
+      "sourceId": "cdc-after-earthquake",
+      "section": "After an earthquake: hazards",
+      "text": "Damaged buildings, damaged power lines, and leaking gas and water lines are just a few of the hazards you might face after an earthquake."
+    },
+    {
+      "id": "en-cdc-002",
+      "sourceId": "cdc-after-earthquake",
+      "section": "Expect aftershocks",
+      "text": "After an earthquake, you may experience aftershocks. Aftershocks are smaller earthquakes that follow a larger earthquake. These can happen minutes, days, weeks, or even months after an earthquake. If you feel an aftershock, DROP, COVER, and HOLD ON."
+    },
+    {
+      "id": "en-cdc-003",
+      "sourceId": "cdc-after-earthquake",
+      "section": "Tsunami risk",
+      "text": "In some cases, earthquakes can cause tsunamis in areas along the coast. These can happen minutes to hours after a strong earthquake. If you hear an official tsunami warning or notice signs of a tsunami, evacuate immediately. Get to higher ground as far inland as possible. Follow instructions from local authorities — they may direct you to a different route than you had planned."
+    },
+    {
+      "id": "en-cdc-004",
+      "sourceId": "cdc-after-earthquake",
+      "section": "If you are trapped",
+      "text": "If you are trapped, attract attention to yourself. Try to attract attention to yourself. Send a text, bang on a wall or a pipe, or use a whistle to help rescuers find you. Protect your mouth, nose, and eyes from dust."
+    },
+    {
+      "id": "en-cdc-005",
+      "sourceId": "cdc-after-earthquake",
+      "section": "Wounds and helping others",
+      "text": "The risk for injury during and after an earthquake is high. Get first aid quickly to help heal small wounds and prevent infection. Check to make sure you are not hurt. If you are able, help others."
+    },
+    {
+      "id": "en-cdc-006",
+      "sourceId": "cdc-after-earthquake",
+      "section": "Stay connected and informed",
+      "text": "Listen to receive emergency information and instructions from your battery-operated TV or radio, social media, or cell phone text alerts. Save phone calls for emergencies – text messages may be more reliable."
+    },
+    {
+      "id": "en-cdc-007",
+      "sourceId": "cdc-after-earthquake",
+      "section": "Inspect your home for damage",
+      "text": "Carefully check your home's walls, floors, doors, windows, and staircases for damage. If you see structural damage, like cracks in the foundation or missing support beams, you may need to relocate to a shelter or another safe location."
+    },
+    {
+      "id": "en-cdc-008",
+      "sourceId": "cdc-after-earthquake",
+      "section": "Gas leaks",
+      "text": "Check gas, electrical, and water lines for damage. If you smell gas or see a broken line, shut off the main valve from the outside. (Note: if gas is turned off, a professional must restore service.) | Do not use matches, lighters, appliances, or light switches until you are sure there are no gas leaks. Sparks from electrical switches could ignite gas, causing an explosion."
+    },
+    {
+      "id": "en-cdc-009",
+      "sourceId": "cdc-after-earthquake",
+      "section": "Power out: candles and fire",
+      "text": "If the power is out, use flashlights instead of candles. If you must use candles, keep them away from anything that can catch fire. Always stay near lit candles. Keep a fire extinguisher handy, and make sure your family knows how to use it."
+    },
+    {
+      "id": "en-cdc-010",
+      "sourceId": "cdc-after-earthquake",
+      "section": "Prevent carbon monoxide poisoning",
+      "text": "Fuel-burning equipment creates carbon monoxide (CO). This can include equipment like generators, pressure washers, charcoal grills, and camp stoves. You can't smell or see carbon monoxide, but if it builds up in your home, it can cause sudden illness and death."
+    },
+    {
+      "id": "en-cdc-011",
+      "sourceId": "cdc-after-earthquake",
+      "section": "Prevent carbon monoxide poisoning",
+      "text": "Never use portable gasoline or coal-burning equipment or camp stoves inside your home, basement, or garage. Keep it outside and at least 20 feet from any window, door, or vent. Use a battery-operated or battery backup CO detector any time you use a generator or anything else that burns fuel. If you have a CO detector and it starts beeping, leave your home right away and call 911."
+    },
+    {
+      "id": "en-cdc-012",
+      "sourceId": "cdc-after-earthquake",
+      "section": "Safe food",
+      "text": "Throw away perishable foods that have not been refrigerated properly due to power outages; also discard foods with an unusual odor, color, or texture. When in doubt, throw it out."
+    },
+    {
+      "id": "en-cdc-013",
+      "sourceId": "cdc-after-earthquake",
+      "section": "Safe water",
+      "text": "Listen to reports from local officials for advice on water precautions in your home. Do not use contaminated water to make baby formula, make ice, brush your teeth, wash and prepare food, wash your hands, or wash dishes. Bottled, boiled, or treated water is safe for drinking, cooking, and personal hygiene."
+    },
+    {
+      "id": "en-cdc-014",
+      "sourceId": "cdc-after-earthquake",
+      "section": "Damaged buildings",
+      "text": "Do not enter a damaged building. Earthquakes can damage buildings and make them unsafe. Wait until local authorities tell you it is safe to go inside. Leave your home or building if you hear shifting or unusual noises. Strange noises could mean the building is about to fall."
+    },
+    {
+      "id": "en-cdc-015",
+      "sourceId": "cdc-after-earthquake",
+      "section": "Power lines",
+      "text": "Watch out for fallen power lines that may be hanging overhead. Stay clear of fallen power lines. Call the electric company to report them."
+    },
+    {
+      "id": "en-cdc-016",
+      "sourceId": "cdc-after-earthquake",
+      "section": "Emotional health",
+      "text": "During and after an earthquake, it is natural to experience different and strong emotions. Coping with these feelings and getting help when you need it will help you, your family, and your community recover from a disaster. Connect with family, friends, and others in your community. Take care of yourself and each other and know when and how to seek help."
+    },
+    {
+      "id": "en-ready-018",
+      "sourceId": "ready-safety-skills",
+      "section": "Shut off utilities: natural gas",
+      "text": "Natural gas leaks and explosions cause a significant number of fires after disasters. It's important that all household members know how to shut off natural gas."
+    },
+    {
+      "id": "en-ready-019",
+      "sourceId": "ready-safety-skills",
+      "section": "Shut off utilities: natural gas",
+      "text": "If you smell gas or hear a blowing or hissing noise, open a window and get everyone out quickly. Turn off the gas using the outside main valve if you can and call the gas company from a neighbor’s home. Caution: If you turn off the gas for any reason, only a qualified professional can turn it back on. NEVER attempt to turn the gas back on yourself."
+    },
+    {
+      "id": "en-ready-020",
+      "sourceId": "ready-safety-skills",
+      "section": "Shut off utilities: natural gas",
+      "text": "There are different gas shut-off procedures for different gas meter configurations, so it's important to call your gas company. Make sure everyone in your household knows the proper shut-off procedure for your meter. Do not actually turn off the gas when practicing shutting it off."
+    },
+    {
+      "id": "en-ready-021",
+      "sourceId": "ready-safety-skills",
+      "section": "Shut off utilities: water",
+      "text": "Water quickly becomes a precious resource following many disasters. It is important that everyone in your household learn how to shut off the main water valve to the house. Cracked lines may pollute the water supply to your house. It's a good idea to shut off your water until authorities say it's safe to drink."
+    },
+    {
+      "id": "en-ready-022",
+      "sourceId": "ready-safety-skills",
+      "section": "Shut off utilities: electricity",
+      "text": "Electrical sparks can ignite natural gas if it is leaking. Teach all responsible household members how to shut off the electricity. Locate your electrical circuit box. For your safety, always shut off all the individual circuits before shutting off the main circuit."
+    },
+    {
+      "id": "en-ready-023",
+      "sourceId": "ready-safety-skills",
+      "section": "Learn first aid and CPR",
+      "text": "Take a first aid and CPR class. You can get more information about training from your local American Red Cross chapter. Getting certified protects you under Good Samaritan laws if you have to give first aid."
+    },
+    {
+      "id": "en-ready-024",
+      "sourceId": "ready-safety-skills",
+      "section": "Fire extinguisher",
+      "text": "Have at least one up-to-date fire extinguisher and let everyone in your household know where it's kept and how to use it. You should have an ABC type at minimum. The U.S. Fire Administration says you should only use a fire extinguisher if you've been trained in its proper use and maintenance."
+    },
+    {
+      "id": "en-ready-025",
+      "sourceId": "ready-home-fires",
+      "section": "About fire",
+      "text": "A fire can become life-threatening in just two minutes. A residence can be engulfed in flames in five minutes. Fire is DEADLY! Smoke and toxic gases kill more people than flames do. Fire produces poisonous gases that make you disoriented and drowsy."
+    },
+    {
+      "id": "en-ready-026",
+      "sourceId": "ready-home-fires",
+      "section": "During a fire",
+      "text": "Drop down to the floor and crawl low, under any smoke to your exit. Heavy smoke and poisonous gases collect first along the ceiling. Before opening a door, feel the doorknob and door. If either is hot, or if there is smoke coming around the door, leave the door closed and use your second way out. If you open a door, open it slowly. Be ready to shut it quickly if heavy smoke or fire is present."
+    },
+    {
+      "id": "en-ready-027",
+      "sourceId": "ready-home-fires",
+      "section": "During a fire: someone inside",
+      "text": "If you can’t get to someone needing assistance, leave the home and call 9-1-1 or the fire department. Tell the emergency operator where the person is located. If pets are trapped inside your home, tell firefighters right away."
+    },
+    {
+      "id": "en-ready-028",
+      "sourceId": "ready-home-fires",
+      "section": "During a fire: can't get out",
+      "text": "If you can’t get out, close the door and cover vents and cracks around doors with cloth or tape to keep smoke out. Call 9-1-1 or your fire department. Say where you are and signal for help at the window with a light-colored cloth or a flashlight."
+    },
+    {
+      "id": "en-ready-029",
+      "sourceId": "ready-home-fires",
+      "section": "During a fire: clothes on fire",
+      "text": "If your clothes catch fire, stop, drop and roll – stop immediately, drop to the ground and cover your face with your hands. Roll over and over or back and forth until the fire is out. If you or someone else cannot stop, drop and roll, smother the flames with a blanket or towel."
+    },
+    {
+      "id": "en-ready-030",
+      "sourceId": "ready-home-fires",
+      "section": "During a fire: burns",
+      "text": "Use cool water to treat the burn immediately for three to five minutes. Cover with a clean, dry cloth. Get medical help right away by calling 9-1-1 or the fire department."
+    },
+    {
+      "id": "en-ready-031",
+      "sourceId": "ready-home-fires",
+      "section": "After a fire",
+      "text": "Check with the fire department to make sure your residence is safe to enter. DO NOT attempt to reconnect utilities yourself. The fire department should make sure that utilities are either safe to use or are disconnected before they leave the site."
+    },
+    {
+      "id": "en-ready-032",
+      "sourceId": "ready-home-fires",
+      "section": "Fire escape plan",
+      "text": "Find two ways to get out of each room in the event the primary way is blocked by fire or smoke. Practice feeling your way out of the house in the dark or with your eyes closed. Teach children not to hide from firefighters."
+    },
+    {
+      "id": "en-ready-033",
+      "sourceId": "ready-home-fires",
+      "section": "Fire prevention",
+      "text": "Never use a stove range or oven to heat your home. It can increase the risk of fires, burns and could damage the appliance. Gas stoves are especially dangerous to use as heat sources because dangerous levels of carbon monoxide could build up, putting you and your family at risk for carbon monoxide poisoning."
+    },
+    {
+      "id": "en-ready-034",
+      "sourceId": "ready-home-fires",
+      "section": "Fire prevention",
+      "text": "Keep combustible and flammable liquids away from heat sources. Portable generators should NEVER be used indoors and should only be refueled outdoors and in well-ventilated areas."
+    },
+    {
+      "id": "en-cdc-017",
+      "sourceId": "cdc-wound-care",
+      "section": "First aid: wound care",
+      "text": "Wash your hands thoroughly with soap and clean water, if possible. Avoid touching the wound with your fingers while treating it (if possible, use disposable gloves). Remove obstructive jewelry and clothing from the injured body part. Apply direct pressure to any bleeding wound to control bleeding."
+    },
+    {
+      "id": "en-cdc-018",
+      "sourceId": "cdc-wound-care",
+      "section": "First aid: cleaning a wound",
+      "text": "Clean the wound after bleeding has stopped. Examine wounds for dirt and foreign objects. Gently flood the wound with bottled water or clean running water (if available, saline solution is preferred). Gently clean around the wound with soap and clean water. Pat dry and apply an adhesive bandage or dry clean cloth."
+    },
+    {
+      "id": "en-cdc-019",
+      "sourceId": "cdc-wound-care",
+      "section": "First aid: wound care",
+      "text": "Leave unclean wounds, bites and punctures open. Wounds that are not cleaned correctly can trap bacteria and result in infection. Provide pain relievers when possible. Review the wound every 24 hours."
+    },
+    {
+      "id": "en-cdc-020",
+      "sourceId": "cdc-wound-care",
+      "section": "First aid: protect open wounds",
+      "text": "Avoid contact with flood waters if you have an open wound. Keep open wounds as clean as possible by washing thoroughly with soap and clean water. Cover clean, open wounds with a waterproof bandage to reduce chance of infection."
+    },
+    {
+      "id": "en-cdc-021",
+      "sourceId": "cdc-wound-care",
+      "section": "First aid: when to seek medical attention",
+      "text": "Seek medical attention as soon as possible if: There is a foreign object (soil, wood, metal, or other objects) embedded in the wound; A wound is a result of an animal bite; A wound is a result of a puncture by a dirty object; The wound is infected (pain and soreness, swelling, redness, draining, or you develop a fever);"
+    },
+    {
+      "id": "en-cdc-022",
+      "sourceId": "cdc-wound-care",
+      "section": "First aid: signs of sepsis",
+      "text": "You have signs of sepsis such as confusion or disorientation, shortness of breath, high heart rate, fever or shivering, extreme pain or discomfort or clammy or sweaty skin."
+    },
+    {
+      "id": "en-cdc-023",
+      "sourceId": "cdc-wound-care",
+      "section": "First aid: tetanus",
+      "text": "If you have wounds, you should be evaluated for a tetanus immunization. If you receive a puncture wound or a wound contaminated with feces, soil, or saliva, have a health care professional determine whether a tetanus booster is necessary based on individual records."
+    },
+    {
+      "id": "en-ready-035",
+      "sourceId": "ready-home-safety",
+      "section": "First aid basics",
+      "text": "Minor and life-threatening emergencies can happen fast, and emergency responders aren’t always nearby. You may be able to save a life by taking simple actions immediately"
+    },
+    {
+      "id": "en-ready-036",
+      "sourceId": "ready-home-safety",
+      "section": "First aid kit",
+      "text": "The American Red Cross suggests that a first-aid kit for a family of four include the following items: | A first-aid guide | Two 5 x 9 inches absorbent compress dressings | 25 assorted size adhesive bandages | A 10 yards x 1 inch roll of adhesive cloth tape | Five antibiotic ointment packets | Five individual antiseptic wipe packets | An emergency blanket | A breathing barrier with a one-way valve | An instant cold compress | Two pairs of large sized nonlatex gloves"
+    },
+    {
+      "id": "en-ready-037",
+      "sourceId": "ready-home-safety",
+      "section": "First aid kit",
+      "text": "One 3-inch gauze roll (roller) bandage | A 4-inch-wide roller bandage | Five 3 x 3-inch sterile gauze pads | Five 4 by 4-inch sterile gauze pads | A thermometer (non-mercury/non-glass) | Two triangular bandages | You should customize your kit to fit your family’s needs."
+    },
+    {
+      "id": "en-ready-038",
+      "sourceId": "ready-kit",
+      "section": "Emergency kit",
+      "text": "After an emergency, you may need to survive on your own for several days. Being prepared means having your own food, water and other supplies to last for several days. A disaster supplies kit is a collection of basic items your household may need in the event of an emergency."
+    },
+    {
+      "id": "en-ready-039",
+      "sourceId": "ready-kit",
+      "section": "Basic disaster supplies kit",
+      "text": "Water (one gallon per person per day for several days, for drinking and sanitation) | Food (at least a several-day supply of non-perishable food) | Battery-powered or hand crank radio and a NOAA Weather Radio with tone alert | Flashlight | First aid kit | Extra batteries | Whistle (to signal for help) | Dust mask (to help filter contaminated air)"
+    },
+    {
+      "id": "en-ready-040",
+      "sourceId": "ready-kit",
+      "section": "Basic disaster supplies kit",
+      "text": "Plastic sheeting, scissors and duct tape (to shelter in place) | Moist towelettes, garbage bags and plastic ties (for personal sanitation) | Wrench or pliers (to turn off utilities) | Manual can opener (for food) | Local maps | Cell phone with chargers and a backup battery"
+    },
+    {
+      "id": "en-ready-041",
+      "sourceId": "ready-kit",
+      "section": "Additional emergency supplies",
+      "text": "Prescription medications. | Prescription eyeglasses and contact lens solution | Infant formula, bottles, diapers, wipes and diaper rash cream | Pet food and extra water for your pet | Important family documents such as copies of insurance policies, identification and bank account records saved electronically or in a waterproof, portable container"
+    },
+    {
+      "id": "en-ready-042",
+      "sourceId": "ready-kit",
+      "section": "Additional emergency supplies",
+      "text": "Sleeping bag or warm blanket for each person | Complete change of clothing appropriate for your climate and sturdy shoes | Fire extinguisher | Matches in a waterproof container | Feminine supplies and personal hygiene items | Paper and pencil"
+    },
+    {
+      "id": "en-ready-043",
+      "sourceId": "ready-kit",
+      "section": "Maintaining your kit",
+      "text": "Keep canned food in a cool, dry place. Store boxed food in tightly closed plastic or metal containers. Replace expired items as needed. Re-think your needs every year and update your kit as your family’s needs change."
+    },
+    {
+      "id": "en-ready-044",
+      "sourceId": "ready-kit",
+      "section": "Kit storage locations",
+      "text": "Since you do not know where you will be when an emergency occurs, prepare supplies for home, work and cars. Home: Keep this kit in a designated place and have it ready in case you have to leave your home quickly. Make sure all family members know where the kit is kept."
+    },
+    {
+      "id": "en-ready-045",
+      "sourceId": "ready-plan",
+      "section": "Family emergency plan",
+      "text": "Your family may not be together if a disaster strikes, so it is important to know which types of disasters could affect your area. Know how you’ll contact one another and reconnect if separated. Establish a family meeting place that’s familiar and easy to find."
+    },
+    {
+      "id": "en-ready-046",
+      "sourceId": "ready-plan",
+      "section": "Family emergency plan: questions",
+      "text": "How will I receive emergency alerts and warnings? What is my shelter plan? What is my evacuation route? What is my family/household communication plan? Do I need to update my emergency preparedness kit? Practice your plan with your household."
+    },
+    {
+      "id": "en-ready-047",
+      "sourceId": "ready-plan",
+      "section": "Family emergency plan: household needs",
+      "text": "Different ages of members within your household | Responsibilities for assisting others | Dietary needs | Medical needs including prescriptions and equipment | Disabilities or access and functional needs including devices and equipment | Languages spoken | Pets or service animals"
+    },
+    {
+      "id": "en-ready-048",
+      "sourceId": "ready-tech",
+      "section": "Communication: text, don't call",
+      "text": "Use text messages, social media and email to connect with friends and family during emergencies. Mobile networks can become overwhelmed during emergencies, making it hard to make and get phone calls. Text messages require less bandwidth, which means they are able to be transmitted more reliably during situations when many people are trying to use their mobile phones at the same time."
+    },
+    {
+      "id": "en-ready-049",
+      "sourceId": "ready-tech",
+      "section": "Communication: phone battery",
+      "text": "If the power goes out save battery power by minimizing device use. Keep a back-up power source on hand. Change the settings on your phone to low power mode or place it on airplane mode to conserve energy."
+    },
+    {
+      "id": "en-ready-050",
+      "sourceId": "ready-tech",
+      "section": "Communication: group chat and contacts",
+      "text": "Keep your contacts updated and synced across all of your channels, including phone, email and social media. Create a group chat via a texting app or a thread for family/friends/coworkers to communicate quickly during a disaster."
+    },
+    {
+      "id": "en-ready-051",
+      "sourceId": "ready-power",
+      "section": "Generator safety",
+      "text": "Generators and fuel should always be used outdoors and at least 20 feet away from windows, doors and attached garages. Install working carbon monoxide detectors on every level of your home. Carbon monoxide is a colorless, odorless gas that can kill you, your family and pets. Let the generator cool before refueling. Fuel spilled on hot engine parts can ignite."
+    },
+    {
+      "id": "en-ready-052",
+      "sourceId": "ready-power",
+      "section": "Power outage: food",
+      "text": "Keep freezers and refrigerators closed. The refrigerator will keep food cold for about four hours. A full freezer will keep the temperature for about 48 hours. Throw out food if the temperature is 40 degrees or higher."
+    }
+  ]
+}
